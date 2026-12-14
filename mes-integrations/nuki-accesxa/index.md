@@ -5,7 +5,7 @@ description: "Nuki Accès XA : intégration HACS qui crée et supprime les codes
 image: /mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa.jpg
 cover_alt: "Couverture : Nuki Accès XA, l’intégration HACS qui gère les accès de votre Nuki dans Home Assistant"
 date: 2026-12-06
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 github_repo: nuki_accesxa
 depot: nuki_accesxa
 permalink: /mes-integrations/nuki-accesxa/
@@ -25,7 +25,7 @@ faq:
   - q: "Mes codes existants sont-ils modifiés ou supprimés ?"
     a: "Non. Seuls les codes Keypad dont le nom commence par `NA-` (préfixe configurable) sont gérés par l’intégration. Les autres sont affichés dans l’onglet Autorisations, mais jamais modifiés ni supprimés, sauf si vous activez l’option de gestion des autorisations existantes et confirmez chaque action."
   - q: "Combien de codes le Keypad peut-il contenir ?"
-    a: "Le Keypad accepte 200 codes. L’intégration s’arrête à 190 pour garder une marge, et une réparation signale que la limite approche dès 180 codes sur la serrure."
+    a: "Sur Smart Lock 3.0, 4e et 5e génération, le Keypad accepte 200 codes : l’intégration s’arrête à 190 pour garder une marge, et une réparation signale que la limite approche dès 180 codes. Sur Smart Lock 1.0, 2.0 et sur l’Opener, la limite est de 100 codes : l’intégration s’arrête à 95 et l’alerte arrive à 90."
   - q: "Peut-on ouvrir la porte depuis Home Assistant avec cette intégration ?"
     a: "Seulement si vous activez l’entité `lock` (ou le service `lock_action`) avec un jeton d’API qui a la portée `smartlock.action`. C’est désactivé par défaut : l’entité `lock` est facultative."
   - q: "Pourquoi un code créé n’apparaît-il pas tout de suite sur le Keypad ?"
@@ -61,10 +61,10 @@ Créer un code pour un voyageur, le supprimer au départ, savoir qui est passé 
 **Nuki Accès XA** est une nouvelle intégration que Xavier (XAV59213) publie sur GitHub. Elle s’installe avec HACS et pilote les **codes du Keypad Nuki** grâce à l’**API Nuki Web**, pour une **résidence principale** comme pour des **logements en location**.
 
 <div class="ha-callout info">
-<p><strong>En bref (état au 6 décembre 2026) :</strong></p>
+<p><strong>En bref (état au 14 décembre 2026) :</strong></p>
 <ul>
 <li><strong>Nom :</strong> Nuki Accès XA, domaine <code>nuki_accesxa</code>, dépôt <a href="https://github.com/XAV59213/nuki_accesxa">XAV59213/nuki_accesxa</a>.</li>
-<li><strong>Dernière version publiée :</strong> <a href="https://github.com/XAV59213/nuki_accesxa/releases/tag/v0.13.1">0.13.1</a> (6 décembre 2026, 18 h 57, heure de Paris), licence MIT, Home Assistant <strong>2026.8.0 ou plus récent</strong>.</li>
+<li><strong>Dernière version publiée :</strong> <a href="https://github.com/XAV59213/nuki_accesxa/releases/tag/v0.16.1">0.16.1</a> (14 décembre 2026, 00 h 02, heure de Paris), licence MIT, Home Assistant <strong>2026.8.0 ou plus récent</strong>.</li>
 <li><strong>Matériel prévu :</strong> Nuki Smart Lock Pro (5<sup>e</sup> génération) avec un Keypad 2 NFC. Les autres serrures et l’Opener du compte sont pris en charge, d’après la documentation du dépôt.</li>
 <li><strong>Installation :</strong> comme <strong>dépôt personnalisé</strong> dans HACS (elle n’est pas encore dans la liste par défaut).</li>
 <li><strong>État :</strong> « quasiment terminée », et ouverte aux contributions.</li>
@@ -142,13 +142,25 @@ Les séjours de voyageurs ne sont pas photographiés. Aucun code et aucun nom n�
   <figcaption>La veille de la maison principale, dans la carte. <span class="credit">Capture du dépôt nuki_accesxa, données fictives</span></figcaption>
 </figure>
 
+### Nouveautés de la 0.14.0 à la 0.16.1
+
+Entre le 11 et le 14 décembre 2026, Nuki Accès XA est passé de la 0.13.1 à la {{ nuki_version }}. Voici les principales nouveautés, d’après les [notes de version du dépôt](https://github.com/XAV59213/nuki_accesxa/releases).
+
+- **Cinq langues (0.14.1, 0.14.2 et 0.14.3).** L’interface, les cartes, les notifications et les **15 blueprints** existent en **français, anglais, allemand, italien et néerlandais**. La langue suit celle de Home Assistant ; une autre langue retombe sur l’anglais. Le README existe aussi en cinq langues : [français](https://github.com/XAV59213/nuki_accesxa/blob/main/README.md), [anglais](https://github.com/XAV59213/nuki_accesxa/blob/main/README.en.md), [allemand](https://github.com/XAV59213/nuki_accesxa/blob/main/README.de.md), [italien](https://github.com/XAV59213/nuki_accesxa/blob/main/README.it.md) et [néerlandais](https://github.com/XAV59213/nuki_accesxa/blob/main/README.nl.md).
+- **Le même code d’un événement à l’autre (0.14.0).** Pour un profil lié à un calendrier, l’option **Garder le même code entre les événements** désactive le code chez Nuki entre deux événements, sans le supprimer, puis le réactive avec le même code à l’événement suivant. Un **filtre sur le titre de l’événement**, facultatif, permet à un même calendrier de servir plusieurs profils, par exemple un gardien d’animaux, des voisins ou des visiteurs.
+- **Des codes voyageurs protégés (0.15.0).** Un calendrier iCal **vide ou tronqué** ne supprime plus les codes voyageurs : un code n’est retiré qu’après plusieurs synchronisations réussies sans la réservation (3 par défaut, réglable de 1 à 10), et jamais pendant un séjour en cours ou qui commence dans les 24 heures. Une réservation annulée entraîne donc, par défaut, une suppression différée d’environ 30 à 45 minutes.
+- **Une limite de codes selon l’appareil (0.15.0).** La limite est de **200** codes sur Smart Lock 3.0, 4<sup>e</sup> et 5<sup>e</sup> génération (arrêt à 190), et de **100** codes sur Smart Lock 1.0, 2.0 et sur l’Opener (arrêt à 95). Les suppressions de codes sont aussi vérifiées chez Nuki, et relancées si elles n’ont pas été appliquées.
+- **Serrures et Opener créés automatiquement (0.15.0).** Toute serrure ou tout Opener du compte Nuki apparaît dans Home Assistant, même s’il n’est rattaché à aucun logement ; on peut le rattacher ensuite, sans doublon. L’auto-évaluation de l’échelle de qualité Home Assistant atteint le niveau **Silver**, ce qui n’est pas une certification officielle.
+- **Départ anticipé et état du séjour (0.16.0).** Une action `nuki_accesxa.early_checkout` et un bouton **Départ anticipé**, avec confirmation, sur la carte arrêtent le code du voyageur immédiatement ; ce départ est mémorisé, et le code n’est pas recréé. Un capteur **État du séjour**, pour chaque location, indique où en est le séjour, sans nom ni code. Après une erreur réseau ou un délai dépassé, l’intégration ne crée **aucun code en double**. Entre deux séjours consécutifs, les marges sont aussi bornées pour que deux codes de voyageurs ne soient jamais valables en même temps.
+- **Néerlandais relu (0.16.1).** Le néerlandais a été relu par Sjoerd Brenninkmeijer, de [Slimme-woning.nl](https://slimme-woning.nl/), et ses corrections sont appliquées au README, à l’interface, aux blueprints, aux cartes et aux notifications. Seuls les textes affichés changent.
+
 ### Pour les deux
 
 - **Cinq cartes Lovelace** avec éditeur visuel, enregistrées automatiquement : carte principale, calendrier, carte géographique, historique des passages et vue d’ensemble (avec une page Statut).
 - **Toutes les autorisations de la serrure en lecture seule** : comptes de l’application, codes Keypad, empreintes (rattachées à un code Keypad), télécommandes Fob, badges NFC. Rien n’est modifié sans que vous l’autorisiez dans les options.
 - **État de la serrure** : verrouillée ou non, porte, batterie, connexion, firmware, journal d’activité. L’entité `lock` est **facultative** et désactivée par défaut.
 - **15 blueprints** d’automatisation, présentés plus bas dans [Les blueprints de Nuki Accès XA](#les-blueprints-de-nuki-accès-xa) : batterie faible, message d’accueil, rappel de fin d’accès, tentatives Keypad refusées, nouvelle autorisation créée hors intégration, porte restée ouverte, télécommande utilisée, sonnerie de l’Opener, etc.
-- **Une interface en français et en anglais**, et un capteur « Résumé (Assist) » avec une phrase prête à être lue par la voix.
+- **Une interface en français, anglais, allemand, italien et néerlandais**, et un capteur « Résumé (Assist) » avec une phrase prête à être lue par la voix.
 
 <figure class="ha-figure">
   <img src="images/carte-vue-ensemble.jpg" alt="Carte Vue d’ensemble : trois logements avec frise des séjours, état de la serrure, batterie et nombre de codes Keypad sur 200" width="828" height="1058" loading="lazy" decoding="async">
@@ -232,7 +244,7 @@ Un blueprint est un modèle d’automatisation prêt à l’emploi : on l’impo
 
 Comme le précise le README, **HACS n’installe pas les blueprints** : on les importe un par un avec les liens ci-dessous, qui ouvrent l’import directement dans ton Home Assistant. Ensuite, il suffit de créer une automatisation à partir du blueprint et de choisir l’action à exécuter (une notification, une lumière, une sirène…).
 
-Chaque blueprint indique à quel usage il s’adresse : **maison principale**, **location** ou **tous types**. Leurs noms, descriptions et réglages sont en français et en anglais, et chacun propose un réglage *Langue du message* (français par défaut). Ils demandent Home Assistant 2026.8.0 ou plus récent.
+Chaque blueprint indique à quel usage il s’adresse : **maison principale**, **location** ou **tous types**. Leurs noms, descriptions et réglages existent en français et en anglais, et depuis la 0.14.3 aussi en allemand, en italien et en néerlandais, dans un sous-dossier par langue. Chacun propose un réglage *Langue du message*, qui offre les cinq langues. Ils demandent Home Assistant 2026.8.0 ou plus récent.
 
 Les traductions sont les bienvenues : n’hésite pas à ouvrir une [issue](https://github.com/XAV59213/nuki_accesxa/issues/new) ou une [pull request](https://github.com/XAV59213/nuki_accesxa/pulls) sur le dépôt nuki_accesxa pour proposer une autre langue.
 
@@ -357,7 +369,7 @@ L’intégration est « quasiment terminée », et le dépôt le dit lui-même a
 - **Elle interroge Nuki à intervalles réguliers.** Les webhooks (mise à jour en temps réel) sont en option et exigent une intégration « Nuki Advanced API » validée par Nuki : un simple jeton d’API ne suffit pas. Sans eux, l’intégration continue par sondage. Les changements faits dans l’application Nuki n’arrivent qu’à la synchronisation quotidienne.
 - **Un code n’apparaît pas instantanément** sur le Keypad : l’API est asynchrone (environ 15 à 20 secondes).
 - **Pas de code à usage unique chez Nuki** : « usage unique » signifie ici une fenêtre courte et la suppression au premier passage lu dans le journal.
-- **Limite logicielle de 190 codes** par serrure (le Keypad en accepte 200). Le Keypad ne donne pas de pourcentage de batterie dans l’API, seulement un indicateur « critique ».
+- **Limite logicielle de 190 codes** par serrure sur Smart Lock 3.0, 4<sup>e</sup> et 5<sup>e</sup> génération (le Keypad en accepte 200), et de 95 sur Smart Lock 1.0, 2.0 et sur l’Opener (limite de 100), depuis la 0.15.0. Le Keypad ne donne pas de pourcentage de batterie dans l’API, seulement un indicateur « critique ».
 - **Projet indépendant**, non affilié à Nuki Home Solutions. Le dépôt indique aussi que son échelle de qualité est une auto-évaluation, pas une certification.
 
 ## Et les autres intégrations Nuki ou de location ?

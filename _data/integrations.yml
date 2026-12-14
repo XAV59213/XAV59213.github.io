@@ -3,7 +3,7 @@
 # SoftwareApplication. À mettre à jour ici uniquement, à chaque nouvelle release.
 - name: Nuki Accès XA
   repo: nuki_accesxa
-  version: "0.13.1"
+  version: "0.16.1"
   official: false
   nouveau: true
   blurb: Codes Keypad Nuki pour la maison principale et les locations, via l’API
@@ -16,7 +16,7 @@
     url: /contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html
 - name: Freebox Homexa
   repo: freebox_homexa
-  version: "28.8.113"
+  version: "28.8.116"
   official: true
   blurb: Toute votre Freebox dans Home Assistant, désormais dans la bibliothèque officielle
     de HACS.
