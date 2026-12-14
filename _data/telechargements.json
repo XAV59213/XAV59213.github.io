@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-13T22:40:08+01:00",
-  "generated_fr": "13 décembre 2026 à 22:40",
-  "generated_date_fr": "13 décembre 2026",
+  "generated": "2026-12-14T10:39:29+01:00",
+  "generated_fr": "14 décembre 2026 à 10:39",
+  "generated_date_fr": "14 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 6250,
-  "total_label": "6 250",
+  "total": 6270,
+  "total_label": "6 270",
   "official_hacs": 8,
   "depots": {
     "nuki_accesxa": {
@@ -15,10 +15,10 @@
       "page": "/mes-integrations/nuki-accesxa/",
       "official": false,
       "has_downloads": true,
-      "downloads": 82,
-      "label": "82",
-      "release_count": 21,
-      "asset_count": 21,
+      "downloads": 88,
+      "label": "88",
+      "release_count": 22,
+      "asset_count": 22,
       "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
     },
     "freebox_homexa": {
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3094,
-      "label": "3 094",
+      "downloads": 3104,
+      "label": "3 104",
       "release_count": 156,
       "asset_count": 52,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -39,8 +39,8 @@
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 573,
-      "label": "573",
+      "downloads": 574,
+      "label": "574",
       "release_count": 112,
       "asset_count": 80,
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
@@ -51,8 +51,8 @@
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 926,
-      "label": "926",
+      "downloads": 929,
+      "label": "929",
       "release_count": 26,
       "asset_count": 9,
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3094,
-      "label": "3 094",
+      "downloads": 3104,
+      "label": "3 104",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -169,8 +169,8 @@
       "name": "Free Mobile SMS XA",
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
-      "downloads": 926,
-      "label": "926",
+      "downloads": 929,
+      "label": "929",
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
     },
     {
@@ -187,8 +187,8 @@
       "name": "Chauffage fil pilote FR",
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
-      "downloads": 573,
-      "label": "573",
+      "downloads": 574,
+      "label": "574",
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
     },
     {
@@ -219,6 +219,15 @@
       "releases_url": "https://github.com/XAV59213/starship_tracker/releases"
     },
     {
+      "repo": "nuki_accesxa",
+      "name": "Nuki Accès XA",
+      "page": "/mes-integrations/nuki-accesxa/",
+      "official": false,
+      "downloads": 88,
+      "label": "88",
+      "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
+    },
+    {
       "repo": "date_countdown",
       "name": "Souvenirs et Célébrations",
       "page": "/sujets/4093-integration-home-assistant-souvenirs-et-celebrations/messages.html",
@@ -226,15 +235,6 @@
       "downloads": 85,
       "label": "85",
       "releases_url": "https://github.com/XAV59213/date_countdown/releases"
-    },
-    {
-      "repo": "nuki_accesxa",
-      "name": "Nuki Accès XA",
-      "page": "/mes-integrations/nuki-accesxa/",
-      "official": false,
-      "downloads": 82,
-      "label": "82",
-      "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
     },
     {
       "repo": "piscinexa",
