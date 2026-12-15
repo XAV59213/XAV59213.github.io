@@ -8,6 +8,7 @@ permalink: /actualites/
 # la première devient « à la une », les suivantes « À lire aussi ».
 # Liste vide : l’actualité la plus récente s’affiche automatiquement.
 une_urls:
+  - /contenus/actualites/smartthings-home-assistant-api-payante-alternatives-locales/article.html
   - /contenus/actualites/faille-orjson-home-assistant-2026-12-2-mise-a-jour-securite/article.html
   - /sujets/536-zigbee-40-revolution-iot-adieu-les-pannes-bonjour-la-magie-connectee/messages.html
   - /sujets/676-le-drame-invisible-quand-ton-wi-fi-tue-ton-zigbee-en-silence/messages.html
