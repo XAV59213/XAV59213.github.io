@@ -3,7 +3,7 @@ title: "Spook : voir ce qui ne fonctionne plus dans Home Assistant"
 short_title: "Spook : réparations et actions pour Home Assistant"
 description: "Spook, l’intégration de frenck pour Home Assistant : ce qu’elle fait, comment l’installer, les réparations qu’elle remonte, ses 290 actions, et mon retour d’expérience sur ma production."
 image: /contenus/guides/spook-home-assistant-reparations-actions/images/couverture-spook.jpg
-cover_alt: "Couverture : « Spook : voir ce qui ne fonctionne plus dans Home Assistant », avec le chiffre 91, le nombre d’alertes remontées dès l’installation"
+cover_alt: "Couverture : « Spook : voir ce qui ne fonctionne plus dans Home Assistant », avec le petit fantôme de Spook et le chiffre 91, le nombre d’alertes remontées dès l’installation"
 date: 2026-12-15
 last_modified_at: 2026-12-15
 section: guides
@@ -26,9 +26,9 @@ pdf: /contenus/guides/spook-home-assistant-reparations-actions/spook-home-assist
 <figure class="ha-figure">
   <picture>
   <source type="image/webp" srcset="images/affichage/couverture-spook-640.webp 640w, images/affichage/couverture-spook-1200.webp 1200w" sizes="(max-width: 42em) 100vw, 1200px">
-  <img src="images/affichage/couverture-spook-1200.jpg" srcset="images/affichage/couverture-spook-640.jpg 640w, images/affichage/couverture-spook-1200.jpg 1200w" sizes="(max-width: 42em) 100vw, 1200px" alt="Couverture : « Spook : voir ce qui ne fonctionne plus dans Home Assistant », avec le chiffre 91, le nombre d’alertes remontées dès l’installation" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high">
+  <img src="images/affichage/couverture-spook-1200.jpg" srcset="images/affichage/couverture-spook-640.jpg 640w, images/affichage/couverture-spook-1200.jpg 1200w" sizes="(max-width: 42em) 100vw, 1200px" alt="Couverture : « Spook : voir ce qui ne fonctionne plus dans Home Assistant », avec le petit fantôme de Spook et le chiffre 91, le nombre d’alertes remontées dès l’installation" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high">
 </picture>
-  <figcaption>Spook, l’intégration de Franck Nijhof (frenck) qui repère ce qui ne marche plus dans Home Assistant. <span class="credit">Visuel : XAV59213</span></figcaption>
+  <figcaption>Spook, l’intégration de Franck Nijhof (frenck) qui repère ce qui ne marche plus dans Home Assistant. <span class="credit">Visuel : XAV59213. Logo de Spook : Franck Nijhof, licence MIT</span></figcaption>
 </figure>
 
 *Une intégration gratuite qui fouille mes automatisations, mes scripts et mes tableaux de bord, et qui me dit ce qui pointe vers quelque chose qui n’existe plus.*
