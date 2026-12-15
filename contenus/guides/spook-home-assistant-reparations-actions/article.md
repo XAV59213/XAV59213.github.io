@@ -355,6 +355,7 @@ Spook ne remplace pas ta rigueur, mais il te montre ce que Home Assistant ne te 
 Mon conseil : installe-le après une sauvegarde, laisse-le faire son premier passage, trie par urgence en commençant par ce qui touche la sécurité (une alarme, un chauffage), et ne supprime rien sans vérifier.
 
 > « Et félicitations à Franck pour l’idée de ce projet : en un coup d’œil, on voit tout. »
-> — Xavier (XAV59213)
+>
+> <cite>Xavier (XAV59213)</cite>
 
 Si tu l’as installé aussi, ou si une de tes réparations te pose question, viens en parler sur le **Forum Domotique** (<https://xav59213.github.io/forumdomotique/>).
