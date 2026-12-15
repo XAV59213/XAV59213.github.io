@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-15T14:57:44+01:00",
-  "generated_fr": "15 décembre 2026 à 14:57",
+  "generated": "2026-12-15T20:33:19+01:00",
+  "generated_fr": "15 décembre 2026 à 20:33",
   "generated_date_fr": "15 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 6316,
-  "total_label": "6 316",
+  "total": 6323,
+  "total_label": "6 323",
   "official_hacs": 8,
   "depots": {
     "nuki_accesxa": {
@@ -15,8 +15,8 @@
       "page": "/mes-integrations/nuki-accesxa/",
       "official": false,
       "has_downloads": true,
-      "downloads": 100,
-      "label": "100",
+      "downloads": 101,
+      "label": "101",
       "release_count": 23,
       "asset_count": 23,
       "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3128,
-      "label": "3 128",
+      "downloads": 3130,
+      "label": "3 130",
       "release_count": 156,
       "asset_count": 52,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -39,8 +39,8 @@
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 577,
-      "label": "577",
+      "downloads": 579,
+      "label": "579",
       "release_count": 112,
       "asset_count": 80,
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
@@ -63,8 +63,8 @@
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 291,
-      "label": "291",
+      "downloads": 292,
+      "label": "292",
       "release_count": 26,
       "asset_count": 10,
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
@@ -75,8 +75,8 @@
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 886,
-      "label": "886",
+      "downloads": 887,
+      "label": "887",
       "release_count": 24,
       "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3128,
-      "label": "3 128",
+      "downloads": 3130,
+      "label": "3 130",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -178,8 +178,8 @@
       "name": "Saints du Jour",
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
-      "downloads": 886,
-      "label": "886",
+      "downloads": 887,
+      "label": "887",
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
     },
     {
@@ -187,8 +187,8 @@
       "name": "Chauffage fil pilote FR",
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
-      "downloads": 577,
-      "label": "577",
+      "downloads": 579,
+      "label": "579",
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
     },
     {
@@ -196,8 +196,8 @@
       "name": "Jour Férié",
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
-      "downloads": 291,
-      "label": "291",
+      "downloads": 292,
+      "label": "292",
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
     },
     {
@@ -223,8 +223,8 @@
       "name": "Nuki Accès XA",
       "page": "/mes-integrations/nuki-accesxa/",
       "official": false,
-      "downloads": 100,
-      "label": "100",
+      "downloads": 101,
+      "label": "101",
       "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
     },
     {
