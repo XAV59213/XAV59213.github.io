@@ -1198,3 +1198,14 @@
   wide_w: 1200
   wide_h: 630
   wide_srcset: "/assets/images/vignettes-cartes/contenus-guides-spook-home-assistant-reparations-actions-images-couverture-spook.jpg-wide-640.webp 640w, /assets/images/vignettes-cartes/contenus-guides-spook-home-assistant-reparations-actions-images-couverture-spook.jpg-wide-960.webp 960w, /assets/images/vignettes-cartes/contenus-guides-spook-home-assistant-reparations-actions-images-couverture-spook.jpg-wide.webp 1200w"
+"contenus/actualites/slzb-os-3-5-0-beta-nouvelle-interface-automatisations-coordinateurs-smlight/images/couverture-slzb-os-3-5-0.jpg":
+  card_webp: /assets/images/vignettes-cartes/contenus-actualites-slzb-os-3-5-0-couverture-card.webp
+  card_jpg: /assets/images/vignettes-cartes/contenus-actualites-slzb-os-3-5-0-couverture-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/contenus-actualites-slzb-os-3-5-0-couverture-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/contenus-actualites-slzb-os-3-5-0-couverture-wide.jpg
+  card_w: 800
+  card_h: 450
+  card_srcset: "/assets/images/vignettes-cartes/contenus-actualites-slzb-os-3-5-0-couverture-card-400.webp 400w, /assets/images/vignettes-cartes/contenus-actualites-slzb-os-3-5-0-couverture-card-640.webp 640w, /assets/images/vignettes-cartes/contenus-actualites-slzb-os-3-5-0-couverture-card.webp 800w"
+  wide_w: 1200
+  wide_h: 630
+  wide_srcset: "/assets/images/vignettes-cartes/contenus-actualites-slzb-os-3-5-0-couverture-wide-640.webp 640w, /assets/images/vignettes-cartes/contenus-actualites-slzb-os-3-5-0-couverture-wide-960.webp 960w, /assets/images/vignettes-cartes/contenus-actualites-slzb-os-3-5-0-couverture-wide.webp 1200w"
