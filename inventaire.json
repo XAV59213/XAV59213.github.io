@@ -2522,6 +2522,17 @@
       "folder": "sujets/4125-faille-orjson-home-assistant-2026-12-2-corrige-la-vulnerabilite-mettez-a-jour-des-maintenant",
       "n_images": 1,
       "started_by_xavier": true
+    },
+    {
+      "topic_id": "4134",
+      "title": "Spook : voir ce qui ne fonctionne plus dans Home Assistant (guide et mon retour d’expérience, 91 alertes)",
+      "category": "Tutoriels, Guides & Astuces des Membres",
+      "n_posts": 1,
+      "first_date": "2026-12-15T16:46:53Z",
+      "url": "https://forumdomotique.com/forums/topic/4134-spook-voir-ce-qui-ne-fonctionne-plus-dans-home-assistant-guide-et-mon-retour-dexp%C3%A9rience-91-alertes/",
+      "folder": "sujets/4134-spook-voir-ce-qui-ne-fonctionne-plus-dans-home-assistant-guide-et-mon-retour-dexperience-91-alertes",
+      "n_images": 1,
+      "started_by_xavier": true
     }
   ],
   "cms": [
