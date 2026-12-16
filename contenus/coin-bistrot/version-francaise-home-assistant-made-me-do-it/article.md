@@ -36,6 +36,22 @@ Le résultat a bien fait rire moi et toute la famille, alors je vous la partage
 - Ma version française sur YouTube : [https://youtu.be/4OxPazHtpiI](https://youtu.be/4OxPazHtpiI)
 - La chanson originale : [https://youtu.be/xXc0Fvdgyfg](https://youtu.be/xXc0Fvdgyfg)
 
+## Version dance
+
+Xavier a aussi décliné la chanson en version dance.
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:720px;margin:1em 0;"><iframe src="https://www.youtube-nocookie.com/embed/Z0XfeLUsIXw" title="Version dance de « Home Assistant Made Me Do It! » en français" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+
+<p><a href="https://youtu.be/Z0XfeLUsIXw">Voir sur YouTube</a></p>
+
+## Version tango
+
+Xavier a aussi décliné la chanson en version tango.
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:720px;margin:1em 0;"><iframe src="https://www.youtube-nocookie.com/embed/WIgMstw3f6Q" title="Version tango de « Home Assistant Made Me Do It! » en français" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+
+<p><a href="https://youtu.be/WIgMstw3f6Q">Voir sur YouTube</a></p>
+
 <blockquote markdown="1">
 À vos automations… et à vos rires !
 </blockquote>
