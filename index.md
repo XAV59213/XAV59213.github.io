@@ -2,7 +2,7 @@
 title: "XAV59213 — Forum Domotique"
 description: "Moi c’est XAV59213. Je partage mes intégrations Home Assistant (HACS), tests, guides et actualités sur Forum Domotique : Freebox, chauffage, SMS, piscine."
 image: /assets/images/og-default.png
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-16
 home: true
 ---
 
@@ -17,6 +17,15 @@ Ici, je rassemble mes publications pour les lire confortablement, et je renvoie 
 <section class="carousel hero-carousel" data-carousel data-autoplay="6000" aria-roledescription="carrousel" aria-label="Articles à la une" tabindex="0">
 <div class="hero-frame">
 <div class="carousel-track" data-track>
+<article class="hero-slide" data-slide>
+  {% include card-img.html src="/contenus/coin-bistrot/version-francaise-home-assistant-made-me-do-it/images/cover-chanson-home-assistant-made-me-do-it-og.jpg" alt="Illustration animée : un homme à lunettes bleues rit devant un ordinateur portable, une femme souriante penchée derrière lui, dans une pièce éclairée de bleu." class="hero-photo" width=1200 height=630 loading="lazy" kind="wide" %}
+  <div class="hero-caption">
+    <div class="tag">Coin bistrot</div>
+    <h2><a href="contenus/coin-bistrot/version-francaise-home-assistant-made-me-do-it/article.html">Version française de « Home Assistant Made Me Do It! »</a></h2>
+    <p class="excerpt">J’ai repris cette chanson et je l’ai mise en français : le résultat a bien fait rire moi et toute la famille, alors je vous la partage.</p>
+    <a class="hero-btn" href="contenus/coin-bistrot/version-francaise-home-assistant-made-me-do-it/article.html">Voir la vidéo</a>
+  </div>
+</article>
 <article class="hero-slide" data-slide>
   {% include card-img.html src="/contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/images/cover-nuki-smart-lock-pro-5-og.jpg" alt="Nuki Smart Lock Pro de 5e génération installée à l’intérieur d’une porte blanche, anneau lumineux bleu allumé, sous la poignée." class="hero-photo" width=1200 height=630 loading="lazy" kind="wide" %}
   <div class="hero-caption">

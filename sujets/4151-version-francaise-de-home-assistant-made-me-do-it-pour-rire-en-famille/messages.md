@@ -1,7 +1,7 @@
 ---
 title: "Version française de « Home Assistant Made Me Do It! » – pour rire en famille"
 description: "J’ai repris la chanson « Home Assistant Made Me Do It! » et je l’ai mise en français : le résultat a bien fait rire toute la famille, alors je vous la partage."
-image: /assets/images/og-default.png
+image: /contenus/coin-bistrot/version-francaise-home-assistant-made-me-do-it/images/cover-chanson-home-assistant-made-me-do-it-og.jpg
 date: 2026-12-16
 seo:
   title: "Version française de « Home Assistant Made Me Do It! » – pour rire en famille | XAV59213"
