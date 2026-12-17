@@ -12,8 +12,15 @@ seo:
 
 - **Catégorie :** [Projets et Personnalisations](https://forumdomotique.com/forums/12-projets-et-personnalisations/)
 - **Sujet :** https://forumdomotique.com/forums/topic/4151-version-fran%C3%A7aise-de-%C2%AB-home-assistant-made-me-do-it-%C2%BB-pour-rire-en-famille/
-- **Auteur :** XAV59213
-- **Message :** 16 décembre 2026 à 09:24 (Europe/Paris)
+- **Auteur du premier message du sujet :** XAV59213
+- **Messages de XAV59213 dans ce sujet :** 2
+- **Premier message de XAV59213 :** 16 décembre 2026 à 09:24 (Europe/Paris)
+- **Dernier message de XAV59213 :** 17 décembre 2026 à 09:44 (Europe/Paris)
+
+---
+
+## Message 1 — 16 décembre 2026 à 09:24 (Europe/Paris)
+
 - **Identifiant :** `5668`
 - **Lien :** https://forumdomotique.com/forums/topic/4151-version-fran%C3%A7aise-de-%C2%AB-home-assistant-made-me-do-it-%C2%BB-pour-rire-en-famille/?do=findComment&comment=5668
 
@@ -35,3 +42,19 @@ C’est aussi sur ma vitrine : [https://xav59213.github.io/forumdomotique/](http
 
 🏠 Ma vitrine : [xav59213.github.io/forumdomotique](https://xav59213.github.io/forumdomotique/)
 🔌 [Mes intégrations](https://xav59213.github.io/forumdomotique/mes-integrations/) · 📘 [Tutos et guides](https://xav59213.github.io/forumdomotique/guides/) · ☕ [Le coin bistrot](https://xav59213.github.io/forumdomotique/coin-bistrot-de-la-domotique/)
+
+---
+
+## Message 2 — 17 décembre 2026 à 09:44 (Europe/Paris)
+
+- **Identifiant :** `5702`
+- **Lien :** https://forumdomotique.com/forums/topic/4151-version-fran%C3%A7aise-de-%C2%AB-home-assistant-made-me-do-it-%C2%BB-pour-rire-en-famille/?do=findComment&comment=5702
+
+Merci beaucoup, JoeEdison, pour ce gentil mot ! Je suis ravi que cette petite version française t'ait fait rire autant que ma famille. C'est tout le plaisir de la domotique : elle nous rend parfois de fiers services, et sait aussi nous offrir de bons moments de détente.
+
+— XAV59213
+
+🏠 Ma vitrine : [xav59213.github.io/forumdomotique](https://xav59213.github.io/forumdomotique/)
+🔌 [Mes intégrations](https://xav59213.github.io/forumdomotique/mes-integrations/) · 📘 [Tutos et guides](https://xav59213.github.io/forumdomotique/guides/) · ☕ [Le coin bistrot](https://xav59213.github.io/forumdomotique/coin-bistrot-de-la-domotique/)
+
+---
