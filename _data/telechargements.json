@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-17T23:06:56+01:00",
-  "generated_fr": "17 décembre 2026 à 23:06",
-  "generated_date_fr": "17 décembre 2026",
+  "generated": "2026-12-18T06:25:19+01:00",
+  "generated_fr": "18 décembre 2026 à 06:25",
+  "generated_date_fr": "18 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 6395,
-  "total_label": "6 395",
+  "total": 6398,
+  "total_label": "6 398",
   "official_hacs": 8,
   "depots": {
     "nuki_accesxa": {
@@ -15,8 +15,8 @@
       "page": "/mes-integrations/nuki-accesxa/",
       "official": false,
       "has_downloads": true,
-      "downloads": 111,
-      "label": "111",
+      "downloads": 113,
+      "label": "113",
       "release_count": 23,
       "asset_count": 23,
       "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3166,
-      "label": "3 166",
+      "downloads": 3167,
+      "label": "3 167",
       "release_count": 156,
       "asset_count": 52,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3166,
-      "label": "3 166",
+      "downloads": 3167,
+      "label": "3 167",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -223,8 +223,8 @@
       "name": "Nuki Accès XA",
       "page": "/mes-integrations/nuki-accesxa/",
       "official": false,
-      "downloads": 111,
-      "label": "111",
+      "downloads": 113,
+      "label": "113",
       "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
     },
     {
