@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-19T01:28:28+01:00",
-  "generated_fr": "19 décembre 2026 à 01:28",
+  "generated": "2026-12-19T06:14:46+01:00",
+  "generated_fr": "19 décembre 2026 à 06:14",
   "generated_date_fr": "19 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 6452,
-  "total_label": "6 452",
+  "total": 6454,
+  "total_label": "6 454",
   "official_hacs": 9,
   "depots": {
     "nuki_accesxa": {
@@ -39,8 +39,8 @@
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 620,
-      "label": "620",
+      "downloads": 622,
+      "label": "622",
       "release_count": 113,
       "asset_count": 81,
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
@@ -187,8 +187,8 @@
       "name": "Chauffage fil pilote FR",
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
-      "downloads": 620,
-      "label": "620",
+      "downloads": 622,
+      "label": "622",
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
     },
     {
