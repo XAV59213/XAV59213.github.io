@@ -4,7 +4,7 @@
 - name: Nuki Accès XA
   repo: nuki_accesxa
   version: "0.16.2"
-  official: false
+  official: true
   nouveau: true
   blurb: Codes Keypad Nuki pour la maison principale et les locations, via l’API
     Nuki Web.

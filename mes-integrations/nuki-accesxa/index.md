@@ -5,7 +5,7 @@ description: "Nuki Accès XA : intégration HACS qui crée et supprime les codes
 image: /mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa.jpg
 cover_alt: "Couverture : Nuki Accès XA, l’intégration HACS qui gère les accès de votre Nuki dans Home Assistant"
 date: 2026-12-06
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 github_repo: nuki_accesxa
 depot: nuki_accesxa
 permalink: /mes-integrations/nuki-accesxa/
@@ -58,6 +58,8 @@ cas_usage:
 
 Créer un code pour un voyageur, le supprimer au départ, savoir qui est passé et quand, ne jamais atteindre la limite des 200 codes du Keypad… Tout cela, l’application Nuki ne le fait pas toute seule, et Home Assistant non plus quand la serrure est branchée en Matter.
 
+> **Nuki Accès XA est désormais disponible dans la liste par défaut de HACS.** Il suffit de la chercher dans HACS pour l’installer.
+
 **Nuki Accès XA** est une nouvelle intégration que Xavier (XAV59213) publie sur GitHub. Elle s’installe avec HACS et pilote les **codes du Keypad Nuki** grâce à l’**API Nuki Web**, pour une **résidence principale** comme pour des **logements en location**.
 
 <div class="ha-callout info">
@@ -66,7 +68,7 @@ Créer un code pour un voyageur, le supprimer au départ, savoir qui est passé 
 <li><strong>Nom :</strong> Nuki Accès XA, domaine <code>nuki_accesxa</code>, dépôt <a href="https://github.com/XAV59213/nuki_accesxa">XAV59213/nuki_accesxa</a>.</li>
 <li><strong>Dernière version publiée :</strong> <a href="https://github.com/XAV59213/nuki_accesxa/releases/tag/v0.16.2">0.16.2</a> (14 décembre 2026, 14 h 28, heure de Paris), licence MIT, Home Assistant <strong>2026.8.0 ou plus récent</strong>.</li>
 <li><strong>Matériel prévu :</strong> Nuki Smart Lock Pro (5<sup>e</sup> génération) avec un Keypad 2 NFC. Les autres serrures et l’Opener du compte sont pris en charge, d’après la documentation du dépôt.</li>
-<li><strong>Installation :</strong> comme <strong>dépôt personnalisé</strong> dans HACS (elle n’est pas encore dans la liste par défaut).</li>
+<li><strong>Installation :</strong> directement depuis HACS, car elle figure dans la <strong>liste par défaut</strong>.</li>
 <li><strong>État :</strong> « quasiment terminée », et ouverte aux contributions.</li>
 </ul>
 </div>
@@ -154,6 +156,7 @@ Entre le 11 et le 14 décembre 2026, Nuki Accès XA est passé de la 0.13.1 à l
 - **Départ anticipé et état du séjour (0.16.0).** Une action `nuki_accesxa.early_checkout` et un bouton **Départ anticipé**, avec confirmation, sur la carte arrêtent le code du voyageur immédiatement ; ce départ est mémorisé, et le code n’est pas recréé. Un capteur **État du séjour**, pour chaque location, indique où en est le séjour, sans nom ni code. Après une erreur réseau ou un délai dépassé, l’intégration ne crée **aucun code en double**. Entre deux séjours consécutifs, les marges sont aussi bornées pour que deux codes de voyageurs ne soient jamais valables en même temps.
 - **Néerlandais relu (0.16.1).** Le néerlandais a été relu par Sjoerd Brenninkmeijer, de [Slimme-woning.nl](https://slimme-woning.nl/), et ses corrections sont appliquées au README, à l’interface, aux blueprints, aux cartes et aux notifications. Seuls les textes affichés changent.
 - **Carte sans CDN et calendriers sans blocage (0.16.2).** Cette version apporte deux corrections demandées par la relecture de la liste par défaut de HACS. La carte géographique embarque désormais **Leaflet 1.9.4** (licence BSD 2-Clause) : elle ne télécharge plus cette bibliothèque depuis le CDN unpkg et n’a donc plus besoin d’un CDN. Les calendriers sont lus en dehors de la boucle d’événements, ce qui ne bloque plus Home Assistant. L’usage ne change pas : la carte et la lecture des calendriers se comportent comme avant.
+- **Dans la liste par défaut de HACS (17 décembre 2026).** L’intégration a été acceptée dans la liste par défaut de HACS ([demande de fusion n° 15785](https://github.com/hacs/default/pull/15785)) : elle s’installe désormais sans passer par un dépôt personnalisé.
 
 ### Pour les deux
 
@@ -187,12 +190,11 @@ Entre le 11 et le 14 décembre 2026, Nuki Accès XA est passé de la 0.13.1 à l
 
 ## Installer Nuki Accès XA avec HACS
 
-Nuki Accès XA **n’est pas dans la liste par défaut de HACS** : on l’ajoute comme [dépôt personnalisé](https://hacs.xyz/docs/faq/custom_repositories/).
+Nuki Accès XA fait partie de la **liste par défaut de HACS** : plus besoin de l’ajouter comme dépôt personnalisé.
 
-1. Dans Home Assistant, ouvre **HACS**, puis le menu ⋮ en haut à droite, puis **Dépôts personnalisés**.
-2. Colle l’adresse `https://github.com/XAV59213/nuki_accesxa` et choisis la catégorie **Intégration**.
-3. Cherche **Nuki Accès XA** dans HACS, clique sur **Télécharger**, puis **redémarre Home Assistant**.
-4. Va dans **Paramètres → Appareils et services → Ajouter une intégration → Nuki Accès XA**.
+1. Dans Home Assistant, ouvre **HACS**.
+2. Cherche **Nuki Accès XA**, ouvre la fiche, puis clique sur **Télécharger**.
+3. **Redémarre Home Assistant**.
 
 Raccourcis : [ouvrir le dépôt dans HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=XAV59213&repository=nuki_accesxa&category=integration) et [lancer la configuration](https://my.home-assistant.io/redirect/config_flow_start/?domain=nuki_accesxa). Pour une **installation manuelle**, copie le dossier `custom_components/nuki_accesxa` dans le dossier `custom_components` de ta configuration, puis redémarre.
 
