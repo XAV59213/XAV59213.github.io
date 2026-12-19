@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-19T18:07:15+01:00",
-  "generated_fr": "19 décembre 2026 à 18:07",
+  "generated": "2026-12-19T22:20:20+01:00",
+  "generated_fr": "19 décembre 2026 à 22:20",
   "generated_date_fr": "19 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 6486,
-  "total_label": "6 486",
+  "total": 6494,
+  "total_label": "6 494",
   "official_hacs": 9,
   "depots": {
     "nuki_accesxa": {
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3187,
-      "label": "3 187",
+      "downloads": 3191,
+      "label": "3 191",
       "release_count": 156,
       "asset_count": 52,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -39,8 +39,8 @@
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 635,
-      "label": "635",
+      "downloads": 637,
+      "label": "637",
       "release_count": 113,
       "asset_count": 81,
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
@@ -75,8 +75,8 @@
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 897,
-      "label": "897",
+      "downloads": 898,
+      "label": "898",
       "release_count": 24,
       "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
@@ -135,8 +135,8 @@
       "page": "/sujets/133-projet-piscine-besoin-de-testeur/messages.html",
       "official": false,
       "has_downloads": true,
-      "downloads": 29,
-      "label": "29",
+      "downloads": 30,
+      "label": "30",
       "release_count": 10,
       "asset_count": 8,
       "releases_url": "https://github.com/XAV59213/piscinexa/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3187,
-      "label": "3 187",
+      "downloads": 3191,
+      "label": "3 191",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -178,8 +178,8 @@
       "name": "Saints du Jour",
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
-      "downloads": 897,
-      "label": "897",
+      "downloads": 898,
+      "label": "898",
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
     },
     {
@@ -187,8 +187,8 @@
       "name": "Chauffage fil pilote FR",
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
-      "downloads": 635,
-      "label": "635",
+      "downloads": 637,
+      "label": "637",
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
     },
     {
@@ -241,8 +241,8 @@
       "name": "Piscinexa",
       "page": "/sujets/133-projet-piscine-besoin-de-testeur/messages.html",
       "official": false,
-      "downloads": 29,
-      "label": "29",
+      "downloads": 30,
+      "label": "30",
       "releases_url": "https://github.com/XAV59213/piscinexa/releases"
     },
     {
