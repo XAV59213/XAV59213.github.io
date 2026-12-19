@@ -63,7 +63,7 @@ Créer un code pour un voyageur, le supprimer au départ, savoir qui est passé 
 **Nuki Accès XA** est une nouvelle intégration que Xavier (XAV59213) publie sur GitHub. Elle s’installe avec HACS et pilote les **codes du Keypad Nuki** grâce à l’**API Nuki Web**, pour une **résidence principale** comme pour des **logements en location**.
 
 <div class="ha-callout info">
-<p><strong>En bref (état au 15 décembre 2026) :</strong></p>
+<p><strong>En bref (état au 19 décembre 2026) :</strong></p>
 <ul>
 <li><strong>Nom :</strong> Nuki Accès XA, domaine <code>nuki_accesxa</code>, dépôt <a href="https://github.com/XAV59213/nuki_accesxa">XAV59213/nuki_accesxa</a>.</li>
 <li><strong>Dernière version publiée :</strong> <a href="https://github.com/XAV59213/nuki_accesxa/releases/tag/v0.16.2">0.16.2</a> (14 décembre 2026, 14 h 28, heure de Paris), licence MIT, Home Assistant <strong>2026.8.0 ou plus récent</strong>.</li>
