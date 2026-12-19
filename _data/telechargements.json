@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-19T13:10:52+01:00",
-  "generated_fr": "19 décembre 2026 à 13:10",
+  "generated": "2026-12-19T18:07:15+01:00",
+  "generated_fr": "19 décembre 2026 à 18:07",
   "generated_date_fr": "19 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 6469,
-  "total_label": "6 469",
+  "total": 6486,
+  "total_label": "6 486",
   "official_hacs": 9,
   "depots": {
     "nuki_accesxa": {
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3180,
-      "label": "3 180",
+      "downloads": 3187,
+      "label": "3 187",
       "release_count": 156,
       "asset_count": 52,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -39,8 +39,8 @@
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 630,
-      "label": "630",
+      "downloads": 635,
+      "label": "635",
       "release_count": 113,
       "asset_count": 81,
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
@@ -51,8 +51,8 @@
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 942,
-      "label": "942",
+      "downloads": 944,
+      "label": "944",
       "release_count": 26,
       "asset_count": 9,
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
@@ -63,8 +63,8 @@
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 294,
-      "label": "294",
+      "downloads": 295,
+      "label": "295",
       "release_count": 26,
       "asset_count": 10,
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
@@ -75,8 +75,8 @@
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 896,
-      "label": "896",
+      "downloads": 897,
+      "label": "897",
       "release_count": 24,
       "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
@@ -99,8 +99,8 @@
       "page": "/sujets/4095-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 135,
-      "label": "135",
+      "downloads": 136,
+      "label": "136",
       "release_count": 47,
       "asset_count": 40,
       "releases_url": "https://github.com/XAV59213/starship_tracker/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3180,
-      "label": "3 180",
+      "downloads": 3187,
+      "label": "3 187",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -169,8 +169,8 @@
       "name": "Free Mobile SMS XA",
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
-      "downloads": 942,
-      "label": "942",
+      "downloads": 944,
+      "label": "944",
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
     },
     {
@@ -178,8 +178,8 @@
       "name": "Saints du Jour",
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
-      "downloads": 896,
-      "label": "896",
+      "downloads": 897,
+      "label": "897",
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
     },
     {
@@ -187,8 +187,8 @@
       "name": "Chauffage fil pilote FR",
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
-      "downloads": 630,
-      "label": "630",
+      "downloads": 635,
+      "label": "635",
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
     },
     {
@@ -196,8 +196,8 @@
       "name": "Jour Férié",
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
-      "downloads": 294,
-      "label": "294",
+      "downloads": 295,
+      "label": "295",
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
     },
     {
@@ -214,8 +214,8 @@
       "name": "Starship Tracker",
       "page": "/sujets/4095-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/messages.html",
       "official": true,
-      "downloads": 135,
-      "label": "135",
+      "downloads": 136,
+      "label": "136",
       "releases_url": "https://github.com/XAV59213/starship_tracker/releases"
     },
     {
