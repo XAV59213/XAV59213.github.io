@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-18T23:00:04+01:00",
-  "generated_fr": "18 décembre 2026 à 23:00",
-  "generated_date_fr": "18 décembre 2026",
+  "generated": "2026-12-19T01:28:28+01:00",
+  "generated_fr": "19 décembre 2026 à 01:28",
+  "generated_date_fr": "19 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 6450,
-  "total_label": "6 450",
-  "official_hacs": 8,
+  "total": 6452,
+  "total_label": "6 452",
+  "official_hacs": 9,
   "depots": {
     "nuki_accesxa": {
       "repo": "nuki_accesxa",
       "name": "Nuki Accès XA",
       "page": "/mes-integrations/nuki-accesxa/",
-      "official": false,
+      "official": true,
       "has_downloads": true,
       "downloads": 115,
       "label": "115",
@@ -39,8 +39,8 @@
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 618,
-      "label": "618",
+      "downloads": 620,
+      "label": "620",
       "release_count": 113,
       "asset_count": 81,
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
@@ -187,8 +187,8 @@
       "name": "Chauffage fil pilote FR",
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
-      "downloads": 618,
-      "label": "618",
+      "downloads": 620,
+      "label": "620",
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
     },
     {
@@ -222,7 +222,7 @@
       "repo": "nuki_accesxa",
       "name": "Nuki Accès XA",
       "page": "/mes-integrations/nuki-accesxa/",
-      "official": false,
+      "official": true,
       "downloads": 115,
       "label": "115",
       "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
