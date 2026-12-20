@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-19T22:20:20+01:00",
-  "generated_fr": "19 décembre 2026 à 22:20",
-  "generated_date_fr": "19 décembre 2026",
+  "generated": "2026-12-20T06:03:03+01:00",
+  "generated_fr": "20 décembre 2026 à 06:03",
+  "generated_date_fr": "20 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 6494,
-  "total_label": "6 494",
+  "total": 6501,
+  "total_label": "6 501",
   "official_hacs": 9,
   "depots": {
     "nuki_accesxa": {
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3191,
-      "label": "3 191",
+      "downloads": 3194,
+      "label": "3 194",
       "release_count": 156,
       "asset_count": 52,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -39,8 +39,8 @@
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 637,
-      "label": "637",
+      "downloads": 640,
+      "label": "640",
       "release_count": 113,
       "asset_count": 81,
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
@@ -75,8 +75,8 @@
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 898,
-      "label": "898",
+      "downloads": 899,
+      "label": "899",
       "release_count": 24,
       "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3191,
-      "label": "3 191",
+      "downloads": 3194,
+      "label": "3 194",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -178,8 +178,8 @@
       "name": "Saints du Jour",
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
-      "downloads": 898,
-      "label": "898",
+      "downloads": 899,
+      "label": "899",
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
     },
     {
@@ -187,8 +187,8 @@
       "name": "Chauffage fil pilote FR",
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
-      "downloads": 637,
-      "label": "637",
+      "downloads": 640,
+      "label": "640",
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
     },
     {
