@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-21T15:35:18+01:00",
-  "generated_fr": "21 décembre 2026 à 15:35",
+  "generated": "2026-12-21T16:24:59+01:00",
+  "generated_fr": "21 décembre 2026 à 16:24",
   "generated_date_fr": "21 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 6620,
-  "total_label": "6 620",
+  "total": 6631,
+  "total_label": "6 631",
   "official_hacs": 9,
   "depots": {
     "nuki_accesxa": {
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3243,
-      "label": "3 243",
+      "downloads": 3250,
+      "label": "3 250",
       "release_count": 160,
       "asset_count": 56,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -39,8 +39,8 @@
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 675,
-      "label": "675",
+      "downloads": 679,
+      "label": "679",
       "release_count": 122,
       "asset_count": 89,
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3243,
-      "label": "3 243",
+      "downloads": 3250,
+      "label": "3 250",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -187,8 +187,8 @@
       "name": "Chauffage fil pilote FR",
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
-      "downloads": 675,
-      "label": "675",
+      "downloads": 679,
+      "label": "679",
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
     },
     {
