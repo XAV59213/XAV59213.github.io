@@ -23,6 +23,10 @@ seo:
 **Médias d’origine indisponibles.** Les 4 images et le PDF joints au message d’origine étaient hébergés sur litter.catbox.moe, un hébergeur temporaire : ils ont expiré. Ils sont remplacés ici par des visuels équivalents et un PDF reconstitué.
 </div>
 
+<div class="ha-callout info" markdown="1">
+**Mise à jour (21 décembre 2026).** Ce guide a été écrit pour la version 28.8.24 ; son texte d’origine est conservé tel quel ci-dessous. La version actuelle est la **[28.8.120](https://github.com/XAV59213/freebox_homexa/releases/tag/28.8.120)**, et Freebox Homexa fait désormais partie de la **bibliothèque officielle de HACS** : il suffit de rechercher « Freebox Homexa » dans HACS, sans ajouter de dépôt personnalisé. Les compléments datés (installation manuelle, cartes Lovelace et panneau latéral, exemples d’automatisations, FAQ, documentation de référence) se trouvent [en fin de page](#complements-du-21-decembre-2026).
+</div>
+
 # Guide utilisateur Freebox Homexa — de l’installation à l’utilisation (v28.8.24)
 
 <!-- Bannière reconstituée (l’original hx4wox.jpg est introuvable) à partir des visuels du dépôt et des photos d’appairage. -->
@@ -187,3 +191,108 @@ Exemples concrets :
 Logs : Paramètres → Système → Journaux, filtre `freebox_homexa`.
 
 Licence MIT. Vos retours (modèle de box, Player, nombre de répéteurs) font avancer la suite.
+
+---
+
+## Compléments du 21 décembre 2026
+{: #complements-du-21-decembre-2026}
+
+*Les sections suivantes ont été ajoutées le 21 décembre 2026 pour la version 28.8.120. Elles complètent le guide d’origine sans le modifier.*
+
+### Installation manuelle (sans HACS)
+
+1. Téléchargez l’archive `freebox_homexa.zip` depuis la [dernière release GitHub](https://github.com/XAV59213/freebox_homexa/releases/latest).
+2. Copiez le dossier `custom_components/freebox_homexa` dans `/config/custom_components/` de votre Home Assistant.
+3. Redémarrez Home Assistant.
+
+### Cartes Lovelace et panneau latéral
+
+L’intégration embarque **6 cartes Lovelace**, enregistrées automatiquement : aucune ressource JavaScript à déclarer à la main.
+
+| Carte | Rôle |
+| --- | --- |
+| `custom:freebox-server-card` | État de la connexion, santé système (températures, ventilateurs), débits, appels manqués, redémarrage |
+| `custom:freebox-homexa-card` | Vue d’ensemble et pilotage : alarme, Player, éléments Freebox Home |
+| `custom:homexa-calls-card` | Historique des appels et appels manqués |
+| `custom:homexa-phone-card` | Sonnerie FXS/DECT, messagerie vocale, lecture sur un lecteur multimédia |
+| `custom:homexa-tnt-card` | Guide des programmes TNT et rappels (éditeur visuel) |
+| `custom:homexa-pvr-card` | Suivi et programmation des enregistrements TV (option PVR requise) |
+
+**Panneau latéral « Freebox Homexa ».** Activez l’option **Afficher le panneau latéral** dans **Configurer → Options générales** ; son titre est personnalisable et l’accès peut être réservé aux administrateurs. L’onglet **« Ma box »** affiche un rendu adapté au modèle détecté (**Delta Server**, **Player Devialet**, **Pop S**, illustration simplifiée pour les autres modèles), avec légendes des composants et mini-graphique des températures sur 24 h.
+
+Les blocs YAML complets de chaque carte sont dans la documentation : [Cartes Lovelace et panneau latéral](https://github.com/XAV59213/freebox_homexa/blob/main/docs/Cartes-Lovelace.md).
+
+### Exemples d’automatisations
+
+Adaptez les noms d’entités et le service `notify` à votre installation. Ajoutez `not_from: [unavailable, unknown]` aux déclencheurs `state` pour éviter un faux déclenchement quand la Freebox redémarre.
+
+**Sirène sur le Freebox Player quand l’alarme se déclenche**
+
+```yaml
+alias: Freebox — Sirène du Player si l'alarme se déclenche
+triggers:
+  - trigger: state
+    entity_id: alarm_control_panel.systeme_d_alarme
+    to: triggered
+    not_from:
+      - unavailable
+      - unknown
+actions:
+  - action: media_player.play_media
+    target:
+      entity_id: media_player.freebox_player
+    data:
+      media_content_id: freebox_homexa://sound/alarme_sirene
+      media_content_type: audio/mpeg
+```
+
+**Sonnerie courte du téléphone fixe (port FXS) comme alerte sonore** (droit Téléphonie requis dans Freebox OS)
+
+```yaml
+alias: Freebox — Sonnerie FXS courte sur alerte
+triggers:
+  - trigger: state
+    entity_id: binary_sensor.sonnette_entree
+    to: "on"
+actions:
+  - action: freebox_homexa.start_fxs_ring
+    data:
+      duration: 5
+```
+
+**Notification mobile sur appel manqué**
+
+```yaml
+alias: Freebox — Notification d'appel manqué
+triggers:
+  - trigger: event
+    event_type: freebox_homexa_missed_call
+actions:
+  - action: notify.mobile_app_mon_telephone
+    data:
+      title: Appel manqué sur la Freebox
+      message: "Appel manqué reçu (consultez la carte Homexa Appels)."
+```
+
+D’autres exemples (Wi-Fi coupé la nuit, enregistrement TV, messagerie vocale) : [Exemples d’automatisations](https://github.com/XAV59213/freebox_homexa/blob/main/docs/Automatisations.md).
+
+### FAQ
+
+**Faut-il encore ajouter un dépôt personnalisé dans HACS ?**  
+Non. Freebox Homexa est dans la bibliothèque officielle de HACS : recherchez « Freebox Homexa ». La méthode par dépôt personnalisé décrite plus haut reste valable mais n’est plus nécessaire.
+
+**Peut-on garder l’intégration officielle Freebox en parallèle ?**  
+C’est possible, mais si l’intervalle Home est réduit à 5 secondes, mieux vaut désactiver l’intégration officielle pour ne pas multiplier les requêtes vers la box.
+
+**Pourquoi je ne vois pas les enregistrements TV (PVR) ?**  
+L’option **Enregistrements TV (PVR)** est désactivée par défaut. Activez-la dans **Configurer** et accordez le droit PVR dans Freebox OS.
+
+**Où sont les débits reçus/émis des ports LAN ?**  
+Ces entités sont créées désactivées pour alléger les interrogations de la box. Activez-les dans les entités du Freebox Server si besoin.
+
+**Pourquoi les numéros n’apparaissent-ils pas dans les événements d’appel ?**  
+Par confidentialité, l’option **Inclure le numéro dans les événements** est décochée par défaut. Sans contact connu, l’événement indique « Inconnu ».
+
+<div class="ha-callout info" markdown="1">
+**Documentation de référence.** Le détail technique (entités, configuration, compatibilité, dépannage) est tenu à jour dans la [documentation du dépôt](https://github.com/XAV59213/freebox_homexa/blob/main/docs/Home.md) ([dossier docs/](https://github.com/XAV59213/freebox_homexa/tree/main/docs)) et dans le [wiki Freebox Homexa](https://github.com/XAV59213/freebox_homexa/wiki).
+</div>
