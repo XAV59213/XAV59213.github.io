@@ -99,6 +99,16 @@ Depuis ma première présentation de décembre 2025, elle a énormément évolu�
 ![La carte Chauffage Fil Pilote](images/carte-chauffage.jpg)
 <!-- source : https://raw.githubusercontent.com/XAV59213/chauffage/main/docs/images/carte-chauffage.jpg -->
 
+<a id="panneau-chauffage"></a>
+### 🆕 Nouveau : le panneau Chauffage dans le menu de Home Assistant (v3.3.0)
+
+Depuis la [**v3.3.0**](https://github.com/XAV59213/chauffage/releases/tag/v3.3.0), l’intégration s’installe aussi dans le **menu de gauche de Home Assistant**, sous l’icône d’un petit radiateur. Un clic suffit pour embrasser toute la maison d’un seul regard : les pièces qui chauffent, le temps de chauffe et la consommation du jour, les alertes (fenêtre ouverte, ordre non supporté), le thermostat central et chaque radiateur, que l’on peut ajuster sur place. Il s’appuie sur les nouveautés de la v3.2.2 : un Éco enfin régulé sur sa propre consigne, un mode Vacances avec garde-fou hors-gel, l’Arrêt en cas de fenêtre ouverte et une gestion plus fine de l’absence.
+
+Il apparaît après la mise à jour par HACS et un redémarrage de Home Assistant.
+
+![Le panneau Chauffage de Home Assistant : pièces en chauffe, consommation du jour, alertes, thermostat central et radiateurs par pièce](images/panneau-chauffage-menu-ha.jpg)
+*Le panneau Chauffage, présenté ici avec des données d’exemple.*
+
 ### 🤔 Le fil pilote, c’est quoi au juste ?
 
 La plupart des radiateurs électriques installés en France ont un petit fil supplémentaire, souvent noir ou gris : le **fil pilote**. En envoyant un signal sur ce fil, on dit au radiateur dans quel mode se mettre : **Confort, Confort -1 °C, Confort -2 °C, Éco, Hors-gel ou Arrêt**. C’est ce qu’on appelle les « 6 ordres ».
