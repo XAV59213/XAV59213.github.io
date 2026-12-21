@@ -13,9 +13,9 @@ seo:
 - **Catégorie :** [Projets et Personnalisations](https://forumdomotique.com/forums/12-projets-et-personnalisations/)
 - **Sujet :** https://forumdomotique.com/forums/topic/4151-version-fran%C3%A7aise-de-%C2%AB-home-assistant-made-me-do-it-%C2%BB-pour-rire-en-famille/
 - **Auteur du premier message du sujet :** XAV59213
-- **Messages de XAV59213 dans ce sujet :** 2
+- **Messages de XAV59213 dans ce sujet :** 4
 - **Premier message de XAV59213 :** 16 décembre 2026 à 09:24 (Europe/Paris)
-- **Dernier message de XAV59213 :** 17 décembre 2026 à 09:44 (Europe/Paris)
+- **Dernier message de XAV59213 :** 21 décembre 2026 à 09:41 (Europe/Paris)
 
 ---
 
@@ -51,6 +51,40 @@ C’est aussi sur ma vitrine : [https://xav59213.github.io/forumdomotique/](http
 - **Lien :** https://forumdomotique.com/forums/topic/4151-version-fran%C3%A7aise-de-%C2%AB-home-assistant-made-me-do-it-%C2%BB-pour-rire-en-famille/?do=findComment&comment=5702
 
 Merci beaucoup, JoeEdison, pour ce gentil mot ! Je suis ravi que cette petite version française t'ait fait rire autant que ma famille. C'est tout le plaisir de la domotique : elle nous rend parfois de fiers services, et sait aussi nous offrir de bons moments de détente.
+
+— XAV59213
+
+🏠 Ma vitrine : [xav59213.github.io/forumdomotique](https://xav59213.github.io/forumdomotique/)
+🔌 [Mes intégrations](https://xav59213.github.io/forumdomotique/mes-integrations/) · 📘 [Tutos et guides](https://xav59213.github.io/forumdomotique/guides/) · ☕ [Le coin bistrot](https://xav59213.github.io/forumdomotique/coin-bistrot-de-la-domotique/)
+
+---
+
+## Message 3 — 18 décembre 2026 à 06:27 (Europe/Paris)
+
+- **Identifiant :** `5719`
+- **Lien :** https://forumdomotique.com/forums/topic/4151-version-fran%C3%A7aise-de-%C2%AB-home-assistant-made-me-do-it-%C2%BB-pour-rire-en-famille/?do=findComment&comment=5719
+
+Avec plaisir ✌️
+
+---
+
+## Message 4 — 21 décembre 2026 à 09:41 (Europe/Paris)
+
+- **Identifiant :** `5765`
+- **Lien :** https://forumdomotique.com/forums/topic/4151-version-fran%C3%A7aise-de-%C2%AB-home-assistant-made-me-do-it-%C2%BB-pour-rire-en-famille/?do=findComment&comment=5765
+
+Merci, JoeEdison, pour ce retour d'une grande précision : radiateurs, modules NodOn, sondes Sonoff, presets testés un à un… c'est exactement le genre de description qui permet de comprendre en quelques minutes ce qui se passe. Et tu n'as rien raté dans tes réglages : ce que tu observes en Eco est bien le comportement actuel de l'intégration.
+
+Voici comment elle raisonne aujourd'hui. Pour les ordres qui « chauffent », c'est-à-dire Confort, Confort -1 et Confort -2, elle régule avec ta sonde : sous la consigne, elle envoie l'ordre du preset ; dès que la pièce atteint la consigne, elle envoie Arrêt. C'est l'alternance Confort / Arrêt que tu vois bien en Confort.
+
+L'Eco, en revanche, est pour l'instant transmis tel quel au radiateur, sans régulation par la sonde. C'est alors le thermostat interne du radiateur qui reprend la main, avec son propre abaissement Eco : c'est précisément ce que ton écart de 9° vient régler (25 − 9 = 16 °C). Pendant ces plages, la consigne du thermostat virtuel n'a donc aucun effet. Même chose pour le Hors-gel, envoyé tel quel par sécurité.
+
+Pour Confort -1 et Confort -2, la régulation devrait bien être active, et ton module NodOn gère ces deux ordres. Si tes radiateurs restent en Eco sur ces plages, la piste la plus probable est le programme lui-même : calendrier inactif ou indisponible, absence détectée… Pour en avoir le cœur net, peux-tu me dire, pendant une plage Confort -1 :
+- le motif et l'ordre affichés dans l'historique de décision de la pièce ;
+- si le journal contient le message « Aucun mode fil pilote correspondant » ;
+- l'état réel du sélecteur fil pilote de ton module.
+
+Ta remarque est très juste, et elle me donne de belles idées : je prépare une évolution pour que l'Eco soit lui aussi régulé sur sa propre consigne (Eco sous la consigne, Arrêt au-dessus), avec quelques autres améliorations autour de l'absence, des fenêtres ouvertes et d'un mode vacances. Merci encore de m'aider à faire progresser l'intégration !
 
 — XAV59213
 
