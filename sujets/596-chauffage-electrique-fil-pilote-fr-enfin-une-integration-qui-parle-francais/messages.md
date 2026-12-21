@@ -3,7 +3,7 @@ title: "Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle
 description: "Je vous présente Chauffage Électrique Fil Pilote FR , une intégration Home Assistant 100 % locale spécialement conçue pour les radiateurs à fil pilote 6…"
 image: /sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/images/og-partage.jpg
 date: 2025-12-09
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-21
 github_repo: chauffage
 depot: chauffage
 pdf: /sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/integration-chauffage.pdf
@@ -84,6 +84,11 @@ cas_usage:
 </section>
 
 # Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !
+
+<div class="ha-callout info">
+<p><strong>Mise à jour (état au 21 décembre 2026) :</strong> Chauffage Électrique Fil Pilote FR est désormais en version <a href="https://github.com/XAV59213/chauffage/releases/tag/v3.3.7"><strong>v3.3.7</strong></a>. L’intégration ajoute un <strong>panneau latéral « Chauffage »</strong> dans le menu gauche de Home Assistant (<code>electric-heater-panel</code>) avec suivi par période, courbes de températures, consommation, puissance, sondes et journal d’activité, ainsi que le correctif hors-gel de la v3.2.1. <a href="#mise-a-jour-21-decembre-2026">Voir le détail ci-dessous</a>.</p>
+</div>
+
 
 Salut la communauté 👋
 
@@ -217,6 +222,55 @@ Désolé pour le délai ! Le thermostat central se crée à la première étape 
 ### 📚 Documentation
 
 Le dépôt contient un wiki complet en français : [Configuration](https://github.com/XAV59213/chauffage/blob/main/wiki/Configuration.md), [Fonctionnement](https://github.com/XAV59213/chauffage/blob/main/wiki/Fonctionnement.md), [Carte](https://github.com/XAV59213/chauffage/blob/main/wiki/Carte.md), [Dépannage](https://github.com/XAV59213/chauffage/blob/main/wiki/Depannage.md).
+
+
+---
+
+<a id="mise-a-jour-21-decembre-2026"></a>
+## Mise à jour (21 décembre 2026) : panneau latéral Chauffage (version v3.3.7) et correctifs récents
+
+Depuis la version **v3.3.0** (21 décembre 2026), l’intégration enregistre automatiquement un **panneau latéral « Chauffage »** dans la barre gauche de Home Assistant (composant `electric-heater-panel`, chemin `/chauffage`, icône `mdi:radiator`), via `panel_custom`. Aucune ressource Lovelace ni configuration YAML n’est nécessaire.
+
+<figure class="apercu-carte">
+  <a href="images/panneau-chauffage.png">
+    <picture>
+      <source type="image/webp" srcset="images/panneau-chauffage.webp">
+      <img src="images/panneau-chauffage.png" alt="Panneau latéral Chauffage dans le menu gauche de Home Assistant : vue globale, thermostat central, grille des radiateurs, courbes de température, consommation, puissance, sondes, répartition et journal d’activité" width="1280" height="3152" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption>Le panneau latéral « Chauffage » en version v3.3.5+ (données d’exemple issues du dépôt GitHub XAV59213/chauffage)</figcaption>
+</figure>
+
+### Ce qu’apporte le panneau latéral
+
+Compatible thème clair/sombre et responsive mobile/PC, le panneau s’appuie directement sur les statistiques longue durée de Home Assistant (`recorder/statistics_during_period`), sans dépendance externe :
+
+- **Vue globale et barre « Période »** : pièces en chauffe, temps de chauffe, consommation et alertes actives (fenêtres ouvertes, sondes indisponibles, surchauffe, détecteur instable, ordre fil pilote non supporté). La barre Période en haut (**Aujourd’hui / 7 jours / 30 jours / 12 mois**) pilote les indicateurs, les tuiles radiateurs et la répartition.
+- **Un onglet par bâtiment** : thermostat central interactif (mode, préréglage, consigne), interrupteur **Mode Vacances** avec date de fin facultative, présence, calendrier et saison.
+- **Grille des radiateurs** : température, consigne, ordre fil pilote réel, `motif_ordre`, temps de chauffe, consommation de la période, alertes et contrôles rapides.
+- **Températures des pièces** (v3.3.5) : une courbe par pièce avec consigne en pointillés sur 24 h, moyenne et bande min/max sur 7 jours, 30 jours ou 12 mois, légende cliquable et bascule Température / Humidité.
+- **Consommation et puissance par radiateur** (v3.3.5) : temps de chauffe et kWh par pièce (compteur réel ou estimation, ligne Total), et mini-cartes de puissance instantanée en W avec courbe de la période lorsque le compteur lié expose un capteur de puissance.
+- **Sondes** (v3.3.5) : température, humidité et niveau de pile de la sonde de chaque pièce, mise en évidence en cas d’indisponibilité.
+- **Répartition & Historique** (v3.3.3) : consommation et temps de chauffe par pièce et par bâtiment, graphique dans le temps et vue **Par année** (années civiles disponibles, avec détail par pièce et par bâtiment).
+- **Journal d’activité** (v3.3.3) : événements des 7 derniers jours (changements de mode, décisions fil pilote et motif, fenêtres, absence, mode Vacances), filtrables par bâtiment ou par radiateur.
+
+### Activation et options
+
+Le panneau est **activé par défaut** dès la mise à jour via HACS et le redémarrage de Home Assistant. Ses options se règlent sur le thermostat central dans **Paramètres > Appareils et services > Chauffage Électrique Fil Pilote FR > Configurer** :
+
+```text
+Paramètres > Appareils et services > Chauffage Électrique Fil Pilote FR > Configurer (thermostat central)
+  - panel_enabled    : afficher ou masquer le panneau latéral (activé par défaut)
+  - panel_title      : titre dans le menu gauche (par défaut : "Chauffage")
+  - panel_admin_only : réserver aux administrateurs (désactivé par défaut)
+```
+
+### Nouveautés et correctifs datés
+
+- **21 décembre 2026 — [v3.3.7](https://github.com/XAV59213/chauffage/releases/tag/v3.3.7)** : correctif sur « Conso aujourd’hui » (le total cumulé du bâtiment ne baisse plus pendant un redémarrage, évitant une fausse remise à zéro dans les statistiques ; le panneau utilise les capteurs du jour pour Aujourd’hui et la somme des compteurs des pièces pour 7 jours, 30 jours, 12 mois et Par année).
+- **21 décembre 2026 — [v3.3.0](https://github.com/XAV59213/chauffage/releases/tag/v3.3.0) à [v3.3.5](https://github.com/XAV59213/chauffage/releases/tag/v3.3.5)** : lancement du panneau latéral « Chauffage », puis ajout de la barre Période, de « Répartition & Historique » (avec vue Par année), du Journal d’activité et des blocs Températures/Humidité des pièces, Consommation par radiateur, Puissance des radiateurs et Sondes.
+- **21 décembre 2026 — [v3.2.2](https://github.com/XAV59213/chauffage/releases/tag/v3.2.2)** : Éco régulé sur sa consigne (`regulate_eco`), Mode Vacances par bâtiment avec date de fin et garde-fou hors-gel à 7 °C, prise en charge des entités `person` et `group` pour l’absence avec délai `away_delay`, repli automatique vers Confort si un relais ne gère pas Confort-1 / Confort-2, et attribut de diagnostic `motif_ordre`.
+- **18 décembre 2026 — [v3.2.1](https://github.com/XAV59213/chauffage/releases/tag/v3.2.1)** : correctif en mode hors-gel — une chauffe destinée à maintenir la pièce autour de 7,5 °C n’est plus signalée comme « le radiateur n’obéit pas au fil pilote » et ne force plus l’arrêt ; l’alerte reste active si la pièce est nettement au-dessus de la consigne hors-gel.
 
 ### 🔗 Liens
 

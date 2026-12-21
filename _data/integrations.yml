@@ -16,7 +16,7 @@
     url: /contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html
 - name: Freebox Homexa
   repo: freebox_homexa
-  version: "28.8.116"
+  version: "28.8.120"
   official: true
   blurb: Toute votre Freebox dans Home Assistant, désormais dans la bibliothèque officielle
     de HACS.
@@ -34,7 +34,7 @@
     url: /sujets/4063-freebox-homexa-passe-en-28864/messages.html
 - name: Chauffage fil pilote FR
   repo: chauffage
-  version: "3.2.0"
+  version: "3.3.7"
   official: true
   blurb: Pilotez vos radiateurs électriques à fil pilote en local, sans cloud.
   image: /sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/images/IMG_6431.jpeg

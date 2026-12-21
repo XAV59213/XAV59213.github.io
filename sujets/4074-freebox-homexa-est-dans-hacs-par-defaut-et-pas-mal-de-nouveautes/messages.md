@@ -3,7 +3,7 @@ title: "**Freebox Homexa est dans HACS par défaut 🎉 (et pas mal de nouveaut�
 description: "Bonne nouvelle : Freebox Homexa est enfin dans la bibliothèque HACS officielle ! frenck a fait une revue complète du code, il m'a demandé quelques…"
 image: /sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/images/IMG_7808.png
 date: 2026-11-02
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-21
 github_repo: freebox_homexa
 depot: freebox_homexa
 pdf: /sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/integration-freebox_homexa.pdf
@@ -65,6 +65,11 @@ cas_usage:
 </section>
 
 # **Freebox Homexa est dans HACS par défaut 🎉 (et pas mal de nouveautés)**
+
+<div class="ha-callout info">
+<p><strong>Mise à jour (état au 21 décembre 2026) :</strong> Freebox Homexa est désormais en version <a href="https://github.com/XAV59213/freebox_homexa/releases/tag/28.8.120"><strong>28.8.120</strong></a>. Un <strong>panneau latéral dédié</strong> dans le menu gauche de Home Assistant (<code>freebox-homexa-panel</code>) regroupe désormais toute la Freebox au même endroit, avec un nouvel onglet TV et un onglet « Ma box ». <a href="#mise-a-jour-21-decembre-2026">Voir le détail ci-dessous</a>.</p>
+</div>
+
 
 Bonjour à tous 👋
 
@@ -161,6 +166,50 @@ Les options (suivi des appareils connectés, signal Wi-Fi, intervalle du pack Ho
 - [Guide utilisateur complet]({{ site.baseurl }}/contenus/guides/guide-utilisateur-freebox-homexa/article.html) (écrit pour la 28.8.24, toujours valable pour l’essentiel)
 - [La présentation d’origine du projet (avril 2025)](https://forumdomotique.com/forums/topic/101-pr%C3%A9sentation-du-projet-freebox_homexa/)
 - Wiki du projet : <https://github.com/XAV59213/freebox_homexa/wiki>
+
+
+---
+
+<a id="mise-a-jour-21-decembre-2026"></a>
+## Mise à jour (21 décembre 2026) : panneau latéral Freebox Homexa (version 28.8.120)
+
+Depuis la version **28.8.117** (21 décembre 2026), Freebox Homexa intègre un **panneau latéral** directement accessible depuis le menu gauche de Home Assistant (composant `freebox-homexa-panel`, chemin `/freebox-homexa`, icône `mdi:router-wireless`). Il est enregistré automatiquement par l’intégration via `panel_custom` : aucune ressource Lovelace ni configuration YAML n’est à ajouter.
+
+### Ce qu’apporte le panneau latéral
+
+Le panneau rassemble l’ensemble des données et commandes de la Freebox dans une vue dédiée, aux polices et icônes de Home Assistant, compatible thème clair ou sombre, responsive (onglets en bas de l’écran sur mobile) et traduite en 5 langues (FR, EN, DE, IT, NL). Avec plusieurs Freebox, un seul panneau s’affiche avec un sélecteur.
+
+- **En-tête** : indicateurs clés en haut de page, dont l’état de l’alarme, et actions rapides avec confirmation avant exécution.
+- **Accueil** : vue synthétique de l’état général de la box et des alertes.
+- **Ma box** (ajouté en 28.8.120) : rendu visuel propre au modèle de Freebox détecté automatiquement (Delta Server, Player Devialet ou Pop S ; illustration simplifiée pour les autres modèles), légendes pointant vers les composants de la box et températures avec mini-graphique sur 24 h.
+- **Réseau** : connexion, graphique des débits avec légende et historique, et état des ports LAN.
+- **Appareils** : appareils connectés présentés en tuiles avec type, adresse IP et connexion, tri, filtres de connexion et fiche détaillée ; les appareils hors ligne sont repliés pour garder la vue lisible.
+- **Wi-Fi** : état du Wi-Fi dans les actions, répéteurs Wi-Fi Free et clients associés.
+- **Téléphone** : appels traduits et groupés par jour, combinés DECT, sonneries et messagerie vocale (écoute, lecture sur le Player, marquer comme lu et supprimer).
+- **Maison** : équipements Freebox Home en tuiles, commandes des volets, alarme en sélecteur, niveaux de piles et alertes.
+- **TV** (ajouté en 28.8.119) : carrousel Homexa TNT (Carrousel, Favoris, Guide TV, Top films, Enregistrements PVR s’ils sont activés), commandes du Freebox Player (volume, Muet, YouTube, Netflix, Prime Video) et télécommande avec touches libellées.
+
+### Comment l’activer
+
+Le panneau latéral est **désactivé par défaut** afin de ne pas modifier votre barre latérale sans votre accord. Pour l’activer :
+
+1. Mettez à jour l’intégration via **HACS > Freebox Homexa > Mettre à jour** puis redémarrez Home Assistant.
+2. Ouvrez **Paramètres > Appareils et services > Freebox Homexa > Configurer**.
+3. Cochez l’option `panel_enabled`. Vous pouvez aussi personnaliser le titre affiché dans la barre gauche (`panel_title`, « Freebox Homexa » par défaut) et réserver l’accès aux administrateurs (`panel_admin_only`).
+
+```text
+Paramètres > Appareils et services > Freebox Homexa > Configurer
+  - panel_enabled    : activer le panneau latéral (désactivé par défaut)
+  - panel_title      : titre dans le menu gauche (par défaut : "Freebox Homexa")
+  - panel_admin_only : réserver aux administrateurs (désactivé par défaut)
+```
+
+### Nouveautés datées (21 décembre 2026)
+
+- **21 décembre 2026 — [28.8.120](https://github.com/XAV59213/freebox_homexa/releases/tag/28.8.120)** : nouvel onglet « Ma box » dans le panneau latéral (rendu spécifique Delta Server, Player Devialet et Pop S, légendes matérielles et mini-graphique des températures sur 24 h).
+- **21 décembre 2026 — [28.8.119](https://github.com/XAV59213/freebox_homexa/releases/tag/28.8.119)** : ajout de l’onglet TV (carrousel Homexa TNT, commandes du Player et télécommande libellée), révision de tous les onglets (alertes, DECT, appareils, Wi-Fi, ports LAN, piles) et suppression des doublons dans l’onglet Téléphone.
+- **21 décembre 2026 — [28.8.118](https://github.com/XAV59213/freebox_homexa/releases/tag/28.8.118)** : refonte complète du panneau latéral (polices et icônes Home Assistant, graphique des débits, tuiles appareils et Maison, barre d’onglets en bas sur mobile, thème clair ou sombre).
+- **21 décembre 2026 — [28.8.117](https://github.com/XAV59213/freebox_homexa/releases/tag/28.8.117)** : introduction du panneau latéral Freebox Homexa dans la barre gauche de Home Assistant (option `panel_enabled`, désactivé par défaut).
 
 ### 🔗 Liens
 
