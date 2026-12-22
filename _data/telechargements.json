@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-21T16:24:59+01:00",
-  "generated_fr": "21 décembre 2026 à 16:24",
-  "generated_date_fr": "21 décembre 2026",
+  "generated": "2026-12-22T01:37:49+01:00",
+  "generated_fr": "22 décembre 2026 à 01:37",
+  "generated_date_fr": "22 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 6631,
-  "total_label": "6 631",
+  "total": 6835,
+  "total_label": "6 835",
   "official_hacs": 9,
   "depots": {
     "nuki_accesxa": {
@@ -15,8 +15,8 @@
       "page": "/mes-integrations/nuki-accesxa/",
       "official": true,
       "has_downloads": true,
-      "downloads": 135,
-      "label": "135",
+      "downloads": 139,
+      "label": "139",
       "release_count": 25,
       "asset_count": 25,
       "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3250,
-      "label": "3 250",
+      "downloads": 3422,
+      "label": "3 422",
       "release_count": 160,
       "asset_count": 56,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -39,8 +39,8 @@
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 679,
-      "label": "679",
+      "downloads": 703,
+      "label": "703",
       "release_count": 122,
       "asset_count": 89,
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
@@ -75,8 +75,8 @@
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 902,
-      "label": "902",
+      "downloads": 903,
+      "label": "903",
       "release_count": 24,
       "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
@@ -99,8 +99,8 @@
       "page": "/sujets/4095-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 138,
-      "label": "138",
+      "downloads": 141,
+      "label": "141",
       "release_count": 47,
       "asset_count": 40,
       "releases_url": "https://github.com/XAV59213/starship_tracker/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3250,
-      "label": "3 250",
+      "downloads": 3422,
+      "label": "3 422",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -178,8 +178,8 @@
       "name": "Saints du Jour",
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
-      "downloads": 902,
-      "label": "902",
+      "downloads": 903,
+      "label": "903",
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
     },
     {
@@ -187,8 +187,8 @@
       "name": "Chauffage fil pilote FR",
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
-      "downloads": 679,
-      "label": "679",
+      "downloads": 703,
+      "label": "703",
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
     },
     {
@@ -214,8 +214,8 @@
       "name": "Starship Tracker",
       "page": "/sujets/4095-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/messages.html",
       "official": true,
-      "downloads": 138,
-      "label": "138",
+      "downloads": 141,
+      "label": "141",
       "releases_url": "https://github.com/XAV59213/starship_tracker/releases"
     },
     {
@@ -223,8 +223,8 @@
       "name": "Nuki Accès XA",
       "page": "/mes-integrations/nuki-accesxa/",
       "official": true,
-      "downloads": 135,
-      "label": "135",
+      "downloads": 139,
+      "label": "139",
       "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
     },
     {
