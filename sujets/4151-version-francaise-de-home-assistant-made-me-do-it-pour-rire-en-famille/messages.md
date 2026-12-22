@@ -13,9 +13,9 @@ seo:
 - **Catégorie :** [Projets et Personnalisations](https://forumdomotique.com/forums/12-projets-et-personnalisations/)
 - **Sujet :** https://forumdomotique.com/forums/topic/4151-version-fran%C3%A7aise-de-%C2%AB-home-assistant-made-me-do-it-%C2%BB-pour-rire-en-famille/
 - **Auteur du premier message du sujet :** XAV59213
-- **Messages de XAV59213 dans ce sujet :** 4
+- **Messages de XAV59213 dans ce sujet :** 5
 - **Premier message de XAV59213 :** 16 décembre 2026 à 09:24 (Europe/Paris)
-- **Dernier message de XAV59213 :** 21 décembre 2026 à 09:41 (Europe/Paris)
+- **Dernier message de XAV59213 :** 22 décembre 2026 à 11:57 (Europe/Paris)
 
 ---
 
@@ -90,5 +90,21 @@ Ta remarque est très juste, et elle me donne de belles idées : je prépare une
 
 🏠 Ma vitrine : [xav59213.github.io/forumdomotique](https://xav59213.github.io/forumdomotique/)
 🔌 [Mes intégrations](https://xav59213.github.io/forumdomotique/mes-integrations/) · 📘 [Tutos et guides](https://xav59213.github.io/forumdomotique/guides/) · ☕ [Le coin bistrot](https://xav59213.github.io/forumdomotique/coin-bistrot-de-la-domotique/)
+
+---
+
+## Message 5 — 22 décembre 2026 à 11:57 (Europe/Paris)
+
+- **Identifiant :** `5797`
+- **Lien :** https://forumdomotique.com/forums/topic/4151-version-fran%C3%A7aise-de-%C2%AB-home-assistant-made-me-do-it-%C2%BB-pour-rire-en-famille/?do=findComment&comment=5797
+
+Merci Joe, prends tout ton temps pour tester Confort -1, je suis curieux de ton retour.
+
+Bonne nouvelle en attendant : la v3.2.2 est sortie, avec l'Éco enfin régulé sur sa propre consigne, un mode Vacances et l'arrêt de la pièce quand une fenêtre est ouverte. Et depuis la 3.3, il y a même un panneau « Chauffage » dans le menu de gauche de Home Assistant : je le présente [ici](https://forumdomotique.com/forums/topic/4238-chauffage-fil-pilote-un-panneau-%C2%AB-chauffage-%C2%BB-sinvite-dans-la-barre-lat%C3%A9rale-de-home-assistant/). Si tu mets à jour, prends la 3.3.2 ou une version plus récente.
+
+— XAV59213
+
+🏠 Ma vitrine : [xav59213.github.io](https://xav59213.github.io/)
+🔌 [Mes intégrations](https://xav59213.github.io/mes-integrations/) · 📘 [Tutos et guides](https://xav59213.github.io/guides/) · ☕ [Le coin bistrot](https://xav59213.github.io/coin-bistrot-de-la-domotique/)
 
 ---
