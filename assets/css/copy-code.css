@@ -1,0 +1,51 @@
+/* Bouton « Copier » des blocs de code.
+   À ajouter au site public : soit un <link> vers ce fichier dans
+   _includes/head-custom.html, soit le contenu recopié à la fin de
+   assets/css/style.scss. */
+.code-copy-wrap {
+  position: relative;
+  margin: 0;
+}
+.code-copy-wrap .highlighter-rouge {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.code-copy-wrap + .code-copy-wrap {
+  margin-top: 0.85rem;
+}
+.code-copy-btn {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.4rem;
+  z-index: 2;
+  font: 600 0.8rem/1.1 system-ui, "Source Sans 3", "Source Sans Pro", sans-serif;
+  padding: 0.38rem 0.7rem;
+  min-height: 2rem;
+  min-width: 4.2rem;
+  border: 1px solid #c6e8f8;
+  border-radius: 6px;
+  background: #fff;
+  color: #0277bd;
+  cursor: pointer;
+}
+.code-copy-btn:hover,
+.code-copy-btn:focus-visible {
+  background: #eef8fd;
+  outline: 2px solid #0288d1;
+  outline-offset: 1px;
+}
+.code-copy-btn.is-copied {
+  color: #0b6b36;
+  border-color: #a5d6a7;
+  background: #e8f7ee;
+}
+.code-copy-wrap pre {
+  padding-right: 5.6rem;
+}
+@media (max-width: 42em) {
+  .code-copy-btn {
+    font-size: 0.78rem;
+    min-height: 2.15rem;
+    padding: 0.4rem 0.65rem;
+  }
+}

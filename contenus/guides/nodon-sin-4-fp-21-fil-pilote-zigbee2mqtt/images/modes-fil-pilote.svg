@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="Inter, sans-serif">
+<rect width="1200" height="760" fill="#f6f8fb"/>
+<text x="40" y="58" font-size="30" font-weight="800" fill="#0f2a44">Les 6 ordres du fil pilote, côté Home Assistant</text>
+<text x="40" y="92" font-size="17" fill="#4a5d70">Nom du mode · valeur envoyée par Zigbee2MQTT (pilot_wire_mode) et preset de l’intégration Chauffage · effet</text>
+<rect x="40" y="125" width="360" height="280" rx="20" fill="#fff1ec" stroke="#e4572e" stroke-width="2.5"/>
+<rect x="40" y="125" width="360" height="12" rx="6" fill="#e4572e"/>
+<path d="M100 171 C130 199 126 235 100 235 C74 235 70 201 94 183 C94 199 104 205 106 197 C110 187 104 177 100 171Z" fill="#e4572e"/>
+<text x="150" y="217" font-size="28" font-weight="800" fill="#0f2a44">Confort</text>
+<rect x="64" y="275" width="312" height="44" rx="10" fill="#ffffff" stroke="#d5dde6"/>
+<text x="80" y="304" font-size="19" font-family="DejaVu Sans Mono, monospace" fill="#e4572e" font-weight="700">comfort</text>
+<text x="64" y="363" font-size="17" fill="#23384d">Température réglée sur le radiateur</text>
+<rect x="420" y="125" width="360" height="280" rx="20" fill="#fff5e8" stroke="#f08a24" stroke-width="2.5"/>
+<rect x="420" y="125" width="360" height="12" rx="6" fill="#f08a24"/>
+<path d="M480 171 C510 199 506 235 480 235 C454 235 450 201 474 183 C474 199 484 205 486 197 C490 187 484 177 480 171Z" fill="#f08a24"/>
+<text x="530" y="217" font-size="28" font-weight="800" fill="#0f2a44">Confort -1 °C</text>
+<rect x="444" y="275" width="312" height="44" rx="10" fill="#ffffff" stroke="#d5dde6"/>
+<text x="460" y="304" font-size="19" font-family="DejaVu Sans Mono, monospace" fill="#f08a24" font-weight="700">comfort_-1</text>
+<text x="444" y="363" font-size="17" fill="#23384d">Consigne du radiateur − 1 °C</text>
+<rect x="800" y="125" width="360" height="280" rx="20" fill="#fffae6" stroke="#e9b10c" stroke-width="2.5"/>
+<rect x="800" y="125" width="360" height="12" rx="6" fill="#e9b10c"/>
+<path d="M860 171 C890 199 886 235 860 235 C834 235 830 201 854 183 C854 199 864 205 866 197 C870 187 864 177 860 171Z" fill="#e9b10c"/>
+<text x="910" y="217" font-size="28" font-weight="800" fill="#0f2a44">Confort -2 °C</text>
+<rect x="824" y="275" width="312" height="44" rx="10" fill="#ffffff" stroke="#d5dde6"/>
+<text x="840" y="304" font-size="19" font-family="DejaVu Sans Mono, monospace" fill="#e9b10c" font-weight="700">comfort_-2</text>
+<text x="824" y="363" font-size="17" fill="#23384d">Consigne du radiateur − 2 °C</text>
+<rect x="40" y="425" width="360" height="280" rx="20" fill="#e9f7f5" stroke="#2a9d8f" stroke-width="2.5"/>
+<rect x="40" y="425" width="360" height="12" rx="6" fill="#2a9d8f"/>
+<path d="M74 531 C70 485 110 471 130 473 C132 511 104 535 74 531Z" fill="#2a9d8f"/><path d="M74 531 L114 491" stroke="#fff" stroke-width="4"/>
+<text x="150" y="517" font-size="28" font-weight="800" fill="#0f2a44">Éco</text>
+<rect x="64" y="575" width="312" height="44" rx="10" fill="#ffffff" stroke="#d5dde6"/>
+<text x="80" y="604" font-size="19" font-family="DejaVu Sans Mono, monospace" fill="#2a9d8f" font-weight="700">eco</text>
+<text x="64" y="663" font-size="17" fill="#23384d">Consigne du radiateur − 3,5 °C</text>
+<rect x="420" y="425" width="360" height="280" rx="20" fill="#ebf3ff" stroke="#3a86ff" stroke-width="2.5"/>
+<rect x="420" y="425" width="360" height="12" rx="6" fill="#3a86ff"/>
+<g transform="rotate(0 480 505)"><line x1="480" y1="473" x2="480" y2="537" stroke="#3a86ff" stroke-width="6" stroke-linecap="round"/><path d="M470 481 L480 491 L490 481 M470 529 L480 519 L490 529" fill="none" stroke="#3a86ff" stroke-width="5" stroke-linecap="round"/></g>
+<g transform="rotate(60 480 505)"><line x1="480" y1="473" x2="480" y2="537" stroke="#3a86ff" stroke-width="6" stroke-linecap="round"/><path d="M470 481 L480 491 L490 481 M470 529 L480 519 L490 529" fill="none" stroke="#3a86ff" stroke-width="5" stroke-linecap="round"/></g>
+<g transform="rotate(120 480 505)"><line x1="480" y1="473" x2="480" y2="537" stroke="#3a86ff" stroke-width="6" stroke-linecap="round"/><path d="M470 481 L480 491 L490 481 M470 529 L480 519 L490 529" fill="none" stroke="#3a86ff" stroke-width="5" stroke-linecap="round"/></g>
+<text x="530" y="517" font-size="28" font-weight="800" fill="#0f2a44">Hors-gel</text>
+<rect x="444" y="575" width="312" height="44" rx="10" fill="#ffffff" stroke="#d5dde6"/>
+<text x="460" y="604" font-size="19" font-family="DejaVu Sans Mono, monospace" fill="#3a86ff" font-weight="700">frost_protection</text>
+<text x="444" y="663" font-size="17" fill="#23384d">Maintien autour de 7 à 8 °C</text>
+<rect x="800" y="425" width="360" height="280" rx="20" fill="#eef1f5" stroke="#5c6b7a" stroke-width="2.5"/>
+<rect x="800" y="425" width="360" height="12" rx="6" fill="#5c6b7a"/>
+<path d="M838 487 A30 30 0 1 0 882 487" fill="none" stroke="#5c6b7a" stroke-width="7" stroke-linecap="round"/><line x1="860" y1="469" x2="860" y2="505" stroke="#5c6b7a" stroke-width="7" stroke-linecap="round"/>
+<text x="910" y="517" font-size="28" font-weight="800" fill="#0f2a44">Arrêt</text>
+<rect x="824" y="575" width="312" height="44" rx="10" fill="#ffffff" stroke="#d5dde6"/>
+<text x="840" y="604" font-size="19" font-family="DejaVu Sans Mono, monospace" fill="#5c6b7a" font-weight="700">off</text>
+<text x="824" y="663" font-size="17" fill="#23384d">Le radiateur ne chauffe plus</text>
+<text x="1160" y="745" font-size="12" fill="#7a8896" text-anchor="end">Visuel : XAV59213 · effets d’après la documentation Zigbee2MQTT du SIN-4-FP-21 · presets d’après le README de l’intégration Chauffage</text>
+</svg>

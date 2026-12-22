@@ -1,0 +1,52 @@
+- v: "2025.8.1"
+  date: 2025-08-11
+  date_fr: "11 août 2025"
+  fixes: 32
+  summary: "Première corrective d’août : la nouvelle intégration Volvo est peaufinée, les avertissements sur la batterie des aspirateurs sont calmés, et GPT-5 fait son entrée dans OpenAI."
+  notable:
+    - i: "OpenAI"
+      t: "Prise en charge de GPT-5."
+    - i: "Aspirateurs"
+      t: "Les avertissements de dépréciation de la batterie sont masqués pour les intégrations intégrées et MQTT."
+    - i: "Volvo"
+      t: "Options de puissance de charge, autonomie restante, champs d’API non pris en charge ignorés, précision d’affichage des consommations."
+    - i: "Tuya"
+      t: "Capteurs d’électricité vides gérés et unité suggérée corrigée."
+    - i: "UniFi Protect"
+      t: "Erreur gérée lors de la création automatique de la clé d’API."
+    - i: "Z-Wave, ZHA, Enigma2, Squeezebox, Sonos"
+      t: "Délai de vérification des firmwares réduit, téléchargement des diagnostics ZHA corrigé, démarrage Enigma2 débloqué, erreurs de volume et de démarrage Squeezebox, dialogues renforcés de la Sonos Arc Ultra."
+- v: "2025.8.2"
+  date: 2025-08-15
+  date_fr: "15 août 2025"
+  fixes: 32
+  summary: "Une corrective moitié bibliothèques, moitié correctifs : synthèse vocale non continue, templates, Tuya, Pi-hole, SNOO ou Powerfox."
+  notable:
+    - i: "Synthèse vocale"
+      t: "Le cas des moteurs qui ne diffusent pas en flux est correctement géré (Wyoming notamment)."
+    - i: "Templates"
+      t: "Le réglage optimistic à false est respecté."
+    - i: "Pi-hole"
+      t: "Une authentification qui réussit alors qu’elle ne devrait pas est détectée."
+    - i: "Tuya"
+      t: "La commande de luminosité est envoyée en mode lumière blanche."
+    - i: "SNOO"
+      t: "Passage de PubNub à MQTT."
+    - i: "Powerfox, YoLink, Volvo, Miele, Workday"
+      t: "Compatibilité avec l’adaptateur Powerfox FLOW, état des vannes YoLink, réauthentification Volvo, code boost2 des plaques Miele, libellés des subdivisions Workday."
+- v: "2025.8.3"
+  date: 2025-08-21
+  date_fr: "21 août 2025"
+  fixes: 35
+  summary: "Dernière corrective d’août : Z-Wave demande la région radio si le pays manque, la couleur de l’application web suit le nouveau bleu de la 2025.8, et plusieurs intégrations sont corrigées."
+  notable:
+    - i: "Z-Wave"
+      t: "La région radio est demandée si le pays n’est pas défini, et une erreur de mesure du signal est gérée."
+    - i: "Interface"
+      t: "La couleur de l’application web (PWA) correspond au bleu plus foncé introduit en 2025.8."
+    - i: "Matter"
+      t: "La commande d’ouverture des vannes n’envoie plus de niveau cible à 0."
+    - i: "OpenAI"
+      t: "Conversion corrigée du sélecteur d’objets pour les sorties structurées."
+    - i: "iCloud, LG ThinQ, Imeon, Volvo, Alexa Devices"
+      t: "Actions iCloud réparées, données initiales LG ThinQ, unités et nouvelles tentatives Imeon, puissance de charge à 0 hors charge pour Volvo, détection automatique du pays Alexa."

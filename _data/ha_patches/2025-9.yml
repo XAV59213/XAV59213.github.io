@@ -1,0 +1,56 @@
+- v: "2025.9.1"
+  date: 2025-09-05
+  date_fr: "5 septembre 2025"
+  fixes: 16
+  summary: "Première corrective de septembre : prise en charge des ponts Hue migrés, correctif de la reconnaissance vocale et du proxy WebSocket des modules complémentaires."
+  notable:
+    - i: "Philips Hue"
+      t: "Prise en charge des ponts Hue migrés."
+    - i: "Assist"
+      t: "Les noms d’entités contenant de la ponctuation sont de nouveau reconnus par l’agent par défaut ; les échecs de correspondance de l’API HTTP des intentions sont gérés."
+    - i: "Modules complémentaires"
+      t: "Le proxy WebSocket transmet correctement les trames ping/pong."
+    - i: "Modbus"
+      t: "Activation et désactivation des entités corrigées."
+    - i: "Sonos, Imeon, Ohme"
+      t: "Conversion du sélecteur de dialogue Sonos, entités Imeon qui ne restent plus indisponibles après un délai dépassé, réglages avancés Ohme toujours chargés."
+- v: "2025.9.2"
+  date: 2025-09-12
+  date_fr: "12 septembre 2025"
+  fixes: 44
+  summary: "Une corrective fournie avec des correctifs pour KNX, Modbus, Velux, Squeezebox, DoorBird ou Alexa Devices, et environ un tiers de mises à jour de bibliothèques."
+  notable:
+    - i: "Entités"
+      t: "Changer l’identifiant d’une entité nettoie désormais l’ancien état restauré."
+    - i: "KNX"
+      t: "Données des capteurs binaires et couleurs individuelles des lumières configurées depuis l’interface corrigées."
+    - i: "Velux"
+      t: "Capteur de pluie des fenêtres GPU et état fermé basé sur la position en pourcentage."
+    - i: "DoorBird"
+      t: "Plus de mise à jour avec de mauvaises adresses IP lors de la découverte."
+    - i: "HomeKit Controller"
+      t: "Valeurs périmées au démarrage corrigées."
+    - i: "Modbus, Aladdin Connect, Ecowitt, Alexa Devices, MQTT"
+      t: "Délais supérieurs à 1 et températures décimales Modbus, état Aladdin Connect mis à jour, sondes d’humidité du sol Ecowitt, réauthentification Alexa, modes de couleur des lumières JSON on/off."
+- v: "2025.9.3"
+  date: 2025-09-13
+  date_fr: "13 septembre 2025"
+  fixes: 1
+  summary: "Une corrective express, le lendemain de la précédente, avec un seul changement concernant le Bluetooth."
+  notable:
+    - i: "Bluetooth"
+      t: "Mise à jour de la bibliothèque habluetooth en version 5.6.4."
+- v: "2025.9.4"
+  date: 2025-09-19
+  date_fr: "19 septembre 2025"
+  fixes: 20
+  summary: "Dernière corrective de septembre, surtout des mises à jour de bibliothèques, avec un correctif utile pour les petits appareils HomeKit."
+  notable:
+    - i: "HomeKit Controller"
+      t: "L’interrogation des caractéristiques est regroupée pour ne plus saturer les appareils aux ressources limitées."
+    - i: "Sonos"
+      t: "Problème de précision du réglage de volume corrigé."
+    - i: "KNX"
+      t: "Type de point de données (DPT) manquant dans le schéma de l’interface."
+    - i: "Miele, La Marzocco, ASUSWRT"
+      t: "Gestion des erreurs des actions Miele, en-têtes client propres à La Marzocco, URL de configuration ASUSWRT corrigée."

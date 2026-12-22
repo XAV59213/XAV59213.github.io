@@ -1,0 +1,38 @@
+{% comment %} Cartes des versions Home Assistant. Paramètres : items, carousel (true/false), label {% endcomment %}
+{% assign items = include.items %}
+{% if items and items.size > 0 %}
+{% if include.carousel %}
+<section class="carousel card-carousel ha-cards" data-carousel aria-roledescription="carrousel" aria-label="{{ include.label }}" tabindex="0">
+<div class="carousel-track" data-track>
+{% else %}
+<div class="feature-grid ha-grid">
+{% endif %}
+{% if include.carousel %}{% assign card_sizes = "(max-width: 412px) calc(100vw - 100px), 298px" %}{% else %}{% assign card_sizes = "(max-width: 540px) calc(100vw - 50px), 346px" %}{% endif %}
+{% for p in items %}
+  <a class="feature-card ha-card" href="{{ p.url | relative_url }}"{% if include.carousel %} data-slide{% endif %}>
+    {% assign card_alt = p.cover_alt | default: p.short_title | default: p.title %}
+    {% include card-img.html src=p.image alt=card_alt class="card-thumb" width=280 height=147 loading="lazy" kind="card" sizes=card_sizes %}
+    <div class="tag">Version {{ p.version }} · {{ p.month }}</div>
+    {%- assign card_title = p.short_title | default: p.title -%}
+    {%- if page.home and card_title contains " → " -%}
+    {%- assign fleche_parts = card_title | split: " → " -%}
+    <h3>{{ fleche_parts[0] }} <span class="fleche-wrap">{% include fleche-droite.html %}<span class="visually-hidden">vers</span> {{ fleche_parts[1] }}</span></h3>
+    {%- else -%}
+    <h3>{{ card_title }}</h3>
+    {%- endif -%}
+    <p>{{ p.excerpt_fr | default: p.description }}</p>
+    <p class="card-date">Sortie le {{ p.release_date | default: p.date | date: "%d/%m/%Y" }}</p>
+    {% include auteur.html class="auteur-card" %}
+    {% include audience-mention.html page=p class="audience-card" %}
+  </a>
+{% endfor %}
+{% if include.carousel %}
+</div>
+<button type="button" class="carousel-nav" data-prev aria-label="Faire défiler vers la gauche">‹</button>
+<button type="button" class="carousel-nav" data-next aria-label="Faire défiler vers la droite">›</button>
+<p class="carousel-hint">Faites défiler horizontalement pour voir toutes les versions.</p>
+</section>
+{% else %}
+</div>
+{% endif %}
+{% endif %}

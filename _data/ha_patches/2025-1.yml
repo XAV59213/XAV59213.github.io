@@ -1,0 +1,68 @@
+- v: "2025.1.1"
+  date: 2025-01-07
+  date_fr: "7 janvier 2025"
+  fixes: 45
+  summary: "Première série de corrections après la grosse version de janvier : premiers ajustements du nouveau système de sauvegarde (journalisation des envois), plusieurs bugs d’intégrations corrigés (Reolink, Home Connect, IronOS…) et près de la moitié de mises à jour de bibliothèques."
+  notable:
+    - i: "Sauvegardes"
+      t: "Les erreurs d’envoi vers un emplacement de sauvegarde et la réponse du Cloud sont désormais consignées dans les journaux."
+    - i: "Reolink"
+      t: "Correction de la lecture des enregistrements."
+    - i: "Home Connect"
+      t: "Correction du passage des arguments dans les actions et de la configuration des sélecteurs de programmes."
+    - i: "IronOS"
+      t: "Unités « °C » et « °F » corrigées et décimale de la limite de puissance remise à la bonne place."
+    - i: "Lumières"
+      t: "Retour de l’avertissement sur les anciennes fonctionnalités prises en charge (annulation d’une suppression)."
+    - i: "Flick Electric, Hive, Squeezebox, Slide Local"
+      t: "Authentification Flick Electric corrigée, lumières à température réglable Hive corrigées, favoris Squeezebox à sous-éléments jouables, découverte Slide Local par adresse IP."
+- v: "2025.1.2"
+  date: 2025-01-09
+  date_fr: "9 janvier 2025"
+  fixes: 12
+  summary: "Une corrective courte, surtout consacrée à la fiabilité des sauvegardes vers le Cloud, avec quelques correctifs d’intégrations."
+  notable:
+    - i: "Sauvegardes Cloud"
+      t: "Nouvelle tentative automatique en cas d’échec d’envoi et délai de téléchargement allongé."
+    - i: "Sauvegardes"
+      t: "Petit décalage aléatoire de l’heure de départ, pour que toutes les installations n’envoient pas leur sauvegarde au même instant."
+    - i: "Météo-France"
+      t: "La configuration fonctionne de nouveau pour les villes hors de France (capteur de pluie imminente)."
+    - i: "ZHA"
+      t: "Fin de l’avertissement « referencing a non existing via_device »."
+    - i: "Reolink, Overkiz, Flick Electric"
+      t: "Canaux d’une Reolink DUO V1 reliée à un NVR, erreurs d’automatisation mieux gérées chez Overkiz, tarifs Flick Electric corrigés."
+- v: "2025.1.3"
+  date: 2025-01-20
+  date_fr: "20 janvier 2025"
+  fixes: 38
+  summary: "Une corrective plus fournie : le dossier SSL est désormais toujours inclus dans les sauvegardes, et de nombreuses intégrations reçoivent des correctifs ciblés (HomeKit Bridge, MQTT, LaMetric, SmartThings…)."
+  notable:
+    - i: "Sauvegardes"
+      t: "Le dossier SSL est toujours inclus dans les sauvegardes."
+    - i: "Scripts"
+      t: "Correction des objets référencés dans les séquences de scripts."
+    - i: "HomeKit Bridge"
+      t: "Valeurs de couleur invalides gérées et entités qui ne deviennent plus indisponibles quand le minimum et le maximum sont inversés."
+    - i: "MQTT"
+      t: "Correction de la validation de l’état des entités nombre."
+    - i: "SmartThings"
+      t: "Ajout de la réauthentification."
+    - i: "Assist"
+      t: "Le repli vers un LLM utilise les langues de la reconnaissance et de la synthèse vocale."
+    - i: "LaMetric, Hive, Withings, ONVIF, Niko Home Control"
+      t: "Noms d’entités traduits et plages fournies par l’appareil (LaMetric), nouvelle bibliothèque Hive, désinscription des webhooks Withings plus robuste, dates invalides gérées (ONVIF), luminosité arrondie (Niko)."
+- v: "2025.1.4"
+  date: 2025-01-24
+  date_fr: "24 janvier 2025"
+  fixes: 12
+  summary: "Dernière corrective de janvier, composée surtout de mises à jour de bibliothèques et de quelques correctifs ponctuels, dont un changement à vérifier pour Modbus."
+  notable:
+    - i: "Modbus"
+      t: "Correction de l’identifiant d’esclave égal à 0 (marqué « breaking change » dans la liste officielle)."
+    - i: "LinkPlay"
+      t: "Prise en charge des appareils sans adresse MAC."
+    - i: "APC UPS Daemon"
+      t: "Un numéro de série « Blank » n’est plus pris pour un vrai numéro."
+    - i: "Twitch, myUplink"
+      t: "Dimensions des miniatures Twitch gérées, données incomplètes de l’API myUplink mieux tolérées."

@@ -1,0 +1,13 @@
+{%- comment -%}
+  Lien vers la discussion de l’intégration sur le forum Home Assistant, pour
+  la page vitrine déclarée (champ page:) dans _data/integrations.yml qui porte
+  un champ forum_ha:.
+{%- endcomment -%}
+{%- if site.data.integrations -%}
+{%- for it in site.data.integrations -%}
+{%- if it.page and it.page == page.url and it.forum_ha -%}
+<p class="forum-ha-lien"><a href="{{ it.forum_ha }}" rel="noopener" hreflang="en">Discussion sur le forum Home Assistant</a> <span>(en anglais)</span></p>
+{%- break -%}
+{%- endif -%}
+{%- endfor -%}
+{%- endif -%}

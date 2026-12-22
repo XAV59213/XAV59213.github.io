@@ -1,0 +1,47 @@
+{%- comment -%}
+  Compteur de téléchargements d’une ou plusieurs intégrations.
+  Source : site.data.telechargements (relevé automatique).
+  Paramètres :
+    - depot ou repo : identifiant du dépôt, ou une liste
+    - compact : style carte (plus discret)
+    - linked : lien vers la page Releases (jamais à l’intérieur d’un <a>)
+  Sans paramètre, lit le front matter `depot` (chaîne ou liste).
+{%- endcomment -%}
+{%- assign raw_depot = include.repo | default: include.depot | default: page.depot -%}
+{%- assign depot_list = nil -%}
+{%- if raw_depot -%}
+  {%- if raw_depot.first and raw_depot.first.size > 1 -%}
+    {%- assign depot_list = raw_depot -%}
+  {%- else -%}
+    {%- assign depot_list = raw_depot | split: "," -%}
+  {%- endif -%}
+{%- endif -%}
+{%- if depot_list -%}
+{%- assign t = site.data.telechargements -%}
+{%- assign shown = 0 -%}
+{%- for repo_raw in depot_list -%}
+  {%- assign repo = repo_raw | strip -%}
+  {%- assign info = t.depots[repo] -%}
+  {%- if info and info.has_downloads -%}
+    {%- assign shown = shown | plus: 1 -%}
+    {%- assign word = "téléchargements" -%}
+    {%- if info.downloads == 1 -%}{%- assign word = "téléchargement" -%}{%- endif -%}
+    {%- assign int_name = info.name | default: repo -%}
+<p class="downloads-count{% if include.compact %} downloads-count-card{% else %} downloads-count-article{% endif %}">
+  <svg class="downloads-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8.5 1.5a.5.5 0 0 0-1 0v7.8L5.15 7.05a.5.5 0 1 0-.7.7l3.2 3.2a.5.5 0 0 0 .7 0l3.2-3.2a.5.5 0 1 0-.7-.7L8.5 9.3V1.5zM2.75 12.5a.75.75 0 0 0 0 1.5h10.5a.75.75 0 0 0 0-1.5H2.75z"/></svg>
+  {%- if include.linked -%}
+  <a class="downloads-link" href="{{ info.releases_url }}" rel="noopener noreferrer">
+    <span class="downloads-n">{{ info.label }}</span>
+    <span class="downloads-word">{{ word }}</span>
+  </a>
+  {%- else -%}
+  <span class="downloads-n">{{ info.label }}</span>
+  <span class="downloads-word">{{ word }}</span>
+  {%- endif -%}
+  {%- if shown > 1 or depot_list.size > 1 -%}
+  <span class="downloads-source">· {{ int_name }}</span>
+  {%- endif -%}
+</p>
+  {%- endif -%}
+{%- endfor -%}
+{%- endif -%}

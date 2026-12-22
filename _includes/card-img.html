@@ -1,0 +1,45 @@
+{%- comment -%}
+  Vignette redimensionnée (WebP + JPEG) pour cartes et carrousels.
+  Paramètres : src, alt, class, width, height, loading, fetchpriority, kind (card|wide), sizes.
+  Valeurs de sizes mesurées au rendu (390, 768 et 1280 px) ; voir les valeurs par défaut ci-dessous.
+  Si l’entrée de _data/vignettes_cartes.yml porte une liste srcset (card_srcset / wide_srcset),
+  le WebP est proposé en plusieurs largeurs ; le JPEG reste le repli.
+{%- endcomment -%}
+{%- assign ci_src = include.src | default: "" | strip -%}
+{%- assign ci_key = ci_src | remove_first: "/" -%}
+{%- assign ci_v = site.data.vignettes_cartes[ci_key] -%}
+{%- assign ci_kind = include.kind | default: "card" -%}
+{%- assign ci_loading = include.loading | default: "lazy" -%}
+{%- assign ci_class = include.class | default: "card-thumb" -%}
+{%- assign ci_width = include.width -%}
+{%- assign ci_height = include.height -%}
+{%- if ci_v -%}
+  {%- if ci_kind == "wide" -%}
+    {%- assign ci_webp = ci_v.wide_webp -%}
+    {%- assign ci_jpg = ci_v.wide_jpg -%}
+    {%- assign ci_srcset = ci_v.wide_srcset | default: ci_webp -%}
+    {%- case ci_class -%}
+      {%- when "hero-photo" -%}{%- assign ci_sizes_def = "(max-width: 700px) calc(100vw - 50px), (max-width: 1225px) 54vw, 686px" -%}
+      {%- when "featured-photo" -%}{%- assign ci_sizes_def = "(max-width: 700px) calc(100vw - 50px), (max-width: 1225px) 51vw, 611px" -%}
+      {%- when "upcoming-photo" -%}{%- assign ci_sizes_def = "(max-width: 700px) calc(100vw - 50px), (max-width: 1225px) 50vw, 585px" -%}
+      {%- else -%}{%- assign ci_sizes_def = "(max-width: 700px) calc(100vw - 32px), 800px" -%}
+    {%- endcase -%}
+    {%- assign ci_sizes = include.sizes | default: ci_sizes_def -%}
+    {%- if ci_width == nil -%}{%- assign ci_width = ci_v.wide_w -%}{%- endif -%}
+    {%- if ci_height == nil -%}{%- assign ci_height = ci_v.wide_h -%}{%- endif -%}
+  {%- else -%}
+    {%- assign ci_webp = ci_v.card_webp -%}
+    {%- assign ci_jpg = ci_v.card_jpg -%}
+    {%- assign ci_srcset = ci_v.card_srcset | default: ci_webp -%}
+    {%- comment -%} Par défaut : carte de carrousel (298 px au plus). Pour une grille, passer sizes="(max-width: 540px) calc(100vw - 50px), 346px". {%- endcomment -%}
+    {%- assign ci_sizes = include.sizes | default: "(max-width: 412px) calc(100vw - 100px), 298px" -%}
+    {%- if ci_width == nil -%}{%- assign ci_width = ci_v.card_w | default: 800 -%}{%- endif -%}
+    {%- if ci_height == nil -%}{%- assign ci_height = ci_v.card_h | default: 450 -%}{%- endif -%}
+  {%- endif -%}
+  <picture class="{{ ci_class }}-wrap">
+    <source type="image/webp" srcset="{% if ci_srcset == ci_webp %}{{ ci_webp | relative_url }}{% else %}{% assign ci_items = ci_srcset | split: ", " %}{% for ci_it in ci_items %}{% assign ci_pair = ci_it | split: " " %}{{ ci_pair[0] | relative_url }} {{ ci_pair[1] }}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}"{% if ci_srcset != ci_webp %} sizes="{{ ci_sizes }}"{% endif %}>
+    <img class="{{ ci_class }}" src="{{ ci_jpg | relative_url }}" alt="{{ include.alt | escape }}" width="{{ ci_width }}" height="{{ ci_height }}" loading="{{ ci_loading }}" decoding="async"{% if include.fetchpriority %} fetchpriority="{{ include.fetchpriority }}"{% endif %}>
+  </picture>
+{%- else -%}
+  <img class="{{ ci_class }}" src="{{ ci_src | relative_url }}" alt="{{ include.alt | escape }}"{% if ci_width %} width="{{ ci_width }}"{% endif %}{% if ci_height %} height="{{ ci_height }}"{% endif %} loading="{{ ci_loading }}" decoding="async"{% if include.fetchpriority %} fetchpriority="{{ include.fetchpriority }}"{% endif %}>
+{%- endif -%}

@@ -1,0 +1,66 @@
+- v: "2025.4.1"
+  date: 2025-04-04
+  date_fr: "4 avril 2025"
+  fixes: 24
+  summary: "Première corrective d’avril : correction d’un calcul de moyenne dans les statistiques, de bugs de configuration (Fibaro, Daikin, Comelit) et d’un souci avec les actions vides des templates."
+  notable:
+    - i: "Statistiques"
+      t: "Correction de la moyenne circulaire : la version pondérée est toujours enregistrée et utilisée."
+    - i: "Templates"
+      t: "Correction des actions vides."
+    - i: "Music Assistant"
+      t: "Plus de lecteur Home Assistant créé pour le lecteur intégré de Music Assistant."
+    - i: "ZBT-1"
+      t: "Les configurations défectueuses de la clé ZBT-1 sont masquées dans la page Matériel."
+    - i: "Fibaro, Daikin, Comelit, Tesla Fleet"
+      t: "Configuration Fibaro réparée, blocage de la boucle Daikin corrigé, humidificateurs Comelit corrigés, interrogation Tesla Fleet ralentie."
+    - i: "SmartThings, Home Connect, Google AI"
+      t: "Modes prédéfinis pour la climatisation SmartThings, appareils Home Connect déconnectés ignorés, recherche Google activée seulement si Assist est disponible."
+- v: "2025.4.2"
+  date: 2025-04-12
+  date_fr: "12 avril 2025"
+  fixes: 44
+  summary: "Une grosse corrective : un blocage possible du cœur lié à ZHA est corrigé, ainsi que des fuites de mémoire dues à une bibliothèque, et de nombreux correctifs MQTT, Reolink, Shelly ou Fritz!."
+  notable:
+    - i: "ZHA"
+      t: "Correction d’un blocage du cœur de Home Assistant en s’assurant qu’un seul fil de journalisation ZHA tourne à la fois."
+    - i: "Performances"
+      t: "Bibliothèque multidict imposée en version 6.4.2 ou plus pour corriger des fuites de mémoire."
+    - i: "Shelly"
+      t: "Initialisation corrigée quand l’appareil exécute un gros script (marqué « breaking change » dans la liste officielle)."
+    - i: "MQTT"
+      t: "Clés de certificat EC acceptées, minimum égal au maximum autorisé pour les nombres, journalisation de la découverte allégée."
+    - i: "Reolink"
+      t: "Capteurs IA intelligents corrigés."
+    - i: "Lumières"
+      t: "Paramètre kelvin corrigé dans la description des actions."
+    - i: "Fritz!, ViCare, Husqvarna Automower, Renault"
+      t: "Rechargement FRITZ!Tools à la détection d’un nouvel appareil, mode rapide ViCare, ajout d’appareils Automower, icône de charge Renault."
+- v: "2025.4.3"
+  date: 2025-04-19
+  date_fr: "19 avril 2025"
+  fixes: 25
+  summary: "Une corrective variée : meilleure qualité des réponses des agents conversationnels LLM, et une série de correctifs pour MQTT, Reolink, Shelly ou SmartThings."
+  notable:
+    - i: "Assist"
+      t: "Correction d’une perte de qualité dans les réponses aux questions des agents conversationnels LLM."
+    - i: "MQTT"
+      t: "Découverte d’appareils corrigée quand node_id est utilisé."
+    - i: "Reolink"
+      t: "Lecture sur le Home Hub Pro et bon identifiant d’appareil."
+    - i: "Shelly, Starlink"
+      t: "Capteurs de durée de fonctionnement moins sautillants."
+    - i: "SmartThings, Comelit, Apple TV, Squeezebox"
+      t: "Barres de son sans lecture multimédia, capteur CoolSelect+, état des interrupteurs Comelit, statut de lecture Apple TV, identifiants Squeezebox."
+- v: "2025.4.4"
+  date: 2025-04-25
+  date_fr: "25 avril 2025"
+  fixes: 11
+  summary: "Dernière corrective d’avril, intéressante pour les utilisateurs français : Météo-France prend en compte de nouveaux états fournis par son API."
+  notable:
+    - i: "Météo-France"
+      t: "Nouveaux états fournis par l’API depuis mi-avril et condition météo ajustée pour « Ciel clair »."
+    - i: "Home Connect"
+      t: "Entités de programme créées uniquement quand l’appareil a des programmes."
+    - i: "LinkPlay, Vodafone Station, Random"
+      t: "Intervalle de scrutation pour LinkPlay, déchargement Vodafone Station corrigé, classes d’appareils du capteur aléatoire synchronisées."

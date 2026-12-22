@@ -1,0 +1,17 @@
+{%- comment -%}
+  Section « Questions fréquentes » : lit page.faq (liste de q: / a: dans le
+  front matter). Les réponses peuvent contenir du Markdown en ligne. Le
+  JSON-LD FAQPage (_includes/jsonld-faq.html) lit la même liste : le texte
+  structuré est donc celui qui s’affiche.
+{%- endcomment -%}
+{%- if page.faq and page.faq.size > 0 -%}
+<section class="page-faq" aria-labelledby="faq">
+<h2 id="faq">Questions fréquentes</h2>
+{% for item in page.faq %}
+<div class="faq-item">
+<h3>{{ item.q | escape }}</h3>
+{{ item.a | markdownify }}
+</div>
+{% endfor %}
+</section>
+{%- endif -%}

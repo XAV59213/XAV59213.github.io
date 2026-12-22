@@ -1,0 +1,82 @@
+- v: "2025.12.1"
+  date: 2025-12-05
+  date_fr: "5 décembre 2025"
+  fixes: 38
+  summary: "Première corrective de décembre : correctifs de migration des templates, de Labs et de plusieurs intégrations, et de nombreuses adresses web sorties des textes traduisibles."
+  notable:
+    - i: "Templates"
+      t: "Erreurs de migration corrigées, clé manquante dans la réparation de dépréciation et inversion des kelvins corrigée."
+    - i: "Labs"
+      t: "Ajout d’un point d’accès pour suivre l’état des fonctions en avant-première."
+    - i: "ZHA"
+      t: "Une erreur s’affiche si la création d’un nouveau réseau échoue, et les messages sur un état incorrect de l’adaptateur sont précisés."
+    - i: "Shelly"
+      t: "Plus de bouton « redémarrer » pour les appareils Gen2+ en sommeil."
+    - i: "Tuya, Starlink, VeSync, DoorBird, Rituals"
+      t: "Unités des thermostats Tuya, durée de fonctionnement Starlink qui ne se met plus à jour sans cesse, découverte des capteurs binaires VeSync, identifiants en double DoorBird, Rituals Perfume Genie réparé."
+- v: "2025.12.2"
+  date: 2025-12-08
+  date_fr: "8 décembre 2025"
+  fixes: 20
+  summary: "Une corrective rapide, trois jours après la précédente : encore des ajustements des templates et quelques correctifs ciblés."
+  notable:
+    - i: "Templates"
+      t: "Champ entity_id des anciens templates migré correctement et prise en charge de plusieurs blocs de premier niveau."
+    - i: "Shelly"
+      t: "Annulation d’une modification sur les appareils en sommeil."
+    - i: "Interface"
+      t: "Description du mode hiver de Labs plus précise."
+    - i: "Lutron Caseta, Roborock, Music Assistant, Miele"
+      t: "Mode absence intelligent Lutron, déconnexion MQTT de Roborock à l’arrêt, Music Assistant sans vérification de mise en route, codes de programme du Miele WQ1000."
+- v: "2025.12.3"
+  date: 2025-12-12
+  date_fr: "12 décembre 2025"
+  fixes: 26
+  summary: "Une corrective moitié bibliothèques, moitié correctifs, avec Tuya, Roborock, Matter et les webhooks."
+  notable:
+    - i: "Webhooks"
+      t: "Plus d’erreur quand des données JSON vides sont envoyées."
+    - i: "Tuya"
+      t: "Meilleure gestion des modes de climatisation et lecture des informations de type bitmap."
+    - i: "Matter"
+      t: "Sélecteur du mode de fonctionnement des serrures corrigé."
+    - i: "Roborock"
+      t: "Minuterie heures creuses corrigée et journalisation des erreurs revue pour les Zeo/Dyad."
+    - i: "SwitchBot Cloud, Ohme, Growatt, Blink, Xbox"
+      t: "Capteurs binaires de nouveau mis à jour automatiquement, classes d’état pour Ohme et Growatt, identifiant matériel pour Blink, intervalle Xbox porté à 15 secondes."
+- v: "2025.12.4"
+  date: 2025-12-19
+  date_fr: "19 décembre 2025"
+  fixes: 40
+  summary: "Une corrective fournie avant les fêtes, avec un correctif de sécurité sur les comptes désactivés et de nombreux correctifs pour Sonos, Roborock et le calendrier distant."
+  security:
+    - "Les jetons de rafraîchissement d’un utilisateur sont supprimés quand son compte est désactivé."
+  notable:
+    - i: "Registres"
+      t: "Les alias vides sont refusés."
+    - i: "Sonos"
+      t: "Erreur à la mise hors ligne corrigée, regroupement des enceintes sans concurrence, délai d’attente des groupes allongé."
+    - i: "Roborock"
+      t: "Erreurs masquées sous un seuil d’indisponibilité, limites d’appels et refus d’accès MQTT gérés, entité de vidage corrigée."
+    - i: "Calendrier distant"
+      t: "Mises à jour lentes de l’état des événements corrigées."
+    - i: "Google Assistant"
+      t: "Volets et vannes considérés « en mouvement » quand l’état est supposé."
+    - i: "Reolink, Volvo, iCloud, Miele, LCN"
+      t: "Plus de vérification du firmware Reolink au démarrage, état du moteur Volvo pour tous les types, réauthentification iCloud améliorée, codes d’état Miele manquants gérés, états LCN corrigés."
+- v: "2025.12.5"
+  date: 2025-12-29
+  date_fr: "29 décembre 2025"
+  fixes: 21
+  summary: "Dernière corrective de l’année : un correctif de conversion d’unités, une amélioration de confidentialité pour Roborock et plusieurs petits correctifs."
+  security:
+    - "Roborock : des champs supplémentaires inutiles sont masqués dans les diagnostics."
+  notable:
+    - i: "Unités"
+      t: "Erreur de division par zéro corrigée pour les conversions d’unités inverses."
+    - i: "Roborock"
+      t: "Réparations corrigées et réauthentification lancée quand la session MQTT n’est plus autorisée."
+    - i: "Sonos"
+      t: "Une réparation est créée quand le système Sonos n’a pas l’UPnP activé."
+    - i: "SolarLog, WLED, UniFi Protect, Nuki, Axis"
+      t: "Compatibilité avec les anciens SolarLog, identifiant WLED normalisé, dates du navigateur de médias UniFi Protect, classe d’état de la batterie Nuki, problème de bibliothèque Axis corrigé."

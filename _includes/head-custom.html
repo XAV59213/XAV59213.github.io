@@ -1,0 +1,43 @@
+<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="{{ '/sitemap.xml' | relative_url }}">
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/favicon-32.png' | relative_url }}">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ '/assets/images/favicon-16.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
+{%- comment -%}twitter:description : même valeur que la meta description de jekyll-seo-tag
+(même source et mêmes filtres : description de la page, sinon celle du site).{%- endcomment -%}
+{%- assign tw_desc = page.description | default: page.excerpt -%}
+{%- if tw_desc -%}{%- assign tw_desc = tw_desc | markdownify | strip_html | normalize_whitespace | escape_once -%}{%- endif -%}
+{%- if tw_desc == nil or tw_desc == "" -%}{%- assign tw_desc = site.description | markdownify | strip_html | normalize_whitespace | escape_once -%}{%- endif -%}
+{%- if tw_desc and tw_desc != "" %}
+<meta name="twitter:description" content="{{ tw_desc }}">
+{%- endif %}
+<meta name="keywords" content="Home Assistant, HACS, domotique, intégrations, Freebox, piscine, chauffage fil pilote, tests produits, Forum Domotique, XAV59213">
+<script src="{{ '/assets/js/carousels.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/recherche.js' | relative_url }}" defer></script>
+<link rel="stylesheet" href="{{ '/assets/css/copy-code.css' | relative_url }}" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="{{ '/assets/css/copy-code.css' | relative_url }}"></noscript>
+<script src="{{ '/assets/js/copy-code.js' | relative_url }}" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Xavier Descamps",
+  "alternateName": "XAV59213",
+  "url": {{ site.url | append: site.baseurl | append: "/" | jsonify }},
+  "image": {{ site.url | append: site.baseurl | append: site.logo | jsonify }},
+  "sameAs": [
+    {%- if site.social.links and site.social.links.size > 0 -%}
+      {%- for link in site.social.links %}
+    {{ link | jsonify }}{% unless forloop.last %},{% endunless %}
+      {%- endfor %}
+    {%- else %}
+    "https://github.com/XAV59213",
+    "https://forumdomotique.com/profile/106-xav59213/",
+    "https://www.linkedin.com/in/xavier-descamps-06926a220",
+    "https://www.facebook.com/xavdesca",
+    "https://x.com/des84155"
+    {%- endif %}
+  ]
+}
+</script>

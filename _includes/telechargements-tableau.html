@@ -1,0 +1,33 @@
+{%- assign t = site.data.telechargements -%}
+{%- if t and t.liste and t.liste.size > 0 -%}
+<section class="downloads-table-wrap" aria-labelledby="downloads-table-title">
+  <h2 id="downloads-table-title">Téléchargements des intégrations</h2>
+  <p class="downloads-note">Mis à jour le {{ t.generated_date_fr | default: t.generated_fr }} · Source : releases GitHub.</p>
+  <div class="downloads-table-scroll">
+    <table class="downloads-table">
+      <thead>
+        <tr>
+          <th scope="col">Intégration</th>
+          <th scope="col">Téléchargements</th>
+          <th scope="col">Releases</th>
+        </tr>
+      </thead>
+      <tbody>
+        {%- for item in t.liste -%}
+        <tr>
+          <td data-label="Intégration">
+            {%- if item.page and item.page != "" -%}
+            <a href="{{ item.page | relative_url }}">{{ item.name }}</a>
+            {%- else -%}
+            <a href="https://github.com/XAV59213/{{ item.repo }}">{{ item.name }}</a>
+            {%- endif -%}
+          </td>
+          <td data-label="Téléchargements" class="downloads-n">{{ item.label }}</td>
+          <td data-label="Releases"><a href="{{ item.releases_url }}" rel="noopener noreferrer">Voir les versions</a></td>
+        </tr>
+        {%- endfor -%}
+      </tbody>
+    </table>
+  </div>
+</section>
+{%- endif -%}

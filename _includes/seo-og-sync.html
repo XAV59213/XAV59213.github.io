@@ -1,0 +1,31 @@
+{%- comment -%}
+  Aligne og:title, twitter:title et le headline BlogPosting de jekyll-seo-tag
+  sur le <title> propre de la page (doc_title), pour les pages qui déclarent
+  seo.og_title_sync: true. jekyll-seo-tag les construit à partir de page.title,
+  qui reste celui du message d’origine pour les archives du forum : le texte
+  archivé n’est pas touché, seules les balises du <head> changent.
+  Entrée : seo_out (sortie capturée de la balise seo de jekyll-seo-tag) et doc_title. Sortie : seo_out.
+{%- endcomment -%}
+{%- if page.seo.og_title_sync and doc_title and doc_title != "" -%}
+  {%- assign sync_title = doc_title | escape -%}
+  {%- assign sync_len = doc_title | jsonify | size | minus: 2 -%}
+  {%- assign sync_json = doc_title | jsonify | slice: 1, sync_len -%}
+  {%- assign sync_end = '" />' -%}
+  {%- assign sync_marks = 'og:title|twitter:title' | split: '|' -%}
+  {%- for mk in sync_marks -%}
+    {%- assign sync_open = '<meta property="' | append: mk | append: '" content="' -%}
+    {%- assign sync_parts = seo_out | split: sync_open -%}
+    {%- if sync_parts.size == 2 -%}
+      {%- assign sync_tail = sync_parts[1] | split: sync_end -%}
+      {%- assign sync_rest = sync_tail | shift | join: sync_end -%}
+      {%- capture seo_out -%}{{ sync_parts[0] }}{{ sync_open }}{{ sync_title }}{{ sync_end }}{{ sync_rest }}{%- endcapture -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign sync_hl_open = '"headline":"' -%}
+  {%- assign sync_parts = seo_out | split: sync_hl_open -%}
+  {%- if sync_parts.size == 2 -%}
+    {%- assign sync_tail = sync_parts[1] | split: '","' -%}
+    {%- assign sync_rest = sync_tail | shift | join: '","' -%}
+    {%- capture seo_out -%}{{ sync_parts[0] }}{{ sync_hl_open }}{{ sync_json }}","{{ sync_rest }}{%- endcapture -%}
+  {%- endif -%}
+{%- endif -%}

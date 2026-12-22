@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'fr' }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#155799">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="preload" href="{{ '/assets/fonts/opensans-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    {% capture seo_out %}{% seo title=false %}{% endcapture %}
+    {% if page.seo.title %}
+      {% assign doc_title = page.seo.title %}
+    {% elsif page.title == site.title %}
+      {% assign doc_title = page.title | append: " | " | append: site.tagline %}
+    {% else %}
+      {% comment %}Title de 65 caractères au plus. Jusqu’à 54 caractères : suffixe « | XAV59213 ».
+      De 55 à 65 : le titre seul. Au-delà (page sans seo.title) : coupe au dernier mot
+      entier avant 54 caractères, sans mot-outil final ni points de suspension, puis suffixe.
+      Pour un title soigné, renseigner seo.title dans le front matter.{% endcomment %}
+      {% assign clean_title = page.title | strip_html | replace: "**", "" | strip %}
+      {% assign tlen = clean_title | size %}
+      {% if tlen <= 54 %}
+        {% assign doc_title = clean_title | append: " | XAV59213" %}
+      {% elsif tlen <= 65 or page.url contains '/brouillons/' %}
+        {% assign doc_title = clean_title %}
+      {% else %}
+        {% assign words = clean_title | split: " " %}
+        {% assign kept = "" | split: "" %}
+        {% assign klen = 0 %}
+        {% for w in words %}
+          {% assign wlen = w | size %}
+          {% assign nlen = klen | plus: wlen %}
+          {% if kept.size > 0 %}{% assign nlen = nlen | plus: 1 %}{% endif %}
+          {% if nlen > 54 %}{% break %}{% endif %}
+          {% assign kept = kept | push: w %}
+          {% assign klen = nlen %}
+        {% endfor %}
+        {% assign stop = "de,du,des,la,le,les,l’,d’,un,une,et,ou,à,au,aux,en,avec,pour,sur,dans,par,son,sa,ses,mon,ma,mes,ton,ta,tes,votre,vos,:,–,-,—,(,|,/,+,&" | split: "," %}
+        {% for i in (1..5) %}
+          {% assign last_word = kept | last | downcase %}
+          {% if stop contains last_word %}{% assign kept = kept | pop %}{% endif %}
+        {% endfor %}
+        {% assign short_title = kept | join: " " | strip %}
+        {% assign last_char = short_title | slice: -1 %}
+        {% if last_char == ":" or last_char == "," or last_char == "–" or last_char == "-" %}
+          {% assign cut_len = short_title | size | minus: 1 %}
+          {% assign short_title = short_title | slice: 0, cut_len | strip %}
+        {% endif %}
+        {% assign doc_title = short_title | append: " | XAV59213" %}
+      {% endif %}
+    {% endif %}
+    <title>{{ doc_title | escape }}</title>
+    {% include seo-og-sync.html %}
+    {{ seo_out }}
+    {% assign robots_content = page.robots %}
+    {% if page.url contains '/brouillons/' %}
+      {% assign robots_content = page.robots | default: 'noindex, nofollow' %}
+    {% endif %}
+    {% unless robots_content contains 'noindex' %}
+      {% if robots_content and robots_content != '' %}
+        {% assign robots_content = robots_content | append: ', max-image-preview:large' %}
+      {% else %}
+        {% assign robots_content = 'max-image-preview:large' %}
+      {% endif %}
+    {% endunless %}
+    {% if robots_content %}
+    <meta name="robots" content="{{ robots_content }}">
+    {% endif %}
+    <meta property="og:image:alt" content="{{ page.cover_alt | default: page.title | escape }}">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    {% if page.home %}{% include critical-home.html %}{% endif %}
+    {% include head-custom.html %}
+    {% include seo-jsonld.html %}
+    {% include jsonld-faq.html %}
+  </head>
+  {% assign is_article = false %}
+  {% assign is_editorial = false %}
+  {% if page.section == "tests" or page.section == "guides" or page.section == "creations" or page.section == "actualites" or page.section == "actualite-ha" or page.section == "actualite-ha-dev" or page.section == "coin-bistrot" %}
+    {% assign is_article = true %}
+    {% assign is_editorial = true %}
+  {% endif %}
+  {% if page.url contains "/sujets/" and page.url contains "messages" %}
+    {% assign is_article = true %}
+  {% endif %}
+  {% if page.github_repo %}
+    {% assign is_article = true %}
+    {% assign is_editorial = true %}
+  {% endif %}
+  <body{% if page.home or is_article %} class="{% if page.home %}is-home{% endif %}{% if page.home and is_article %} {% endif %}{% if is_article %}has-page-views{% endif %}"{% endif %}>
+    <a class="skip-link" href="#content">Aller au contenu</a>
+
+    <header class="site-header" role="banner">
+      <div class="site-header-inner">
+        <a class="site-brand" href="{{ '/' | relative_url }}">
+          <img class="site-logo" src="{{ '/assets/images/logo-xav-80.webp' | relative_url }}" width="40" height="40" alt="Logo de XAV59213">
+          <span class="site-brand-text">
+            <span class="site-brand-name">XAV59213</span>
+            <span class="site-brand-sub">Forum Domotique</span>
+          </span>
+        </a>
+        <div class="site-header-end" id="site-menu">
+          {% include site-nav.html %}
+          <a class="btn-github" href="https://github.com/XAV59213/forumdomotique">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 4.77a7.7 7.7 0 0 1 2.01.27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>
+            Voir sur GitHub
+          </a>
+        </div>
+        {% include site-search.html %}
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    {% if page.home %}
+    <section class="home-tagline">
+      <div class="home-tagline-inner">
+        <h1>Bienvenue, moi c’est XAV59213</h1>
+        <p class="home-hook">Je développe des intégrations Home Assistant et je partage mes tests, mes guides et mes créations de A à Z sur Forum Domotique.</p>
+        <div class="home-cta">
+          <a class="home-cta-primary" href="{{ '/contenus/guides/commencer-avec-home-assistant/article.html' | relative_url }}">Débuter avec Home Assistant</a>
+          <a class="home-cta-secondary" href="{{ '/mes-integrations/' | relative_url }}">Découvrir mes intégrations</a>
+          <a class="home-cta-secondary" href="{{ '/tests-produits/' | relative_url }}">Lire mes tests</a>
+        </div>
+        {% assign home_integrations = site.data.integrations | size %}
+        {% assign home_tests = site.pages | where: "section", "tests" | size %}
+        {% assign home_guides = site.pages | where: "section", "guides" | size %}
+        {% assign home_creations = site.pages | where: "section", "creations" | size %}
+        {% assign home_ha = site.pages | where: "section", "actualite-ha" | size %}
+        {% assign home_ha_dev = site.pages | where: "section", "actualite-ha-dev" | size %}
+        {% assign home_articles = home_tests | plus: home_guides | plus: home_creations | plus: home_ha | plus: home_ha_dev %}
+        {% assign home_news = site.pages | where: "section", "actualites" %}
+        {% for p in home_news %}
+          {% unless p.canonical_url %}
+            {% assign home_articles = home_articles | plus: 1 %}
+          {% endunless %}
+        {% endfor %}
+        <ul class="home-stats" aria-label="Chiffres de la vitrine">
+          <li><span class="home-stat-value">{{ home_integrations }}</span><span class="home-stat-label">intégrations</span></li>
+          <li><span class="home-stat-value">{{ home_articles }}</span><span class="home-stat-label">articles</span></li>
+          <li><span class="home-stat-value">{{ site.data.site_stats.forum_posts }}</span><span class="home-stat-label">messages</span></li>
+        </ul>
+        {% include telechargements-bloc.html tone="home" %}
+        {% include audience-bloc.html tone="home" compact=true %}
+      </div>
+    </section>
+    {% endif %}
+
+    <main id="content" class="main-content" role="main">
+      {% if is_article and page.layout != "ha-release" and page.layout != "ha-dev" %}
+        {% include fil-ariane.html %}
+        {% include auteur.html class="auteur-article" %}
+      {% endif %}
+      {% if is_article and page.audience_key and page.layout != "ha-release" and page.layout != "ha-dev" %}
+        {% include audience-mention.html page=page class="audience-article" %}
+      {% endif %}
+      {% include telechargements-compteur.html %}
+      {% include forum-ha-lien.html %}
+      {% if page.section == "actualites" and page.canonical_url %}
+      <p class="ha-note">Cette page conserve l’archive du message publié sur le forum. <a href="{{ page.canonical_url }}">Voir l’article détaillé</a> dans la section Actualité Home Assistant.</p>
+      {% endif %}
+      {% assign page_body = content %}
+      {% if page.forum_comments == false %}
+        {% assign page_body = page_body | split: '<section class="article-comments"' | first %}
+        {% assign page_body = page_body | split: '<h2 id="commentaires-de-xav59213' | first %}
+      {% endif %}
+      {% assign don_before = page_body %}
+      {% assign don_after = "" %}
+      {% assign don_marker = "" %}
+      {% if page.layout != "ha-release" %}
+        {% assign parts = page_body | split: '<h2 id="guides-complémentaires"' %}
+        {% if parts.size > 1 %}
+          {% assign don_marker = '<h2 id="guides-complémentaires"' %}
+        {% else %}
+          {% assign parts = page_body | split: '<h2 id="guides-complementaires"' %}
+          {% if parts.size > 1 %}
+            {% assign don_marker = '<h2 id="guides-complementaires"' %}
+          {% else %}
+            {% assign parts = page_body | split: '<section class="article-comments"' %}
+            {% if parts.size > 1 %}
+              {% assign don_marker = '<section class="article-comments"' %}
+            {% endif %}
+          {% endif %}
+        {% endif %}
+        {% if don_marker != "" %}
+          {% assign don_before = parts.first %}
+          {% assign don_after = parts | slice: 1, 1000 | join: don_marker %}
+        {% endif %}
+      {% endif %}
+      {% include pdf-download.html body=don_before %}
+      {% if is_editorial %}<div class="article-body">{% endif %}
+      {{ don_before }}
+      {% if is_editorial %}</div>{% endif %}
+      {% unless page.faq_inline %}
+        {% include cas-usage.html %}
+        {% include faq.html %}
+      {% endunless %}
+      {% if page.layout != "ha-release" %}
+        {% include github-star.html %}
+        {% include github-activity.html %}
+        {% include don.html %}
+      {% endif %}
+      {% if don_marker != "" %}{{ don_marker }}{{ don_after }}{% endif %}
+      {% if is_editorial and page.layout != "ha-release" and page.layout != "ha-dev" %}
+        {% include a-lire-aussi.html %}
+      {% endif %}
+      {% if is_article %}
+        {% include giscus.html %}
+      {% endif %}
+    </main>
+    {% include site-footer.html %}
+    {% assign skip_goatcounter = false %}
+    {% if page.url contains "/brouillons/" %}{% assign skip_goatcounter = true %}{% endif %}
+    {% comment %}Uniquement la page d’erreur /404.html, pas l’archive /sujets/404-…{% endcomment %}
+    {% if page.url == "/404.html" or page.url == "/404" %}{% assign skip_goatcounter = true %}{% endif %}
+    {% comment %}Les archives /sujets/ en noindex (réponses courtes) gardent leur compteur de vues.{% endcomment %}
+    {% if robots_content contains "noindex" %}{% unless page.url contains "/sujets/" %}{% assign skip_goatcounter = true %}{% endunless %}{% endif %}
+    {% if page.github_repo or page.permalink == '/mes-integrations/' %}
+    <script src="{{ '/assets/js/github-stars.js' | relative_url }}" defer></script>
+    {% endif %}
+    {% if page.github_repo %}
+    <script src="{{ '/assets/js/github-activity.js' | relative_url }}" defer></script>
+    {% endif %}
+    {% unless skip_goatcounter %}
+    <script src="{{ '/assets/js/pdf-downloads.js' | relative_url }}" defer></script>
+    <script data-goatcounter="https://forumdomotique.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+    <script src="{{ '/assets/js/page-views.js' | relative_url }}" defer></script>
+    {% endunless %}
+  </body>
+</html>

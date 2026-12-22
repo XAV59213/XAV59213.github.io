@@ -1,0 +1,236 @@
+theme: jekyll-theme-cayman
+lang: fr
+locale: fr_FR
+title: XAV59213 — Forum Domotique
+tagline: Mes intégrations et tests HA
+description: >-
+  Moi c’est XAV59213. Je partage mes intégrations Home Assistant (HACS),
+  tests, guides et actualités sur Forum Domotique : Freebox, chauffage,
+  SMS, piscine.
+url: https://xav59213.github.io
+baseurl: /forumdomotique
+show_downloads: false
+license: Tous droits réservés
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+plugins:
+  - jekyll-seo-tag
+  # sitemap.xml est généré par le fichier maison (avec lastmod).
+  # jekyll-sitemap n’est plus chargé pour éviter un conflit de permalink.
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+# Le flux Atom complet est généré par feed.xml (jekyll-feed n’est pas
+# utilisé : il produisait un /feed-posts.xml vide, faute de dossier _posts/).
+author:
+  name: Xavier Descamps
+  url: https://forumdomotique.com/profile/106-xav59213/
+# Pas de social.name : jekyll-seo-tag s’en servirait comme nom du site (WebSite).
+# Le nom civil est réservé au bloc Person (Xavier Descamps, alias XAV59213).
+social:
+  links:
+    - https://github.com/XAV59213
+    - https://forumdomotique.com/profile/106-xav59213/
+    - https://www.linkedin.com/in/xavier-descamps-06926a220
+    - https://www.facebook.com/xavdesca
+    - https://x.com/des84155
+twitter:
+  username: des84155
+logo: /assets/images/logo-xav.png
+# Après vérification Search Console / Bing, décommenter et coller les codes :
+# webmaster_verifications:
+#   google: "COLLEZ_ICI_LE_CODE_GOOGLE"
+#   bing: "COLLEZ_ICI_LE_CODE_BING"
+exclude:
+  - inventaire.json
+  - .gitignore
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - seo-modeles
+  - scripts
+  - "https:"
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      image: /assets/images/og-default.png
+      lang: fr
+      don: false
+  - scope:
+      path: brouillons
+    values:
+      sitemap: false
+      robots: noindex, nofollow
+  - scope:
+      path: google2b70f4b4787d43c1.html
+    values:
+      sitemap: false
+      robots: noindex, nofollow
+  - scope:
+      path: BingSiteAuth.xml
+    values:
+      sitemap: false
+
+  - scope:
+      path: sujets/489-integrer-resmed-myair-cpap-dans-home-assistant/sujet-489.pdf
+    values:
+      sitemap: false
+  - scope:
+      path: sujets/620-connecter-son-imprimante-3d-a-home-assistant-avec-octoprint-sur-raspberry-pi-mon/sujet-620.pdf
+    values:
+      sitemap: false
+  - scope:
+      path: sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisation-v28824/guide-freebox-homexa-v28824.pdf
+    values:
+      sitemap: false
+  # Ne pas afficher les commentaires repris du forum sous les tests et les guides.
+  # Une régénération du bot Forum Domotique peut les réécrire dans l’article :
+  # le layout les masque tant que cette valeur reste false.
+  - scope:
+      path: contenus/tests
+    values:
+      forum_comments: false
+      don: true
+  - scope:
+      path: contenus/guides
+    values:
+      forum_comments: false
+      don: true
+  - scope:
+      path: creations
+    values:
+      forum_comments: false
+      don: true
+  - scope:
+      path: contenus/coin-bistrot
+    values:
+      forum_comments: false
+      don: true
+  - scope:
+      path: contenus/actualites
+    values:
+      don: true
+  - scope:
+      path: contenus/commentaires-autres
+    values:
+      don: true
+  - scope:
+      path: actualite-home-assistant
+    values:
+      don: true
+  - scope:
+      path: actualite-ha-dev
+    values:
+      don: true
+  - scope:
+      path: sujets
+    values:
+      don: true
+  # Bouton « Mettre une étoile sur GitHub » (github_repo) sur les pages
+  # d’intégrations et articles liés. Les défauts par dossier survivent
+  # à une régénération du front matter par le script d’archivage.
+  - scope:
+      path: sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes
+    values:
+      github_repo: freebox_homexa
+  - scope:
+      path: sujets/101-presentation-du-projet-freebox-homexa
+    values:
+      github_repo: freebox_homexa
+  - scope:
+      path: sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisation-v28824
+    values:
+      github_repo: freebox_homexa
+  - scope:
+      path: sujets/4063-freebox-homexa-passe-en-28864
+    values:
+      github_repo: freebox_homexa
+  - scope:
+      path: sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais
+    values:
+      github_repo: chauffage
+  - scope:
+      path: sujets/597-logo-icone-officielle-pour-chauffage-electrique-fil-pilote-fr-dimensions-noms-de
+    values:
+      github_repo: chauffage
+  - scope:
+      path: sujets/110-free-mobile-sms-xa-integration-home-assistant
+    values:
+      github_repo: freesmsxa
+  - scope:
+      path: sujets/353-envoyer-des-sms-depuis-le-dashboard-home-assistant-avec-lintegration-free-mobile
+    values:
+      github_repo: freesmsxa
+  - scope:
+      path: sujets/354-configurer-lenvoi-de-notifications-sms-dans-vos-automatisations-home-assistant-v
+    values:
+      github_repo: freesmsxa
+  - scope:
+      path: sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries
+    values:
+      github_repo: jourferier
+  - scope:
+      path: sujets/193-integration-home-assistant-saints-du-jour
+    values:
+      github_repo: saintdujour
+  - scope:
+      path: sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass
+    values:
+      github_repo: phase_lune
+  - scope:
+      path: sujets/4095-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant
+    values:
+      github_repo: starship_tracker
+  - scope:
+      path: sujets/4093-integration-home-assistant-souvenirs-et-celebrations
+    values:
+      github_repo: date_countdown
+  - scope:
+      path: sujets/196-integration-date-countdown-suivi-devenements-personnels-dans-home-assistant
+    values:
+      github_repo: date_countdown
+  - scope:
+      path: sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a
+    values:
+      github_repo: maison3d
+  - scope:
+      path: sujets/133-projet-piscine-besoin-de-testeur
+    values:
+      github_repo: piscinexa
+  - scope:
+      path: sujets/90-creer-un-tableau-de-bord-de-gestion-de-piscine-dans-home-assistant
+    values:
+      github_repo: piscinexa
+  - scope:
+      path: sujets/134-domotiser-la-pompe-et-leclairage-de-piscine-avec-home-assistant-possible-et-comm
+    values:
+      github_repo: piscinexa
+  - scope:
+      path: sujets/192-grok-automation-suggester-des-idees-dautomatisations-ia-directement-dans-home-as
+    values:
+      github_repo: grok_automation_suggester
+  - scope:
+      path: sujets/497-failover-pi-systeme-de-bascule-automatique-entre-freebox-4g
+    values:
+      github_repo: failover-pi
+# Bouton « Faire un don » (Buy Me a Coffee) sous les articles.
+# Passer enabled à false pour le masquer partout d’un seul coup.
+don:
+  enabled: true
+  url: https://www.buymeacoffee.com/xav59213
+# Commentaires du site via giscus (GitHub Discussions).
+# repo_id et category_id sont des identifiants publics (pas des secrets).
+# Catégorie Announcements (format Annonce), créée par défaut à l’activation.
+giscus:
+  enabled: true
+  repo: XAV59213/forumdomotique
+  repo_id: R_kgDOV1iQfA
+  category: Announcements
+  category_id: DIC_kwDOV1iQfM4DLpo3
+  theme: light

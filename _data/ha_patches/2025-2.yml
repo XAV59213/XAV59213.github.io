@@ -1,0 +1,76 @@
+- v: "2025.2.1"
+  date: 2025-02-07
+  date_fr: "7 février 2025"
+  fixes: 29
+  summary: "Première corrective de février : des correctifs ciblés pour MQTT, ZHA, Shelly, Telegram ou webOS, la nouvelle intégration OneDrive ajustée, et un peu moins de la moitié de mises à jour de bibliothèques."
+  notable:
+    - i: "MQTT"
+      t: "L’action de publication accepte d’omettre le contenu pour envoyer un message vide par défaut."
+    - i: "ZHA"
+      t: "Recherche des ports série sans pyserial avec le Compute Module 5."
+    - i: "Shelly"
+      t: "La température actuelle de la Shelly BLU TRV n’est plus utilisée comme valeur de l’entité de température externe."
+    - i: "Assist"
+      t: "Domaines exclus ajoutés à l’intention de diffusion (broadcast)."
+    - i: "OneDrive"
+      t: "Fichiers de métadonnées séparés pour les sauvegardes."
+    - i: "Mill, Govee BLE, Telegram, webOS, HEOS"
+      t: "Capteurs Mill de nouveau visibles, compatibilité avec le nouveau firmware du Govee H5179, sondages dans les fils Telegram, extinction d’une TV LG déjà éteinte, identifiants HEOS déjà migrés gérés."
+- v: "2025.2.2"
+  date: 2025-02-10
+  date_fr: "10 février 2025"
+  fixes: 27
+  summary: "Une corrective centrée sur les sauvegardes (rétention, Google Drive) et sur plusieurs intégrations populaires comme TP-Link, Nest ou Bluetooth."
+  notable:
+    - i: "Sauvegardes"
+      t: "La rétention conserve au moins une sauvegarde par emplacement, et les erreurs des emplacements sont mieux gérées."
+    - i: "Google Drive"
+      t: "Envois reprenables et instructions utilisant l’URL externe quand My Home Assistant est désactivé."
+    - i: "TP-Link"
+      t: "Les mises à jour des appareils enfants ne prennent plus jusqu’à 60 secondes."
+    - i: "Nest"
+      t: "Le jeton d’authentification est rafraîchi au démarrage de l’intégration."
+    - i: "Bluetooth"
+      t: "Correction de la reconnaissance des fabricants dont l’identifiant vaut 0."
+    - i: "webOS, Onkyo, HEOS, LaCrosse View"
+      t: "Configuration d’une TV LG éteinte, radio DAB Onkyo, migration HEOS et nouvelle adresse d’API LaCrosse View."
+- v: "2025.2.3"
+  date: 2025-02-12
+  date_fr: "12 février 2025"
+  fixes: 17
+  summary: "Une corrective rapide pour les sauvegardes Cloud et l’authentification Nest, avec quelques correctifs d’intégrations."
+  notable:
+    - i: "Sauvegardes Cloud"
+      t: "Les erreurs définitives lors de l’envoi sont mieux gérées."
+    - i: "Sauvegardes"
+      t: "Correction de la suppression d’une sauvegarde."
+    - i: "Nest"
+      t: "Jeton d’accès rafraîchi avant la connexion et meilleure gestion des erreurs d’authentification."
+    - i: "EcoNet, APsystems, TP-Link"
+      t: "État « chauffage d’urgence » ajouté chez EcoNet, version APsystems correctement lue, capteurs des multiprises TP-Link rafraîchis."
+- v: "2025.2.4"
+  date: 2025-02-14
+  date_fr: "14 février 2025"
+  fixes: 8
+  summary: "Une toute petite corrective, composée de mises à jour de bibliothèques, dont une pour ZHA."
+  notable:
+    - i: "ZHA"
+      t: "Mise à jour de ZHA (0.0.49) pour corriger des problèmes avec les vannes thermostatiques Tuya."
+- v: "2025.2.5"
+  date: 2025-02-21
+  date_fr: "21 février 2025"
+  fixes: 28
+  summary: "Dernière corrective de février : plusieurs garde-fous pour les réglages de sauvegarde et une série de correctifs d’intégrations (Reolink, Netatmo, Sonos, Fritz!SmartHome…)."
+  notable:
+    - i: "Sauvegardes"
+      t: "Impossible de régler la rétention sur 0 jour ou 0 copie ; réglages automatiques invalides corrigés au chargement ; date correcte pour les sauvegardes créées par le Supervisor."
+    - i: "Sauvegardes Cloud"
+      t: "Nom de fichier correct lors de la suppression ou du téléchargement."
+    - i: "Reolink"
+      t: "Lecture des fichiers chiffrés et collision d’identifiants de rappel corrigées."
+    - i: "Netatmo"
+      t: "Correction d’une faute de frappe sur le mode hors-gel avec date de fin."
+    - i: "Tuya"
+      t: "Le détecteur d’eau accepte la valeur 1 comme état d’alarme."
+    - i: "Sonos, Fritz!SmartHome, Hue, Opower"
+      t: "Entrée TV de la Sonos Arc Ultra, préréglages de température min/max Fritz!, effets Hue inconnus ignorés, capteurs de dates Opower de nouveau disponibles."

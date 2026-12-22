@@ -1,0 +1,48 @@
+- v: "2025.11.1"
+  date: 2025-11-07
+  date_fr: "7 novembre 2025"
+  fixes: 13
+  summary: "Première corrective de novembre : un correctif lié aux mots de passe, et des ajustements pour KNX, Miele, SolarEdge, Growatt et Foscam."
+  security:
+    - "Le mot de passe est tronqué avant d’être transmis à l’algorithme de hachage bcrypt."
+  notable:
+    - i: "KNX"
+      t: "Type de point de données de l’humidité des thermostats corrigé."
+    - i: "Miele"
+      t: "État restauré corrompu des capteurs de consommation corrigé."
+    - i: "SolarEdge"
+      t: "Champs vides gérés à la configuration et déchargement sans capteurs corrigé."
+    - i: "Growatt, Foscam, Airthings BLE"
+      t: "Erreur d’authentification des anciennes configurations Growatt, clé manquante Foscam, intervalle de lecture du Corentium Home 2."
+- v: "2025.11.2"
+  date: 2025-11-14
+  date_fr: "14 novembre 2025"
+  fixes: 42
+  summary: "Une corrective variée : migration de la base de données corrigée, configuration de l’authentification multifacteur réparée et nombreux correctifs d’intégrations, dont un changement à vérifier pour Ukraine Alarm."
+  notable:
+    - i: "Base de données"
+      t: "Migration vers le schéma 51 corrigée et vérification de la collation de la table des statistiques."
+    - i: "Authentification"
+      t: "Schéma de configuration de l’authentification multifacteur par notification corrigé."
+    - i: "Climat"
+      t: "Reproduction d’état corrigée quand la température cible est vide."
+    - i: "Application mobile"
+      t: "Nettoyage des rappels au rechargement de l’intégration."
+    - i: "Ukraine Alarm"
+      t: "Il n’est plus possible de choisir un État (marqué « breaking change » dans la liste officielle)."
+    - i: "Foscam, Motion Blinds, TP-Link, Hyperion, Xbox"
+      t: "Anciens modèles Foscam et URL RTSP encodée, angle de position Motion Blinds, modes de thermostat inconnus TP-Link, Hyperion 2.1.1, horodatages « vu pour la dernière fois » Xbox stabilisés."
+- v: "2025.11.3"
+  date: 2025-11-21
+  date_fr: "21 novembre 2025"
+  fixes: 26
+  summary: "Dernière corrective de novembre, à moitié faite de mises à jour de bibliothèques : URL Cloudhook de l’application mobile revue et petits correctifs (Wallbox, VoIP, MQTT, La Marzocco)."
+  notable:
+    - i: "Application mobile, Cloud"
+      t: "Mise en place de l’URL Cloudhook de l’application mobile revue."
+    - i: "VoIP"
+      t: "État réinitialisé en cas d’erreur pendant une annonce."
+    - i: "MQTT"
+      t: "Textes manquants dans les sous-entrées et traductions de la classe « écart de température »."
+    - i: "Wallbox, La Marzocco, Cync, Samsung TV, Kodi"
+      t: "Jeton mis en cache pour Wallbox, reconnexion WebSocket La Marzocco, appel bloquant Cync, découverte Samsung TV, erreur de navigation Kodi."

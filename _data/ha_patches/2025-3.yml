@@ -1,0 +1,64 @@
+- v: "2025.3.1"
+  date: 2025-03-07
+  date_fr: "7 mars 2025"
+  fixes: 30
+  summary: "Première corrective de mars, largement consacrée à la nouvelle intégration SmartThings réécrite, avec aussi des correctifs pour les véhicules Tesla, evohome et Google Gemini."
+  notable:
+    - i: "SmartThings"
+      t: "Ventilateurs, thermostats et climatiseurs corrigés, unités des capteurs de poussière, événements de boutons restaurés, diagnostics ajoutés et capacités fonctionnelles qui ne sont plus désactivées par erreur."
+    - i: "Tessie, Tesla Fleet, Teslemetry"
+      t: "Powerwall affiché à 0 % corrigé et état du levier de vitesse par défaut corrigé."
+    - i: "evohome"
+      t: "Plannings vides mieux gérés et journalisation de débogage rétablie."
+    - i: "MQTT"
+      t: "Vérification de l’unité de mesure avant la création d’une entité (annulée dans la 2025.3.2)."
+    - i: "WebDAV, Google Gemini, Squeezebox, Home Connect"
+      t: "Taille des fichiers envoyés vers WebDAV, schéma conforme à l’API Gemini, unité de durée Squeezebox, état de fonctionnement vérifié pour le capteur de programme Home Connect."
+- v: "2025.3.2"
+  date: 2025-03-11
+  date_fr: "11 mars 2025"
+  fixes: 38
+  summary: "Une corrective fournie : nouvelle salve de correctifs SmartThings, plusieurs corrections MQTT et HEOS, et une sécurité pour les sauvegardes."
+  notable:
+    - i: "Sauvegardes"
+      t: "Impossible de créer une sauvegarde si Home Assistant n’est pas démarré."
+    - i: "MQTT"
+      t: "Identifiant client de nouveau généré à la connexion au broker, température de couleur des lumières JSON corrigée, et annulation de la vérification d’unité de la 2025.3.1."
+    - i: "SmartThings"
+      t: "Lave-linge, sèche-linge, fours et thermostats mieux pris en charge, rapports de consommation incomplets gérés, lumières aux états inconnus tolérées."
+    - i: "HEOS"
+      t: "Découverte et configuration manuelle corrigées."
+    - i: "Home Connect"
+      t: "Jeton rafraîchi au démarrage et option d’essorage à 900 tr/min."
+    - i: "Google Gemini, Sonos, Music Assistant, 1-Wire"
+      t: "Outil de liste de tâches réparé avec Gemini 2.0, favoris Audible sur Sonos, ordre des membres de groupe Music Assistant, version 1-Wire pas toujours disponible."
+- v: "2025.3.3"
+  date: 2025-03-14
+  date_fr: "14 mars 2025"
+  fixes: 13
+  summary: "Une petite corrective avec des correctifs ciblés pour Roborock, Shelly, WebDAV et SmartThings."
+  notable:
+    - i: "Roborock"
+      t: "Toutes les cartes n’étaient plus remplacées par une mauvaise carte quand elles étaient vides."
+    - i: "Entités nombre"
+      t: "La valeur de l’action number.set_value est désormais obligatoire, et l’unité milliwatt est autorisée."
+    - i: "Shelly"
+      t: "Diagnostics corrigés pour les appareils sans WebSocket sortant."
+    - i: "WebDAV, Bluesound, SmartThings"
+      t: "Migration du chemin WebDAV seulement si nécessaire, découverte Bluesound en IPv4 uniquement, niveau des stores et unité de consigne du four SmartThings."
+- v: "2025.3.4"
+  date: 2025-03-21
+  date_fr: "21 mars 2025"
+  fixes: 24
+  summary: "Dernière corrective de mars : Home Connect gère mieux les limites d’appels de son API, et plusieurs intégrations reçoivent des correctifs de connexion."
+  notable:
+    - i: "Home Connect"
+      t: "Limites d’appels de l’API gérées au démarrage, options non documentées tolérées et essorage à 700 tr/min."
+    - i: "Elk-M1"
+      t: "Ajout de la vérification TLS 1.2 manquante."
+    - i: "SmartThings"
+      t: "Climatiseurs sans modes déclarés et consigne du four en Celsius ou Fahrenheit."
+    - i: "Wallbox, Velbus, Smart Meter Texas"
+      t: "Valeur maximale ICP fixe pour Wallbox, mot de passe Velbus facultatif, Smart Meter Texas réparé."
+    - i: "Sonos, Reolink, OneDrive"
+      t: "Pochettes des favoris Sonos, en-têtes de lecture Reolink, plus de rechargement OneDrive lors du changement d’options."

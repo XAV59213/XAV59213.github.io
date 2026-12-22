@@ -1,0 +1,24 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for p in site.pages %}
+  {% assign skip = false %}
+  {% if p.sitemap == false %}{% assign skip = true %}{% endif %}
+  {% if p.canonical_url %}{% assign skip = true %}{% endif %}
+  {% if p.url contains "/brouillons/" %}{% assign skip = true %}{% endif %}
+  {% if p.url contains "google2b70f4b4787d43c1" %}{% assign skip = true %}{% endif %}
+  {% if p.url contains "BingSiteAuth" %}{% assign skip = true %}{% endif %}
+  {% if p.url == "/sitemap.xml" or p.url == "/sitemap-images.xml" or p.url == "/feed.xml" or p.url == "/404.html" %}{% assign skip = true %}{% endif %}
+  {% unless skip %}
+  <url>
+    <loc>{{ p.url | absolute_url }}</loc>
+    {% assign p_lastmod = p.last_modified_at | default: p.date %}{% if p_lastmod %}<lastmod>{{ p_lastmod | date_to_xmlschema }}</lastmod>{% else %}<lastmod>{{ site.time | date_to_xmlschema }}</lastmod>{% endif %}
+  </url>
+  {% endunless %}
+{% endfor %}
+{% comment %} Les PDF (versions imprimables) et les fichiers statiques ne sont plus listés :
+   seules les pages HTML indexables figurent dans le sitemap. {% endcomment %}
+</urlset>

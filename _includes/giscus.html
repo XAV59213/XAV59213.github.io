@@ -1,0 +1,28 @@
+{% comment %}
+  Commentaires du site via giscus (GitHub Discussions), sans cookies ni secret.
+  Discussions est activé, l’app giscus est installée sur le dépôt.
+  Catégorie utilisée : Announcements (format Annonce, id public).
+  Ne pas y afficher les commentaires archivés de Forum Domotique.
+{% endcomment %}
+{% if site.giscus.enabled and site.giscus.repo_id != blank and site.giscus.category_id != blank and site.giscus.category_id != "" %}
+<aside class="giscus-comments" id="commentaires" aria-labelledby="giscus-title">
+  <h2 id="giscus-title">Laisser un commentaire (compte GitHub)</h2>
+  <p class="giscus-intro">Les commentaires passent par GitHub Discussions, sans cookie ajouté par le site. Un compte GitHub est nécessaire pour écrire.</p>
+  <script src="https://giscus.app/client.js"
+          data-repo="{{ site.giscus.repo | default: 'XAV59213/forumdomotique' }}"
+          data-repo-id="{{ site.giscus.repo_id }}"
+          data-category="{{ site.giscus.category | default: 'Announcements' }}"
+          data-category-id="{{ site.giscus.category_id }}"
+          data-mapping="pathname"
+          data-strict="0"
+          data-reactions-enabled="1"
+          data-emit-metadata="0"
+          data-input-position="bottom"
+          data-theme="{{ site.giscus.theme | default: 'light' }}"
+          data-lang="fr"
+          data-loading="lazy"
+          crossorigin="anonymous"
+          async>
+  </script>
+</aside>
+{% endif %}

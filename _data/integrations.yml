@@ -1,0 +1,126 @@
+# Chaque intégration porte un champ version: (dernière release GitHub publiée,
+# sans le « v » initial). Il alimente l’affichage des cartes et le JSON-LD
+# SoftwareApplication. À mettre à jour ici uniquement, à chaque nouvelle release.
+- name: Nuki Accès XA
+  repo: nuki_accesxa
+  version: "0.16.2"
+  official: true
+  nouveau: true
+  blurb: Codes Keypad Nuki pour la maison principale et les locations, via l’API
+    Nuki Web.
+  image: /mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa.jpg
+  page: /mes-integrations/nuki-accesxa/
+  forum_ha: https://community.home-assistant.io/t/custom-integration-nuki-acces-xa-automatic-nuki-keypad-codes-for-your-home-and-rentals-hacs/1038619
+  related:
+  - title: "Test : Nuki Smart Lock Pro 5e génération"
+    url: /contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html
+- name: Freebox Homexa
+  repo: freebox_homexa
+  version: "28.8.120"
+  official: true
+  blurb: Toute votre Freebox dans Home Assistant, désormais dans la bibliothèque officielle
+    de HACS.
+  image: /assets/images/cartes/freebox-homexa-28.8.113.png
+  page: /sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html
+  forum_ha: https://community.home-assistant.io/t/custom-integration-freebox-homexa-freebox-server-home-alarm-and-player-in-home-assistant-hacs/1038366
+  related:
+  - title: Présentation du projet
+    url: /sujets/101-presentation-du-projet-freebox-homexa/messages.html
+  - title: Guide utilisateur
+    url: /contenus/guides/guide-utilisateur-freebox-homexa/article.html
+  - title: Archive du sujet 4008
+    url: /sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisation-v28824/messages.html
+  - title: Annonce d’une mise à jour (archive du forum)
+    url: /sujets/4063-freebox-homexa-passe-en-28864/messages.html
+- name: Chauffage fil pilote FR
+  repo: chauffage
+  version: "3.3.7"
+  official: true
+  blurb: Pilotez vos radiateurs électriques à fil pilote en local, sans cloud.
+  image: /sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/images/IMG_6431.jpeg
+  page: /sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html
+  related:
+  - title: "Guide : installer le module fil pilote NodOn SIN-4-FP-21 avec Zigbee2MQTT"
+    url: /contenus/guides/nodon-sin-4-fp-21-fil-pilote-zigbee2mqtt/article.html
+  - title: Logo et icône officiels
+    url: /sujets/597-logo-icone-officielle-pour-chauffage-electrique-fil-pilote-fr-dimensions-noms-de/messages.html
+- name: Free Mobile SMS XA
+  repo: freesmsxa
+  version: "6.12.14"
+  official: true
+  blurb: Recevez les alertes de la maison par SMS, gratuitement, avec l’option Free.
+  image: /sujets/110-free-mobile-sms-xa-integration-home-assistant/images/banner-freesmsxa.png
+  page: /sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html
+  forum_ha: https://community.home-assistant.io/t/custom-integration-free-mobile-sms-xa-sms-notifications-via-free-mobile-hacs-france/1038368
+  related:
+  - title: Envoyer des SMS depuis le dashboard
+    url: /sujets/353-envoyer-des-sms-depuis-le-dashboard-home-assistant-avec-lintegration-free-mobile/messages.html
+  - title: Notifications SMS dans les automatisations
+    url: /sujets/354-configurer-lenvoi-de-notifications-sms-dans-vos-automatisations-home-assistant-v/messages.html
+- name: Jour Férié
+  repo: jourferier
+  version: "1.3.1"
+  official: true
+  blurb: Savoir si aujourd’hui est férié, demain aussi, et calculer les ponts — y
+    compris en Alsace-Moselle.
+  image: /sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/images/banner-jourferier.png
+  page: /sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html
+- name: Saints du Jour
+  repo: saintdujour
+  version: "1.4.1"
+  official: true
+  blurb: Le ou les saints fêtés aujourd’hui et demain, selon le calendrier français.
+  image: /sujets/193-integration-home-assistant-saints-du-jour/images/banner-saintdujour.png
+  page: /sujets/193-integration-home-assistant-saints-du-jour/messages.html
+- name: Phase de la Lune
+  repo: phase_lune
+  version: "1.3.5"
+  official: true
+  blurb: La phase, l’illumination et une anecdote du jour, chaque matin dans Home
+    Assistant.
+  image: /sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/images/card-preview.jpg
+  page: /sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/messages.html
+- name: Starship Tracker
+  repo: starship_tracker
+  version: "1.29.3"
+  official: true
+  blurb: 'Suivez les lancements Starship de SpaceX : mission, compte à rebours et
+    actualités.'
+  image: /sujets/4095-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/images/banner-starship.jpg
+  page: /sujets/4095-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/messages.html
+- name: Souvenirs et Célébrations
+  repo: date_countdown
+  version: "1.2.24"
+  official: true
+  blurb: Anniversaires, noces et dates qui comptent, désormais dans la bibliothèque
+    officielle de HACS.
+  image: /sujets/4093-integration-home-assistant-souvenirs-et-celebrations/images/banner-date_countdown.png
+  page: /sujets/4093-integration-home-assistant-souvenirs-et-celebrations/messages.html
+  related:
+  - title: Date Countdown (première version)
+    url: /sujets/196-integration-date-countdown-suivi-devenements-personnels-dans-home-assistant/messages.html
+- name: Maison 3D
+  repo: maison3d
+  version: "2.16.4"
+  official: false
+  blurb: Une photo de votre maison qui vit au rythme de la météo.
+  image: /sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/images/maison3d-reference.webp
+  page: /sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/messages.html
+- name: Piscinexa
+  repo: piscinexa
+  version: "1.0.22"
+  official: false
+  blurb: Calculs de pH, de chlore et de temps de filtration pour entretenir sa piscine.
+  image: /sujets/133-projet-piscine-besoin-de-testeur/images/banner-piscinexa.jpg
+  page: /sujets/133-projet-piscine-besoin-de-testeur/messages.html
+  related:
+  - title: Tableau de bord de gestion de piscine
+    url: /sujets/90-creer-un-tableau-de-bord-de-gestion-de-piscine-dans-home-assistant/messages.html
+- name: Grok Automation Suggester
+  repo: grok_automation_suggester
+  version: "1.0.11"
+  official: false
+  blurb: L’IA Grok de xAI propose des automatisations, scripts et scènes à partir
+    de vos entités, avec un prompt personnalisable.
+  image: /sujets/192-grok-automation-suggester-des-idees-dautomatisations-ia-directement-dans-home-as/images/Capturedcrandu2025-06-0711-23-20.png
+  page: /sujets/192-grok-automation-suggester-des-idees-dautomatisations-ia-directement-dans-home-as/messages.html

@@ -1,0 +1,60 @@
+- v: "2025.7.1"
+  date: 2025-07-04
+  date_fr: "4 juillet 2025"
+  fixes: 13
+  summary: "Première corrective de juillet, courte : quelques correctifs pour Telegram, Samsung TV, Music Assistant et le calendrier distant."
+  notable:
+    - i: "Telegram Bot"
+      t: "Les bots utilisant l’analyse en texte brut se chargent de nouveau après un redémarrage."
+    - i: "Calendrier distant"
+      t: "Ajout d’un délai maximal de réponse."
+    - i: "Music Assistant"
+      t: "État des lecteurs correctement rapporté dans certaines situations."
+    - i: "Samsung TV, Enphase Envoy"
+      t: "Port manquant corrigé, vérification d’adresse MAC annulée au déchargement d’Envoy."
+- v: "2025.7.2"
+  date: 2025-07-14
+  date_fr: "14 juillet 2025"
+  fixes: 42
+  summary: "Une corrective fournie, avec beaucoup de mises à jour de bibliothèques et des correctifs pour les capteurs REST, MQTT, Fritz!SmartHome, Home Connect ou Squeezebox."
+  notable:
+    - i: "REST"
+      t: "Jeu de caractères respectant l’en-tête Content-Type, encodage UTF-8 de l’authentification basique et compatibilité des paramètres de requête rétablie ; réponse lue entièrement pour rest_command."
+    - i: "MQTT"
+      t: "L’identifiant d’entité est basé sur object_id à la première création, et les sections vides des sous-entrées sont masquées."
+    - i: "Fritz!SmartHome"
+      t: "Contournement pour les sous-unités sans appareil principal."
+    - i: "Home Connect"
+      t: "Bouton pour reprendre un programme en pause."
+    - i: "hddtemp"
+      t: "Annulation de la dépréciation de l’intégration."
+    - i: "Squeezebox, Alexa, Renson, Google Cloud, SNOO"
+      t: "Sélection et miniatures des pistes, mode Alexa activé seulement s’il y a des modes, vitesse Breeze Renson, délai Google Cloud, capteur de clip de sécurité droit du SNOO."
+- v: "2025.7.3"
+  date: 2025-07-18
+  date_fr: "18 juillet 2025"
+  fixes: 16
+  summary: "Une corrective plus légère, avec des correctifs pour Homematic IP, go2rtc, Shelly et MQTT. (La release GitHub correspondante est datée du 22 juillet.)"
+  notable:
+    - i: "Homematic IP Cloud"
+      t: "Problèmes de connexion gérés après la reconnexion du WebSocket."
+    - i: "go2rtc"
+      t: "Utilisation de ffmpeg pour les caméras génériques."
+    - i: "MQTT"
+      t: "Une unité de mesure vide est ignorée pour les capteurs."
+    - i: "Shelly, Sonos, Teslemetry, SyncThru"
+      t: "Condition de suppression du capteur de courant neutre, favoris Sonos protégés contre une erreur, boutons Teslemetry, configuration SyncThru."
+- v: "2025.7.4"
+  date: 2025-07-28
+  date_fr: "28 juillet 2025"
+  fixes: 14
+  summary: "Dernière corrective de juillet : Z-Wave garde les entités des appareils hors service visibles et prépare la migration de clé USB, avec quelques correctifs de lumières."
+  notable:
+    - i: "Z-Wave"
+      t: "Les entités des appareils « morts » restent disponibles, et une étape de confirmation est ajoutée à la migration de clé USB."
+    - i: "Matter"
+      t: "Lecture de la luminosité des lumières corrigée."
+    - i: "LIFX"
+      t: "brightness_step et brightness_step_pct fonctionnent avec lifx.set_state."
+    - i: "Telegram Bot, Rain Bird, Fujitsu FGLair, WMS WebControl pro"
+      t: "Plusieurs secrets de webhook, migration Rain Bird sans appareils en trop, mode ventilateur « off » pour FGLair, avertissement au démarrage supprimé."

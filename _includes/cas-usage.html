@@ -1,0 +1,15 @@
+{%- comment -%}
+  Section « Cas d’usage » : lit page.cas_usage (liste de titre: / texte: dans
+  le front matter). Le texte peut contenir du Markdown en ligne.
+{%- endcomment -%}
+{%- if page.cas_usage and page.cas_usage.size > 0 -%}
+<section class="page-cas-usage" aria-labelledby="cas-usage">
+<h2 id="cas-usage">Cas d’usage</h2>
+{% for item in page.cas_usage %}
+<div class="cas-usage-item">
+<h3>{{ item.titre | escape }}</h3>
+{{ item.texte | markdownify }}
+</div>
+{% endfor %}
+</section>
+{%- endif -%}

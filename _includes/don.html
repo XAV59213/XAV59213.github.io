@@ -1,0 +1,11 @@
+{% if site.don.enabled and page.don %}
+<aside class="don-block" aria-labelledby="don-title">
+  <h2 id="don-title">Faire un don</h2>
+  <p>Soutenir mes tests et guides : les dons servent uniquement à acheter du matériel pour réaliser mes tutoriels, guides et tests. Je ne fais aucun profit avec les dons, et si un jour ils dépassent ce besoin, je désactive le bouton.</p>
+  <p class="don-cta">
+    <a href="{{ site.don.url | default: 'https://www.buymeacoffee.com/xav59213' }}" target="_blank" rel="noopener" aria-label="Faire un don à xav59213 sur Buy Me a Coffee">
+      <span class="don-cup" aria-hidden="true">☕</span><span class="don-label">Faire un don</span><span class="don-name">xav59213</span>
+    </a>
+  </p>
+</aside>
+{% endif %}

@@ -1,0 +1,63 @@
+{%- comment -%}
+  CSS critique de l’en-tête et du bandeau vert de l’accueil, écrit dans le <head> pour que le texte du bandeau
+  (p.home-hook) s’affiche sans attendre style.css. Copie des règles de assets/css/style.css (mêmes valeurs) ;
+  style.css reste complet et s’applique ensuite par-dessus. Accueil seulement.
+{%- endcomment -%}
+<style>
+*{box-sizing:border-box}
+body{padding:0;margin:0;font-family:"Open Sans","Open Sans Fallback","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#606c71}
+.skip-link{position:absolute;left:-999px;top:0}
+.site-header{position:sticky;top:0;z-index:80;background:rgba(255,255,255,.94);border-bottom:1px solid #e3ece6;box-shadow:0 1px 0 rgba(16,40,30,.04)}
+.site-header-inner{position:relative;max-width:1200px;margin:0 auto;padding:.55rem 1.25rem;display:flex;align-items:center;gap:1rem}
+.site-brand{display:flex;align-items:center;gap:.65rem;text-decoration:none!important;color:#123;flex-shrink:0}
+.site-logo{width:40px;height:40px;border-radius:8px;display:block;margin:0!important;background:#fff;box-shadow:0 0 0 1px #e3ece6;object-fit:contain}
+.site-brand-text{display:flex;flex-direction:column;line-height:1.15}
+.site-brand-name{font-weight:700;font-size:1rem;letter-spacing:.02em}
+.site-brand-sub{font-size:.75rem;color:#5a6b64;font-weight:600}
+.site-header-end{display:flex;align-items:center;gap:1rem;margin-left:auto;min-width:0}
+.site-header .site-nav{display:flex;flex-wrap:wrap;gap:.15rem .15rem;margin:0;padding:0;border:0;align-items:center}
+.site-header .site-nav a{font-weight:600;font-size:.92rem;text-decoration:none;color:#1a3a5c;padding:.35rem .55rem;border-radius:8px;white-space:nowrap}
+.nav-toggle{display:none;margin-left:auto;width:2.5rem;height:2.5rem;border:0;background:transparent;border-radius:8px;padding:.55rem;flex-direction:column;justify-content:space-between}
+.nav-toggle span{display:block;height:2px;background:#155799;border-radius:2px}
+.btn-github{display:inline-flex;align-items:center;gap:.4rem;padding:.4rem .85rem;border:1px solid #155799;border-radius:8px;color:#155799!important;font-weight:600;font-size:.88rem;text-decoration:none!important;white-space:nowrap;flex-shrink:0}
+.search-toggle{display:inline-flex;align-items:center;justify-content:center;gap:.35rem;flex-shrink:0;width:2.5rem;height:2.5rem;margin-left:.25rem;padding:0;border:1px solid transparent;border-radius:8px;background:transparent;color:#155799}
+.search-toggle-label{display:none}
+@media (max-width:960px){
+  .nav-toggle{display:flex;margin-left:.1rem}
+  .site-header-end{display:none}
+  .site-brand-sub{display:none}
+  .search-toggle{margin-left:auto}
+}
+@media (min-width:961px){
+  .search-toggle-label{display:inline;font-weight:600;font-size:.88rem}
+  .search-toggle{width:auto;padding:.4rem .75rem}
+}
+.home-tagline{background:linear-gradient(120deg,#0f7a45,#155799);color:#fff;padding:2.15rem 1.25rem 2.35rem}
+.home-tagline-inner{max-width:1200px;margin:0 auto}
+.home-tagline h1{margin:0 0 .45rem;font-size:clamp(1.55rem,3.4vw,2.35rem);font-weight:700;color:#fff;line-height:1.2;letter-spacing:-.02em}
+.home-tagline .home-hook{margin:0;max-width:38rem;font-size:clamp(1.02rem,1.7vw,1.18rem);opacity:.95;line-height:1.45}
+.home-cta{display:flex;flex-wrap:wrap;gap:.7rem .85rem;margin:1.35rem 0 0}
+.home-cta a{display:inline-flex;align-items:center;justify-content:center;padding:.7rem 1.25rem;border-radius:999px;font-weight:700;font-size:.98rem;text-decoration:none!important;line-height:1.2}
+.home-cta-primary{background:#fff;color:#155799;box-shadow:0 6px 18px rgba(8,30,50,.18)}
+.home-cta-secondary{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.85)}
+.home-stats{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:1.55rem 0 0;padding:.85rem .4rem;max-width:36rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:16px}
+.home-stats li{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:.15rem .5rem;border-right:1px solid rgba(255,255,255,.22)}
+.home-stats li:last-child{border-right:0}
+.home-stat-value{font-size:clamp(1.45rem,3vw,1.85rem);font-weight:700;line-height:1.1;letter-spacing:-.02em;color:#fff}
+.home-stat-label{margin-top:.2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.9}
+.home-tagline .downloads-bloc-home,.home-tagline .audience-bloc-home{max-width:36rem;margin:.85rem 0 0;padding:.85rem 1rem .95rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px}
+.home-tagline .downloads-bloc-home .downloads-headline,.home-tagline .downloads-bloc-home .downloads-headline strong{color:#fff;font-size:1.02rem}
+.home-tagline .downloads-bloc-home .downloads-note,.home-tagline .audience-bloc-home .audience-note{margin:.75rem 0 0;font-size:.88rem;line-height:1.45;color:rgba(255,255,255,.92)}
+.home-tagline .downloads-bloc-home .downloads-headline{margin:0;line-height:1.45}
+.home-tagline .downloads-bloc-home .downloads-note a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+.home-tagline .audience-bloc-home .audience-title,.home-tagline .audience-bloc-home .audience-headline,.home-tagline .audience-bloc-home .audience-headline strong{color:#fff}
+.home-tagline .audience-bloc-home .audience-title{font-size:.95rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.3rem}
+.home-tagline .audience-bloc-home .audience-headline{font-size:1.02rem}
+@media (max-width:600px){
+  .home-tagline{padding:1.5rem 1rem 1.7rem}
+  .home-cta a{flex:1 1 auto}
+  .home-stats{max-width:none;padding:.75rem .2rem}
+  .home-stat-label{letter-spacing:.04em}
+  .home-tagline .downloads-bloc-home,.home-tagline .audience-bloc-home{max-width:none}
+}
+</style>

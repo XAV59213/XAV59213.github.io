@@ -1,0 +1,13 @@
+# Cartes du bloc « Prochains tests à venir » (accueil et page Tests produits).
+# Ne jamais y mettre d’URL vers un brouillon, de numéro de suivi ni de contact.
+# Pour retirer un test une fois publié, supprimer (ou commenter) sa carte.
+- id: netatmo-station-meteo
+  title: "Station météo Netatmo Original, bientôt en test"
+  tag: "Bientôt"
+  brand: Netatmo
+  product: "Station Météo Original"
+  excerpt: "Je m’apprête aussi à tester la Station Météo Original de Netatmo : le module intérieur et le module extérieur, avec l’anémomètre et le pluviomètre. Je regarderai les mesures au quotidien, puis l’intégration officielle dans Home Assistant. Bientôt."
+  image: /assets/images/prochains-tests/netatmo-station-meteo-original-anemometre-pluviometre.jpg
+  image_alt: "Station Météo Original Netatmo, modules intérieur et extérieur, pluviomètre, anémomètre et abri, visuel officiel"
+  credit: "© Netatmo"
+  # pas de champ url : la carte n’est pas un lien

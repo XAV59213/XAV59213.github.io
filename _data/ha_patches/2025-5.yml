@@ -1,0 +1,52 @@
+- v: "2025.5.1"
+  date: 2025-05-09
+  date_fr: "9 mai 2025"
+  fixes: 15
+  summary: "Première corrective de mai : quelques correctifs Z-Wave, une sécurité sur le contenu des archives de sauvegarde et des ajustements d’intégrations."
+  notable:
+    - i: "Sauvegardes"
+      t: "Les fichiers inconnus présents dans une archive de sauvegarde ne sont plus chiffrés ni déchiffrés."
+    - i: "Z-Wave"
+      t: "La restauration de la mémoire du contrôleur attend que le pilote soit prêt ; catégorie du bouton de remise à zéro des compteurs corrigée."
+    - i: "HomeKit Bridge"
+      t: "Conversion de l’unité du capteur de température des purificateurs d’air."
+    - i: "Fritz!SmartHome"
+      t: "Les modèles smarthome ne sont plus supprimés au démarrage."
+    - i: "Fronius, VeSync, Reolink"
+      t: "Problème de certificat du firmware 1.35.4-1 des Gen24 ignoré, purificateur LAP-V102S-AUSR ajouté, adresses MAC nettoyées dans le registre Reolink."
+- v: "2025.5.2"
+  date: 2025-05-16
+  date_fr: "16 mai 2025"
+  fixes: 53
+  summary: "Une très grosse corrective : Z-Wave, Reolink, SmartThings et ESPHome sont à l’honneur, avec de nombreux correctifs d’intégrations et un tiers de mises à jour de bibliothèques."
+  notable:
+    - i: "Z-Wave"
+      t: "Réparation d’un contrôleur inconnu et identifiant unique corrigé après une réinitialisation du contrôleur."
+    - i: "ESPHome"
+      t: "Les entités ne deviennent plus indisponibles si le mode veille profonde est activé après la configuration."
+    - i: "Reolink"
+      t: "Appareils combinés à tort nettoyés, configuration sans notifications ONVIF, mode confidentialité des caméras sur NVR."
+    - i: "SmartThings"
+      t: "Mode auto et mode ventilation des climatiseurs, pièce suggérée seulement pour les nouveaux appareils, plus d’entités pour les SmartTags."
+    - i: "Home Assistant Yellow"
+      t: "Données de configuration corrigées."
+    - i: "Azure Storage, Teslemetry, Husqvarna Automower, Ecovacs, Homematic IP"
+      t: "Appels bloquants supprimés, états des Wall Connector, état des tondeuses, capteurs de surface des tondeuses Ecovacs, événement de sonnette déclenché une seule fois."
+- v: "2025.5.3"
+  date: 2025-05-23
+  date_fr: "23 mai 2025"
+  fixes: 37
+  summary: "Dernière corrective de mai : encore des ajustements Z-Wave liés aux migrations de contrôleur, et des correctifs pour Netatmo, History Stats, Synology ou Google AI."
+  notable:
+    - i: "Z-Wave"
+      t: "Identifiant unique de la configuration mis à jour correctement après une migration de contrôleur ou une restauration de sa mémoire."
+    - i: "Netatmo"
+      t: "Les mises à jour de planning ne font plus échouer l’intégration."
+    - i: "History Stats"
+      t: "Correction des fenêtres glissantes qui se terminent avant l’instant présent."
+    - i: "Synology DSM"
+      t: "Limite du nombre de sauvegardes affichées corrigée."
+    - i: "Google AI"
+      t: "Les modèles Gemma fonctionnent."
+    - i: "QNAP, Squeezebox, Ecovacs, SmartThings, Reolink"
+      t: "Chargement QNAP réparé, titres Squeezebox vides corrigés, unité de surface Ecovacs remise en m², mode auto des thermostats SmartThings, migration Reolink corrigée."

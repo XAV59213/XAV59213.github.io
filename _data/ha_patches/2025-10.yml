@@ -1,0 +1,68 @@
+- v: "2025.10.1"
+  date: 2025-10-03
+  date_fr: "3 octobre 2025"
+  fixes: 36
+  summary: "Première corrective d’octobre : Z-Wave et ZHA facilitent les migrations de clés, Nord Pool corrige son intervalle de 15 minutes, et de nombreuses intégrations reçoivent de petits correctifs."
+  notable:
+    - i: "Z-Wave"
+      t: "Migration possible d’une clé USB vers une connexion réseau avec le même identifiant de maison ; module configuré à la découverte d’un adaptateur ; rare erreur de division par zéro des lumières RVB corrigée."
+    - i: "ZHA"
+      t: "L’adaptateur n’est plus réinitialisé deux fois lors d’une migration."
+    - i: "Connect ZBT-2"
+      t: "Réinitialisation du chargeur d’amorçage par débit désactivée."
+    - i: "Nord Pool"
+      t: "Correction de l’intervalle de 15 minutes."
+    - i: "OneDrive"
+      t: "Envois par blocs plus grands et paramètre manquant corrigé."
+    - i: "Google AI, SmartThings, VeSync, Workday, Pushover"
+      t: "Réflexion désactivée sur les modèles Gemini non compatibles, rapports de consommation manquants, vitesse de ventilateur nulle, prochain événement du calendrier Workday, données vides Pushover."
+- v: "2025.10.2"
+  date: 2025-10-10
+  date_fr: "10 octobre 2025"
+  fixes: 60
+  summary: "La plus grosse corrective du mois : ZHA protège les mises à jour de firmware, Z-Wave gère les antennes découvertes via ESPHome, et une longue liste d’intégrations est corrigée (Shelly, Roborock, Wallbox, MQTT…)."
+  notable:
+    - i: "ZHA"
+      t: "Plus de rechargement pendant la mise à jour du firmware de l’adaptateur, plus de configuration automatique des découvertes pendant la mise en route."
+    - i: "Z-Wave"
+      t: "Antennes Z-Wave non initialisées découvertes via ESPHome gérées, et toutes les options mises à jour."
+    - i: "Roborock"
+      t: "Passage à la version 4 de l’API de connexion par code."
+    - i: "MQTT"
+      t: "L’état d’une serrure revient à « inconnu » quand un message de réinitialisation est reçu."
+    - i: "Templates"
+      t: "delay_on et auto_off corrigés avec plusieurs déclencheurs."
+    - i: "Shelly, Wallbox, Tuya, Comelit, Squeezebox"
+      t: "Zones de présence alignées sur le nouveau firmware, limite d’appels avec plusieurs bornes Wallbox, position des volets Tuya, code PIN et état des volets Comelit, plusieurs serveurs Lyrion."
+- v: "2025.10.3"
+  date: 2025-10-17
+  date_fr: "17 octobre 2025"
+  fixes: 40
+  summary: "Une corrective surtout technique : de nombreuses intégrations sortent les adresses web de leurs textes traduisibles, avec quelques vrais correctifs pour HomeWizard, Bluetooth, August/Yale et Overkiz."
+  notable:
+    - i: "HomeWizard"
+      t: "Les capteurs cumulatifs ne renvoient plus 0."
+    - i: "Bluetooth"
+      t: "Découverte corrigée pour les appareils qui alternent leurs noms d’annonce."
+    - i: "August, Yale"
+      t: "Gestion d’une implémentation OAuth indisponible au démarrage."
+    - i: "Overkiz"
+      t: "Classe d’état corrigée pour la consommation d’eau."
+    - i: "ZHA, OpenUV, ASUSWRT"
+      t: "Rechargement planifié, mise à jour OpenUV sans fenêtre de protection, seuls les clients en ligne remontés par ASUSWRT."
+- v: "2025.10.4"
+  date: 2025-10-24
+  date_fr: "24 octobre 2025"
+  fixes: 39
+  summary: "Dernière corrective d’octobre, dans la même veine technique (adresses web sorties des textes traduisibles), avec des correctifs pour Tesla, Shelly, Overkiz et Uptime Kuma."
+  notable:
+    - i: "Tesla Fleet, Teslemetry"
+      t: "Coordinateur d’historique corrigé et permission de localisation gérée."
+    - i: "Uptime Kuma"
+      t: "Migration vers Uptime Kuma v2.0.0 améliorée."
+    - i: "Shelly"
+      t: "Unités corrigées pour les capteurs TopAC EVE01-11."
+    - i: "Overkiz"
+      t: "Message d’erreur plus clair pour le matériel non pris en charge."
+    - i: "RFXtrx, Huum, VeSync, YoLink"
+      t: "Délais de connexion allongés, plage de température par défaut, vitesse des ventilateurs colonne, télécommandes non prises en charge retirées."

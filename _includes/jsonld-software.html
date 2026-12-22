@@ -1,0 +1,74 @@
+{%- comment -%}
+  JSON-LD SoftwareApplication pour la page vitrine d’une intégration HACS,
+  c’est-à-dire la page dont l’URL est celle déclarée (champ page:) dans
+  _data/integrations.yml. Les autres pages qui évoquent l’intégration
+  (annonces, guides, archives du forum) n’émettent pas ce bloc : une seule
+  entité par intégration.
+
+  Rien n’est inventé : pas d’aggregateRating ni de review. Le bloc décrit
+  l’entité (nom, version, dépôt, gratuité) ; il ne garantit aucun résultat
+  enrichi. Version : champ version: de _data/integrations.yml.
+  sameAs : le dépôt GitHub, et la discussion sur le forum Home Assistant quand
+  le champ forum_ha: est renseigné dans _data/integrations.yml.
+  Surcharges facultatives en front matter : software_name, software_description, software_version,
+  software_category, software_os.
+{%- endcomment -%}
+{%- assign sw_item = nil -%}
+{%- if site.data.integrations and page.sitemap != false -%}
+  {%- for it in site.data.integrations -%}
+    {%- if it.page and it.page == page.url -%}
+      {%- assign sw_item = it -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- if sw_item -%}
+{%- assign sw_name = page.software_name | default: sw_item.name -%}
+{%- assign sw_version = page.software_version | default: sw_item.version -%}
+{%- assign sw_desc = page.software_description | default: sw_item.blurb -%}
+{%- assign sw_cat = page.software_category | default: "HomeApplication" -%}
+{%- assign sw_os = page.software_os | default: "Home Assistant" -%}
+{%- assign sw_home = site.url | append: site.baseurl | append: "/" -%}
+{%- assign sw_page_url = page.url | absolute_url -%}
+{%- assign sw_img = page.image | default: sw_item.image -%}
+{%- assign sw_repo_url = "https://github.com/XAV59213/" | append: sw_item.repo -%}
+{%- assign sw_hacs = "https://my.home-assistant.io/redirect/hacs_repository/?owner=XAV59213&repository=" | append: sw_item.repo | append: "&category=integration" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": {{ sw_name | jsonify }},
+  {%- if sw_desc and sw_desc != "" %}
+  "description": {{ sw_desc | strip | jsonify }},
+  {%- endif %}
+  "url": {{ sw_page_url | jsonify }},
+  {%- if sw_img and sw_img != "" %}
+  "image": {{ sw_img | absolute_url | jsonify }},
+  {%- endif %}
+  "applicationCategory": {{ sw_cat | jsonify }},
+  "applicationSubCategory": "Intégration Home Assistant (HACS)",
+  "operatingSystem": {{ sw_os | jsonify }},
+  {%- if sw_version and sw_version != "" %}
+  "softwareVersion": {{ sw_version | jsonify }},
+  {%- endif %}
+  "downloadUrl": {{ sw_repo_url | append: "/releases" | jsonify }},
+  "installUrl": {{ sw_hacs | jsonify }},
+  "codeRepository": {{ sw_repo_url | jsonify }},
+  "sameAs": [{{ sw_repo_url | jsonify }}{% if sw_item.forum_ha %}, {{ sw_item.forum_ha | jsonify }}{% endif %}],
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": 0, "priceCurrency": "EUR" },
+  "author": {
+    "@type": "Person",
+    "name": "Xavier Descamps",
+    "alternateName": "XAV59213",
+    "url": {{ sw_home | jsonify }}
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": {{ site.title | jsonify }},
+    "url": {{ sw_home | jsonify }}
+  },
+  "inLanguage": "fr"
+}
+</script>
+{%- endif -%}

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" font-family="Inter, Nunito Sans, sans-serif">
+  <rect width="1200" height="860" fill="#f6f8fb"/>
+  <text x="40" y="56" font-size="30" font-weight="800" fill="#0f2a44">Câblage du module fil pilote NodOn SIN-4-FP-21</text>
+  <text x="40" y="88" font-size="17" fill="#4a5d70">Schéma redessiné d’après la figure 1 de la notice officielle NodOn · courant coupé au tableau avant toute intervention</text>
+
+  <!-- Tableau -->
+  <rect x="40" y="120" width="220" height="200" rx="14" fill="#ffffff" stroke="#c9d3de" stroke-width="2"/>
+  <text x="150" y="148" font-size="16" font-weight="700" fill="#0f2a44" text-anchor="middle">Tableau électrique</text>
+  <rect x="105" y="162" width="90" height="130" rx="8" fill="#eef1f5" stroke="#8a97a6" stroke-width="2"/>
+  <rect x="122" y="205" width="56" height="40" rx="5" fill="#2f3b48"/>
+  <text x="150" y="232" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">ON</text>
+  <text x="150" y="282" font-size="12" fill="#4a5d70" text-anchor="middle">disjoncteur</text>
+
+  <!-- Wires arrivée -->
+  <g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M130 292 V430 H670 V352" stroke="#1f6fd1"/>
+    <path d="M170 292 V395 H490 V352" stroke="#d62828"/>
+  </g>
+  <text x="62" y="380" font-size="20" font-weight="800" fill="#1f6fd1">N</text>
+  <text x="182" y="380" font-size="20" font-weight="800" fill="#d62828">L</text>
+  <text x="150" y="470" font-size="14" fill="#4a5d70">Arrivée du circuit radiateur (boîte de sortie de câble)</text>
+
+  <!-- Module -->
+  <rect x="440" y="120" width="400" height="232" rx="18" fill="#ffffff" stroke="#9aa7b5" stroke-width="2.5"/>
+  <path d="M440 138 a18 18 0 0 1 18 -18 h364 a18 18 0 0 1 18 18 v34 h-400 z" fill="#2f3b48"/>
+  <text x="700" y="153" font-size="15" font-weight="700" fill="#fff" text-anchor="end">LED</text>
+  <circle cx="716" cy="148" r="7" fill="#7ee081"/>
+  <text x="792" y="153" font-size="15" font-weight="700" fill="#fff" text-anchor="end">PRESS</text>
+  <circle cx="812" cy="148" r="9" fill="none" stroke="#fff" stroke-width="2"/><circle cx="812" cy="148" r="4" fill="#fff"/>
+  <text x="470" y="210" font-size="22" font-weight="800" fill="#0f2a44">SIN-4-FP-21</text>
+  <text x="470" y="236" font-size="14" fill="#4a5d70">Module chauffage fil pilote · Zigbee 3.0</text>
+  <!-- terminals -->
+  <rect x="460" y="290" width="360" height="56" rx="6" fill="#dfe5ec" stroke="#8a97a6" stroke-width="2"/>
+  <g fill="#ffffff" stroke="#5c6b7a" stroke-width="2">
+    <circle cx="490" cy="320" r="17"/><circle cx="550" cy="320" r="17"/><circle cx="610" cy="320" r="17"/>
+    <circle cx="670" cy="320" r="17"/><circle cx="730" cy="320" r="17"/><circle cx="790" cy="320" r="17"/>
+  </g>
+  <g stroke="#5c6b7a" stroke-width="3">
+    <path d="M480 310 L500 330"/><path d="M540 310 L560 330"/><path d="M600 310 L620 330"/>
+    <path d="M660 310 L680 330"/><path d="M720 310 L740 330"/><path d="M780 310 L800 330"/>
+  </g>
+  <g font-size="16" font-weight="800" fill="#0f2a44" text-anchor="middle">
+    <text x="490" y="280">L</text><text x="550" y="280">L ♨</text><text x="610" y="280">FP</text>
+    <text x="700" y="272">N</text><text x="790" y="280">N ♨</text>
+  </g>
+  <path d="M664 278 V284 H736 V278" fill="none" stroke="#0f2a44" stroke-width="2"/>
+
+  <!-- radiator wires (over, with halo) -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M550 352 V570" stroke="#f6f8fb" stroke-width="15"/>
+    <path d="M610 352 V570" stroke="#f6f8fb" stroke-width="15"/>
+    <path d="M550 352 V570" stroke="#8b5a2b" stroke-width="7"/>
+    <path d="M610 352 V570" stroke="#1d1d1d" stroke-width="7"/>
+    <path d="M790 352 V570" stroke="#1f6fd1" stroke-width="7"/>
+  </g>
+  <g font-size="14" font-weight="700">
+    <text x="540" y="520" fill="#8b5a2b" text-anchor="end">phase radiateur</text>
+    <text x="622" y="520" fill="#1d1d1d">fil pilote</text>
+    <text x="778" y="480" fill="#1f6fd1" text-anchor="end">neutre radiateur</text>
+  </g>
+
+  <!-- Radiator -->
+  <rect x="380" y="570" width="520" height="210" rx="16" fill="#ffffff" stroke="#9aa7b5" stroke-width="2.5"/>
+  <g fill="#eef2f6" stroke="#c9d3de" stroke-width="2">
+    <rect x="405" y="595" width="50" height="160" rx="8"/><rect x="465" y="595" width="50" height="160" rx="8"/>
+    <rect x="525" y="595" width="50" height="160" rx="8"/><rect x="585" y="595" width="50" height="160" rx="8"/>
+    <rect x="645" y="595" width="50" height="160" rx="8"/><rect x="705" y="595" width="50" height="160" rx="8"/>
+    <rect x="765" y="595" width="50" height="160" rx="8"/><rect x="825" y="595" width="50" height="160" rx="8"/>
+  </g>
+  <text x="640" y="815" font-size="17" font-weight="700" fill="#0f2a44" text-anchor="middle">Radiateur électrique à fil pilote (jusqu’à 3 680 W)</text>
+
+  <!-- Legend -->
+  <rect x="900" y="120" width="270" height="420" rx="14" fill="#ffffff" stroke="#c9d3de" stroke-width="2"/>
+  <text x="922" y="152" font-size="17" font-weight="800" fill="#0f2a44">Repères</text>
+  <g font-size="14" fill="#23384d">
+    <rect x="922" y="172" width="26" height="8" rx="4" fill="#d62828"/><text x="958" y="181">L : phase d’arrivée</text>
+    <rect x="922" y="200" width="26" height="8" rx="4" fill="#1f6fd1"/><text x="958" y="209">N : neutre (arrivée et radiateur)</text>
+    <rect x="922" y="228" width="26" height="8" rx="4" fill="#8b5a2b"/><text x="958" y="237">L ♨ : phase du radiateur</text>
+    <rect x="922" y="256" width="26" height="8" rx="4" fill="#1d1d1d"/><text x="958" y="265">FP : fil pilote du radiateur</text>
+  </g>
+  <g font-size="13.5" fill="#23384d">
+    <text x="922" y="304">• Les deux bornes « N » du milieu sont</text>
+    <text x="934" y="322">reliées entre elles : une seule suffit</text>
+    <text x="934" y="340">pour le neutre d’arrivée.</text>
+    <text x="922" y="368">• Fils de 1,5 à 4 mm², dénudés sur 8 mm.</text>
+    <text x="922" y="396">• Le fil pilote est sous 230 V :</text>
+    <text x="934" y="414">traite-le comme une phase.</text>
+    <text x="922" y="442">• Pas de borne de terre sur le module :</text>
+    <text x="934" y="460">une terre éventuelle reste raccordée</text>
+    <text x="934" y="478">directement, comme avant.</text>
+    <text x="922" y="506">• Couleurs indicatives : vérifie</text>
+    <text x="934" y="524">celles de ton radiateur.</text>
+  </g>
+  <text x="1170" y="845" font-size="12" fill="#7a8896" text-anchor="end">Schéma : XAV59213 · source : notice NodOn SIN-4-FP-21 (figure 1)</text>
+</svg>
