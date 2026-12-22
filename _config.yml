@@ -43,7 +43,7 @@ twitter:
 logo: /assets/images/logo-xav.png
 # Vérification Google Search Console (balise <meta name="google-site-verification"> dans <head>,
 # rien affiché tant que la valeur est vide ; webmaster_verifications.google de jekyll-seo-tag est aussi supporté) :
-google_site_verification: ""
+google_site_verification:
 # Après vérification Search Console / Bing, décommenter et coller les codes :
 # webmaster_verifications:
 #   google: "COLLEZ_ICI_LE_CODE_GOOGLE"
