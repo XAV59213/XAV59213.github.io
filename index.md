@@ -2,7 +2,7 @@
 title: "XAV59213 — Forum Domotique"
 description: "Moi c’est XAV59213. Je partage mes intégrations Home Assistant (HACS), tests, guides et actualités sur Forum Domotique : Freebox, chauffage, SMS, piscine."
 image: /assets/images/og-default.png
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 home: true
 ---
 
@@ -24,6 +24,15 @@ Ici, je rassemble mes publications pour les lire confortablement, et je renvoie 
     <h2><a href="contenus/coin-bistrot/version-francaise-home-assistant-made-me-do-it/article.html">Version française de « Home Assistant Made Me Do It! »</a></h2>
     <p class="excerpt">J’ai repris cette chanson et je l’ai mise en français : le résultat a bien fait rire moi et toute la famille, alors je vous la partage.</p>
     <a class="hero-btn" href="contenus/coin-bistrot/version-francaise-home-assistant-made-me-do-it/article.html">Voir la vidéo</a>
+  </div>
+</article>
+<article class="hero-slide" data-slide>
+  {% include card-img.html src="/contenus/actualites/home-assistant-installer-installation-guidee-raspberry-pi-mini-pc-proxmox/images/couverture-home-assistant-installer-og.jpg" alt="Illustration : à gauche, le titre Home Assistant Installer, la mention 21 décembre 2026 v1.0 et les pastilles Windows, macOS, Linux, Gratuit et Open source ; à droite, une maison avec une flèche d’installation reliée à quatre cibles matérielles : Raspberry Pi, Mini-PC par USB, Proxmox VM et Mac UTM" class="hero-photo" width=1200 height=630 loading="lazy" kind="wide" %}
+  <div class="hero-caption">
+    <div class="tag">Actualité</div>
+    <h2><a href="contenus/actualites/home-assistant-installer-installation-guidee-raspberry-pi-mini-pc-proxmox/article.html">Home Assistant Installer 1.0 : un seul outil officiel pour tout installer</a></h2>
+    <p class="excerpt">Gratuit et open source sur Windows, macOS et Linux : Raspberry Pi, mini-PC par clé USB, Proxmox ou Mac Apple Silicon, guidé jusqu’à la première connexion.</p>
+    <a class="hero-btn" href="contenus/actualites/home-assistant-installer-installation-guidee-raspberry-pi-mini-pc-proxmox/article.html">Lire l’actualité</a>
   </div>
 </article>
 <article class="hero-slide" data-slide>

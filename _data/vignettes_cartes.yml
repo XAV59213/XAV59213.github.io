@@ -1231,3 +1231,14 @@
   wide_w: 1200
   wide_h: 630
   wide_srcset: "/assets/images/vignettes-cartes/contenus-coin-bistrot-chanson-home-assistant-made-me-do-it-wide-640.webp 640w, /assets/images/vignettes-cartes/contenus-coin-bistrot-chanson-home-assistant-made-me-do-it-wide-960.webp 960w, /assets/images/vignettes-cartes/contenus-coin-bistrot-chanson-home-assistant-made-me-do-it-wide.webp 1200w"
+"contenus/actualites/home-assistant-installer-installation-guidee-raspberry-pi-mini-pc-proxmox/images/couverture-home-assistant-installer-og.jpg":
+  card_webp: /assets/images/vignettes-cartes/contenus-actualites-home-assistant-installer-couverture-card.webp
+  card_jpg: /assets/images/vignettes-cartes/contenus-actualites-home-assistant-installer-couverture-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/contenus-actualites-home-assistant-installer-couverture-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/contenus-actualites-home-assistant-installer-couverture-wide.jpg
+  card_w: 800
+  card_h: 450
+  card_srcset: "/assets/images/vignettes-cartes/contenus-actualites-home-assistant-installer-couverture-card-400.webp 400w, /assets/images/vignettes-cartes/contenus-actualites-home-assistant-installer-couverture-card-640.webp 640w, /assets/images/vignettes-cartes/contenus-actualites-home-assistant-installer-couverture-card.webp 800w"
+  wide_w: 1200
+  wide_h: 630
+  wide_srcset: "/assets/images/vignettes-cartes/contenus-actualites-home-assistant-installer-couverture-wide-640.webp 640w, /assets/images/vignettes-cartes/contenus-actualites-home-assistant-installer-couverture-wide-960.webp 960w, /assets/images/vignettes-cartes/contenus-actualites-home-assistant-installer-couverture-wide.webp 1200w"
