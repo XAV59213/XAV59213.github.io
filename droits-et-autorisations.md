@@ -30,7 +30,7 @@ Cette réserve de droits porte sur la **vitrine**, ses articles et ses visuels. 
 
 Pour toute autre utilisation, merci d’adresser une demande via le formulaire GitHub : nom ou société, moyen de contact, adresse de l’article ou des articles concernés, usage envisagé, support et durée. En envoyant la demande, vous vous engagez à citer la source si l’autorisation est accordée.
 
-<p><a class="btn-demand" href="https://github.com/XAV59213/forumdomotique/issues/new?template=demande-autorisation.yml">Demander une autorisation</a></p>
+<p><a class="btn-demand" href="https://github.com/XAV59213/XAV59213.github.io/issues/new?template=demande-autorisation.yml">Demander une autorisation</a></p>
 
 Aucune adresse électronique n’est publiée sur cette page. La demande transite uniquement par le formulaire ci-dessus.
 

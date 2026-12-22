@@ -28,7 +28,7 @@ body:
     attributes:
       label: Adresse de l’article ou des articles concernés
       description: Collez le ou les liens de la vitrine (ou du forum) que vous souhaitez utiliser.
-      placeholder: https://xav59213.github.io/forumdomotique/...
+      placeholder: https://xav59213.github.io/...
     validations:
       required: true
   - type: textarea

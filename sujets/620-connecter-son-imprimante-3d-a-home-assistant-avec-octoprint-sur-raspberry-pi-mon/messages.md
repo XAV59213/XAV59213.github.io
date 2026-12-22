@@ -4,7 +4,7 @@ description: "Depuis que j'ai plongé plus sérieusement dans l'impression 3D il
 image: /sujets/620-connecter-son-imprimante-3d-a-home-assistant-avec-octoprint-sur-raspberry-pi-mon/images/og-partage.jpg
 date: 2025-12-21
 pdf: /sujets/620-connecter-son-imprimante-3d-a-home-assistant-avec-octoprint-sur-raspberry-pi-mon/sujet-620.pdf
-canonical_url: https://xav59213.github.io/forumdomotique/contenus/guides/connecter-imprimante-3d-home-assistant-octoprint/article.html
+canonical_url: https://xav59213.github.io/contenus/guides/connecter-imprimante-3d-home-assistant-octoprint/article.html
 sitemap: false
 seo:
   title: "Imprimante 3D et OctoPrint dans Home Assistant | XAV59213"

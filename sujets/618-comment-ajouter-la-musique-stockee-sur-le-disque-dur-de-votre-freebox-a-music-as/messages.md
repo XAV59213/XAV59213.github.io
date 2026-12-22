@@ -3,7 +3,7 @@ title: "Comment ajouter la musique stockée sur le disque dur de votre Freebox �
 description: "Music Assistant est un excellent add-on pour Home Assistant qui permet de gérer et diffuser une bibliothèque musicale unifiée, y compris vos fichiers…"
 image: /sujets/618-comment-ajouter-la-musique-stockee-sur-le-disque-dur-de-votre-freebox-a-music-as/images/Capturedcrandu2025-12-2113-19-55.png
 date: 2025-12-21
-canonical_url: https://xav59213.github.io/forumdomotique/contenus/guides/freebox-smb-music-assistant/article.html
+canonical_url: https://xav59213.github.io/contenus/guides/freebox-smb-music-assistant/article.html
 sitemap: false
 seo:
   title: "Musique de la Freebox dans Music Assistant | XAV59213"

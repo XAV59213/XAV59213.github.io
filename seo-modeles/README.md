@@ -7,7 +7,7 @@ Voir aussi `/workspace/forum/visibilite-propositions.md` pour le mode d’emploi
 
 ## Google Search Console — fichier HTML
 
-1. Dans Search Console, ajouter la propriété `https://xav59213.github.io/forumdomotique/`.
+1. Dans Search Console, ajouter la propriété `https://xav59213.github.io/`.
 2. Choisir la méthode « Fichier HTML ».
 3. Google propose un fichier du type `googleXXXXXXXX.html`.
 4. Copier ce fichier à la **racine** du dépôt (au même niveau que `_config.yml`), commiter et pousser sur `main`.

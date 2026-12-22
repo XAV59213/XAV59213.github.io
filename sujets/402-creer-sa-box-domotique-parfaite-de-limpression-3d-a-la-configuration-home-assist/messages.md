@@ -3,7 +3,7 @@ title: "Créer sa box domotique parfaite : de l'impression 3D à la configuratio
 description: "Je suis un débutant en la matière sur la 3D, mais grâce à un tuto ultra clair d'Abrégé sur YouTube (lien en bas), j'ai réussi à monter ma propre box…"
 image: /sujets/402-creer-sa-box-domotique-parfaite-de-limpression-3d-a-la-configuration-home-assist/images/Capturedcrandu2025-09-2015-02-01.png
 date: 2025-09-20
-canonical_url: https://xav59213.github.io/forumdomotique/creations/box-domotique-impression-3d-home-assistant/
+canonical_url: https://xav59213.github.io/creations/box-domotique-impression-3d-home-assistant/
 sitemap: false
 seo:
   title: "Créer sa box domotique en impression 3D | XAV59213"

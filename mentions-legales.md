@@ -16,7 +16,7 @@ seo:
 
 ## Éditeur du site
 
-Ce site, publié à l’adresse [https://xav59213.github.io/forumdomotique/](https://xav59213.github.io/forumdomotique/), est édité par un **particulier**, sous le pseudonyme **XAV59213**. Le nom civil de l’éditeur figure sur la page [Droits et autorisations]({{ '/droits-et-autorisations/' | relative_url }}).
+Ce site, publié à l’adresse [https://xav59213.github.io/](https://xav59213.github.io/), est édité par un **particulier**, sous le pseudonyme **XAV59213**. Le nom civil de l’éditeur figure sur la page [Droits et autorisations]({{ '/droits-et-autorisations/' | relative_url }}).
 
 Le directeur de la publication est **XAV59213** (voir la page [Droits et autorisations]({{ '/droits-et-autorisations/' | relative_url }})).
 
@@ -27,8 +27,8 @@ Aucune adresse postale, aucun numéro de téléphone et aucune adresse électron
 Vous pouvez m’écrire, sans publier d’adresse personnelle :
 
 - via mon [profil Forum Domotique](https://forumdomotique.com/profile/106-xav59213/) ;
-- pour une autorisation d’utilisation d’un article ou d’un visuel, via le [formulaire GitHub d’autorisation](https://github.com/XAV59213/forumdomotique/issues/new?template=demande-autorisation.yml) ;
-- pour proposer un produit à tester, via le [formulaire GitHub de proposition de test](https://github.com/XAV59213/forumdomotique/issues/new?template=proposition-test.yml) ou depuis la page [Partenariats & presse]({{ '/partenariats-presse/' | relative_url }}).
+- pour une autorisation d’utilisation d’un article ou d’un visuel, via le [formulaire GitHub d’autorisation](https://github.com/XAV59213/XAV59213.github.io/issues/new?template=demande-autorisation.yml) ;
+- pour proposer un produit à tester, via le [formulaire GitHub de proposition de test](https://github.com/XAV59213/XAV59213.github.io/issues/new?template=proposition-test.yml) ou depuis la page [Partenariats & presse]({{ '/partenariats-presse/' | relative_url }}).
 
 ## Hébergeur
 
@@ -43,7 +43,7 @@ San Francisco, California 94107
 
 Sources : [GitHub Data Protection Agreement](https://github.com/customer-terms/github-data-protection-agreement) et [GitHub Registered Developer Agreement](https://docs.github.com/en/site-policy/github-terms/github-registered-developer-agreement). La documentation de GitHub Pages se trouve ici : [About GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages).
 
-Le code source de la vitrine est public : [github.com/XAV59213/forumdomotique](https://github.com/XAV59213/forumdomotique).
+Le code source de la vitrine est public : [github.com/XAV59213/XAV59213.github.io](https://github.com/XAV59213/XAV59213.github.io).
 
 ## Statistiques de visite (GoatCounter)
 

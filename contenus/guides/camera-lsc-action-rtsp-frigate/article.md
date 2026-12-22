@@ -65,7 +65,7 @@ Dans ce guide, je te montre exactement ce que j'ai fait, dans l'ordre, avec les 
 - **Le lien Amazon** que j'ai souvent vu passer pour ce type de caméra : <https://amzn.eu/d/09zAj2FX>. Attention : à l'écriture de ces lignes, la page Amazon peut afficher une **caméra intérieure rotative** (indoor) et pas exactement mon modèle. Pour moi, c'est un **modèle proche / équivalent** : le modèle réellement installé et testé ici est la **PTZ Dualband** de la terrasse. Si tu as une autre référence LSC, vérifie bien que c'est une puce Anyka avant de te lancer.
 - **Une carte microSD** (de préférence petite, ≤ 32 Go, formatée en **FAT32**).
 - **Le toolkit** : <https://github.com/tasarren/lsc-tuya-toolkit>
-- **Frigate 0.18.x** (chez moi la 0.18.3) avec un **Coral USB**. Si tu n'as pas encore Frigate, j'ai tout détaillé ici : [Frigate sous Docker dans un LXC Proxmox avec un Coral USB](https://xav59213.github.io/forumdomotique/contenus/guides/frigate-docker-lxc-proxmox-coral-usb/article.html).
+- **Frigate 0.18.x** (chez moi la 0.18.3) avec un **Coral USB**. Si tu n'as pas encore Frigate, j'ai tout détaillé ici : [Frigate sous Docker dans un LXC Proxmox avec un Coral USB](https://xav59213.github.io/contenus/guides/frigate-docker-lxc-proxmox-coral-usb/article.html).
 - **Home Assistant** (avec l'intégration Frigate), et **VLC** sur ton PC pour tester le flux.
 - Un **réseau Wi-Fi en 2,4 GHz** : la caméra ne sait pas faire de 5 GHz.
 
@@ -311,7 +311,7 @@ Mets-les uniquement dans ta config privée. Ne les publie jamais.
 - Toolkit : [tasarren/lsc-tuya-toolkit](https://github.com/tasarren/lsc-tuya-toolkit)
 - guino : [LSCOutdoor1080P](https://github.com/guino/LSCOutdoor1080P) (méthode telnet / shadow, autres firmwares)
 - HeartyGFX : [LSC-Anyka-RTSP-Hack](https://github.com/HeartyGFX/LSC-Anyka-RTSP-Hack) (« 100% Local RTSP for LSC/Anyka/Tuya cameras »)
-- Mon guide Frigate : [Frigate sous Docker dans un LXC Proxmox avec Coral USB](https://xav59213.github.io/forumdomotique/contenus/guides/frigate-docker-lxc-proxmox-coral-usb/article.html)
+- Mon guide Frigate : [Frigate sous Docker dans un LXC Proxmox avec Coral USB](https://xav59213.github.io/contenus/guides/frigate-docker-lxc-proxmox-coral-usb/article.html)
 - Documentation Frigate et go2rtc : <https://docs.frigate.video>
 - Lien produit (modèle proche) : <https://amzn.eu/d/09zAj2FX>
 
@@ -319,4 +319,4 @@ Mets-les uniquement dans ta config privée. Ne les publie jamais.
 
 Pour quelques euros ramassés pendant les courses, j'ai une caméra de terrasse qui détecte les personnes et les voitures, qui enregistre en local, qui remonte dans Home Assistant, et qui ne dépend plus d'aucun cloud. La seule vraie contrainte : un peu de patience au début (SD FAT32, 2,4 GHz, H.264) et une bonne config go2rtc.
 
-Si tu as une caméra LSC qui dort sur Tuya, ou si tu bloques sur une étape, viens en parler sur le **Forum Domotique** (<https://xav59213.github.io/forumdomotique/>). Dis-moi ton modèle, ce que ta SD contient, et ce que dit VLC : on trouvera.
+Si tu as une caméra LSC qui dort sur Tuya, ou si tu bloques sur une étape, viens en parler sur le **Forum Domotique** (<https://xav59213.github.io/>). Dis-moi ton modèle, ce que ta SD contient, et ce que dit VLC : on trouvera.

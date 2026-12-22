@@ -3,7 +3,7 @@ title: "Comment renommer proprement ses instances Zigbee2MQTT dans le menu laté
 description: "Cela fait maintenant plusieurs années que je tourne avec plusieurs instances Zigbee2MQTT sous Home Assistant. Au début une seule suffisait largement, puis…"
 image: /sujets/509-comment-renommer-proprement-ses-instances-zigbee2mqtt-dans-le-menu-lateral-de-ho/images/og-partage.jpg
 date: 2025-11-23
-canonical_url: https://xav59213.github.io/forumdomotique/contenus/coin-bistrot/renommer-instances-zigbee2mqtt/article.html
+canonical_url: https://xav59213.github.io/contenus/coin-bistrot/renommer-instances-zigbee2mqtt/article.html
 sitemap: false
 seo:
   title: "Renommer ses instances Zigbee2MQTT dans Home Assistant | XAV59213"

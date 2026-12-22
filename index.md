@@ -238,7 +238,7 @@ Les réponses laissées dans les sujets d’<em>autres</em> membres sont à part
 
 - [Profil Forum Domotique](https://forumdomotique.com/profile/106-xav59213/)
 - [GitHub : XAV59213](https://github.com/XAV59213)
-- [Dépôt de cette vitrine](https://github.com/XAV59213/forumdomotique)
+- [Dépôt de cette vitrine](https://github.com/XAV59213/XAV59213.github.io)
 - [Flux Atom](feed.xml)
 
 {% include soutien-projets.html %}

@@ -58,7 +58,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 REPO = SCRIPT_DIR.parent
 TMP_ROOT = Path("/tmp/forumdomotique-pdf")
 AUTHOR = "XAV59213"
-SITE_PUBLIC = "https://xav59213.github.io/forumdomotique"
+SITE_PUBLIC = "https://xav59213.github.io"
 GITHUB_ORG = "https://github.com/XAV59213"
 
 BLUE = HexColor("#155799")
@@ -738,6 +738,8 @@ def resolve_image(src: str, article: Article) -> Path | None:
     if src.startswith(("http://", "https://")):
         # only local site paths we can map
         for prefix in (
+            "https://xav59213.github.io/",
+            "http://xav59213.github.io/",
             "https://xav59213.github.io/forumdomotique/",
             "http://xav59213.github.io/forumdomotique/",
         ):

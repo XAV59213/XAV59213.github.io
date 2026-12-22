@@ -3,7 +3,7 @@ title: "Quand Papa Geek Essaie de Faire Plaisir à Maman : L'Histoire de l'Inter
 description: "Ah, la vie de père de cinq enfants... Cinq ! C'est pas une famille, c'est une petite tribu. Y en a un qui crie parce qu'il a perdu sa chaussette gauche…"
 image: /sujets/605-quand-papa-geek-essaie-de-faire-plaisir-a-maman-lhistoire-de-linterrupteur-maudi/images/og-partage.jpg
 date: 2025-12-14
-canonical_url: https://xav59213.github.io/forumdomotique/contenus/coin-bistrot/histoire-de-linterrupteur-maudit/article.html
+canonical_url: https://xav59213.github.io/contenus/coin-bistrot/histoire-de-linterrupteur-maudit/article.html
 sitemap: false
 seo:
   title: "L’histoire de l’interrupteur maudit | XAV59213"

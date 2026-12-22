@@ -68,7 +68,7 @@ En plus des tests, je développe <strong>{{ integ_count }} intégrations</strong
 Pour me proposer un produit à tester, ouvrez une demande sur le dépôt GitHub de cette vitrine, ou écrivez-moi via mon profil Forum Domotique. Je ne publie ni adresse électronique, ni numéro de téléphone.
 
 <p class="press-cta">
-  <a class="btn-demand" href="https://github.com/XAV59213/forumdomotique/issues/new?template=proposition-test.yml">Proposer un produit à tester</a>
+  <a class="btn-demand" href="https://github.com/XAV59213/XAV59213.github.io/issues/new?template=proposition-test.yml">Proposer un produit à tester</a>
   <a class="press-profile" href="https://forumdomotique.com/profile/106-xav59213/">Profil Forum Domotique</a>
 </p>
 

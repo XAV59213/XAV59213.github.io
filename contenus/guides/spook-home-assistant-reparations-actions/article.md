@@ -346,7 +346,7 @@ Tu peux ignorer une réparation, en désactiver un type de contrôle dans le pan
 - Dépannage : <https://spook.boo/troubleshooting> · Avertissements : <https://spook.boo/disclaimers> · Histoire du projet : <https://spook.boo/background-and-history>
 - Dépôt GitHub : <https://github.com/frenck/spook> (licence MIT)
 - Notes de la version 6.0.0 : <https://github.com/frenck/spook/releases/tag/v6.0.0>
-- Mon forum : [Forum Domotique](https://xav59213.github.io/forumdomotique/)
+- Mon forum : [Forum Domotique](https://xav59213.github.io/)
 
 ## Conclusion
 
@@ -358,4 +358,4 @@ Mon conseil : installe-le après une sauvegarde, laisse-le faire son premier pas
 >
 > <cite>Xavier (XAV59213)</cite>
 
-Si tu l’as installé aussi, ou si une de tes réparations te pose question, viens en parler sur le **Forum Domotique** (<https://xav59213.github.io/forumdomotique/>).
+Si tu l’as installé aussi, ou si une de tes réparations te pose question, viens en parler sur le **Forum Domotique** (<https://xav59213.github.io/>).

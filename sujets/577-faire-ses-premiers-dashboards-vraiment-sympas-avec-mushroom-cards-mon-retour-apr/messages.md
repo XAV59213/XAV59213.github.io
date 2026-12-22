@@ -3,7 +3,7 @@ title: "Faire ses premiers dashboards vraiment sympas avec Mushroom Cards : mon 
 description: "Je me suis dit : « encore une mode qui va durer trois mois ». Et puis j’ai installé le premier pack, juste pour voir. Six mois plus tard, pratiquement 95…"
 image: /sujets/577-faire-ses-premiers-dashboards-vraiment-sympas-avec-mushroom-cards-mon-retour-apr/images/index.png
 date: 2025-12-01
-canonical_url: https://xav59213.github.io/forumdomotique/contenus/coin-bistrot/faire-ses-premiers-dashboards-mushroom-cards/article.html
+canonical_url: https://xav59213.github.io/contenus/coin-bistrot/faire-ses-premiers-dashboards-mushroom-cards/article.html
 sitemap: false
 seo:
   title: "Premiers dashboards Mushroom Cards – retour | XAV59213"

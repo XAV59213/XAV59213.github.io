@@ -4,7 +4,7 @@ description: "SLZB-OS v3.4.6 est disponible en version stable : Zigbee Hub et se
 image: /contenus/actualites/slzb-os-v3-4-6-mise-a-jour-stable-coordinateurs-smlight/images/couverture-slzb-os-v3-4-6.jpg
 cover_alt: "Couverture : SLZB-OS v3.4.6, mise à jour stable des coordinateurs SMLIGHT, avec le rendu officiel du SLZB-MR4U"
 date: 2026-11-29
-canonical_url: https://xav59213.github.io/forumdomotique/contenus/actualites/slzb-os-v3-4-6-mise-a-jour-stable-coordinateurs-smlight/article.html
+canonical_url: https://xav59213.github.io/contenus/actualites/slzb-os-v3-4-6-mise-a-jour-stable-coordinateurs-smlight/article.html
 sitemap: false
 ---
 

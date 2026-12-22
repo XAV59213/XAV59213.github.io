@@ -407,7 +407,7 @@ C’est l’invitation de Xavier : l’intégration avance vite, et elle sera me
 
 Ce texte présente Nuki Accès XA dans Mes intégrations. Un second volet du test de la Nuki Smart Lock Pro, déjà annoncé, racontera comment l’intégrer via l’API Nuki Web ; il sera publié à part.
 
-- Le [test de la Nuki Smart Lock Pro 5<sup>e</sup> génération](https://xav59213.github.io/forumdomotique/contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html) : installation et usages au quotidien, avec le Keypad 2 NFC, le Door Sensor et le Fob.
+- Le [test de la Nuki Smart Lock Pro 5<sup>e</sup> génération](https://xav59213.github.io/contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html) : installation et usages au quotidien, avec le Keypad 2 NFC, le Door Sensor et le Fob.
 - Le [code promo lecteurs `forumdomotique15`](https://forumdomotique.com/forums/topic/4108-code-promo-nuki-%E2%88%9215-pour-les-lecteurs-de-forum-domotique-jusquau-31-d%C3%A9cembre-2026/) (−15 % sur la boutique Nuki, jusqu’au 31 décembre 2026). Voir aussi les [mentions légales]({{ '/mentions-legales/' | relative_url }}) du site.
 - Le [sujet sur Forum Domotique](https://forumdomotique.com/forums/topic/4117-nuki-acc%C3%A8s-xa-le-keypad-enfin-g%C3%A9r%C3%A9-par-home-assistant/) : présentation de Nuki Accès XA, pour en discuter.
 - Le dépôt : [github.com/XAV59213/nuki_accesxa](https://github.com/XAV59213/nuki_accesxa), le [journal des versions](https://github.com/XAV59213/nuki_accesxa/blob/main/CHANGELOG.md) et le [README en anglais](https://github.com/XAV59213/nuki_accesxa/blob/main/README.en.md).

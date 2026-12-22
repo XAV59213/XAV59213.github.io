@@ -4,7 +4,7 @@ description: "J’ai installé la Nuki Smart Lock Pro de 5e génération, avec l
 image: /contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/images/cover-nuki-smart-lock-pro-5-og.jpg
 cover_alt: "Nuki Smart Lock Pro de 5e génération installée à l’intérieur d’une porte blanche, anneau lumineux bleu allumé, sous la poignée."
 date: 2026-11-26
-canonical_url: https://xav59213.github.io/forumdomotique/contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html
+canonical_url: https://xav59213.github.io/contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html
 sitemap: false
 seo:
   title: "Test Nuki Smart Lock Pro – installation et usages | XAV59213"

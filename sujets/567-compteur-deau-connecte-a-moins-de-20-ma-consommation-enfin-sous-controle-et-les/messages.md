@@ -3,7 +3,7 @@ title: "Compteur d’eau connecté à moins de 20 € : ma consommation enfin so
 description: "Cela faisait des années que je regardais ma facture d’eau arriver tous les six mois avec une petite boule au ventre. Maison des années 80, plomberie…"
 image: /sujets/567-compteur-deau-connecte-a-moins-de-20-ma-consommation-enfin-sous-controle-et-les/images/og-partage.jpg
 date: 2025-11-30
-canonical_url: https://xav59213.github.io/forumdomotique/creations/compteur-deau-connecte-moins-de-20-euros/
+canonical_url: https://xav59213.github.io/creations/compteur-deau-connecte-moins-de-20-euros/
 sitemap: false
 seo:
   title: "Compteur d’eau connecté à moins de 20 € – conso | XAV59213"
