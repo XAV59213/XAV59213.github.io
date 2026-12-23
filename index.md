@@ -2,7 +2,7 @@
 title: "XAV59213 — Forum Domotique"
 description: "Moi c’est XAV59213. Je partage mes intégrations Home Assistant (HACS), tests, guides et actualités sur Forum Domotique : Freebox, chauffage, SMS, piscine."
 image: /assets/images/og-default.png
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 home: true
 ---
 
@@ -17,6 +17,15 @@ Ici, je rassemble mes publications pour les lire confortablement, et je renvoie 
 <section class="carousel hero-carousel" data-carousel data-autoplay="6000" aria-roledescription="carrousel" aria-label="Articles à la une" tabindex="0">
 <div class="hero-frame">
 <div class="carousel-track" data-track>
+<article class="hero-slide" data-slide>
+  {% include card-img.html src="/contenus/coin-bistrot/merci-et-joyeuses-fetes-2026/images/couverture-merci-joyeuses-fetes-2026-og.jpg" alt="Illustration de fin d’année : sur fond de ciel étoilé et de maison illuminée sous la neige avec un sapin décoré, le titre Merci à tous et joyeuses fêtes, le sous-titre Une petite pause pour finir l’année et plein de nouveautés en 2027, et la signature de Xavier Descamps (XAV59213)." class="hero-photo" width=1200 height=630 loading="lazy" kind="wide" %}
+  <div class="hero-caption">
+    <div class="tag">Coin bistrot</div>
+    <h2><a href="contenus/coin-bistrot/merci-et-joyeuses-fetes-2026/article.html">Merci à tous, petite pause de fin d’année et joyeuses fêtes</a></h2>
+    <p class="excerpt">Un grand merci à toute la communauté, aux contributeurs et aux partenaires avant une petite pause de fin d’année. Rendez-vous en 2027 avec plein de nouveautés.</p>
+    <a class="hero-btn" href="contenus/coin-bistrot/merci-et-joyeuses-fetes-2026/article.html">Lire l’article</a>
+  </div>
+</article>
 <article class="hero-slide" data-slide>
   {% include card-img.html src="/contenus/coin-bistrot/version-francaise-home-assistant-made-me-do-it/images/cover-chanson-home-assistant-made-me-do-it-og.jpg" alt="Illustration animée : un homme à lunettes bleues rit devant un ordinateur portable, une femme souriante penchée derrière lui, dans une pièce éclairée de bleu." class="hero-photo" width=1200 height=630 loading="lazy" kind="wide" %}
   <div class="hero-caption">
