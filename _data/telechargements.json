@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-23T15:06:41+01:00",
-  "generated_fr": "23 décembre 2026 à 15:06",
-  "generated_date_fr": "23 décembre 2026",
+  "generated": "2026-12-24T00:16:01+01:00",
+  "generated_fr": "24 décembre 2026 à 00:16",
+  "generated_date_fr": "24 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 7228,
-  "total_label": "7 228",
+  "total": 7287,
+  "total_label": "7 287",
   "official_hacs": 9,
   "depots": {
     "nuki_accesxa": {
@@ -15,8 +15,8 @@
       "page": "/mes-integrations/nuki-accesxa/",
       "official": true,
       "has_downloads": true,
-      "downloads": 146,
-      "label": "146",
+      "downloads": 147,
+      "label": "147",
       "release_count": 25,
       "asset_count": 25,
       "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3786,
-      "label": "3 786",
+      "downloads": 3835,
+      "label": "3 835",
       "release_count": 169,
       "asset_count": 65,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -39,8 +39,8 @@
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 714,
-      "label": "714",
+      "downloads": 718,
+      "label": "718",
       "release_count": 122,
       "asset_count": 89,
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
@@ -51,8 +51,8 @@
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 952,
-      "label": "952",
+      "downloads": 953,
+      "label": "953",
       "release_count": 26,
       "asset_count": 9,
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
@@ -63,8 +63,8 @@
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 296,
-      "label": "296",
+      "downloads": 297,
+      "label": "297",
       "release_count": 26,
       "asset_count": 10,
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
@@ -75,8 +75,8 @@
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 906,
-      "label": "906",
+      "downloads": 907,
+      "label": "907",
       "release_count": 24,
       "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
@@ -87,8 +87,8 @@
       "page": "/sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 151,
-      "label": "151",
+      "downloads": 153,
+      "label": "153",
       "release_count": 21,
       "asset_count": 21,
       "releases_url": "https://github.com/XAV59213/phase_lune/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3786,
-      "label": "3 786",
+      "downloads": 3835,
+      "label": "3 835",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -169,8 +169,8 @@
       "name": "Free Mobile SMS XA",
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
-      "downloads": 952,
-      "label": "952",
+      "downloads": 953,
+      "label": "953",
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
     },
     {
@@ -178,8 +178,8 @@
       "name": "Saints du Jour",
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
-      "downloads": 906,
-      "label": "906",
+      "downloads": 907,
+      "label": "907",
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
     },
     {
@@ -187,8 +187,8 @@
       "name": "Chauffage fil pilote FR",
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
-      "downloads": 714,
-      "label": "714",
+      "downloads": 718,
+      "label": "718",
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
     },
     {
@@ -196,8 +196,8 @@
       "name": "Jour Férié",
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
-      "downloads": 296,
-      "label": "296",
+      "downloads": 297,
+      "label": "297",
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
     },
     {
@@ -205,8 +205,8 @@
       "name": "Phase de la Lune",
       "page": "/sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/messages.html",
       "official": true,
-      "downloads": 151,
-      "label": "151",
+      "downloads": 153,
+      "label": "153",
       "releases_url": "https://github.com/XAV59213/phase_lune/releases"
     },
     {
@@ -214,8 +214,8 @@
       "name": "Nuki Accès XA",
       "page": "/mes-integrations/nuki-accesxa/",
       "official": true,
-      "downloads": 146,
-      "label": "146",
+      "downloads": 147,
+      "label": "147",
       "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
     },
     {
