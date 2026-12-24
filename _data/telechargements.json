@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-24T00:16:01+01:00",
-  "generated_fr": "24 décembre 2026 à 00:16",
+  "generated": "2026-12-24T07:25:16+01:00",
+  "generated_fr": "24 décembre 2026 à 07:25",
   "generated_date_fr": "24 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 7287,
-  "total_label": "7 287",
+  "total": 7296,
+  "total_label": "7 296",
   "official_hacs": 9,
   "depots": {
     "nuki_accesxa": {
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3835,
-      "label": "3 835",
+      "downloads": 3843,
+      "label": "3 843",
       "release_count": 169,
       "asset_count": 65,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -63,8 +63,8 @@
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 297,
-      "label": "297",
+      "downloads": 298,
+      "label": "298",
       "release_count": 26,
       "asset_count": 10,
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3835,
-      "label": "3 835",
+      "downloads": 3843,
+      "label": "3 843",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -196,8 +196,8 @@
       "name": "Jour Férié",
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
-      "downloads": 297,
-      "label": "297",
+      "downloads": 298,
+      "label": "298",
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
     },
     {
