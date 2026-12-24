@@ -69,9 +69,13 @@ Selon les pages, le bénéficiaire de la commission n’est pas le même :
 
 1. **Liens du Forum Domotique.** Sur plusieurs tests produits, les liens Domadoo portent le paramètre `domid=101` et les liens Amazon le tag `forumdomotiqu-21` (souvent sous une adresse courte `amzn.to`). La commission, le cas échéant, va au **Forum Domotique**, pas à moi. L’article le dit, en général par une formule du type : « Lien affilié : le Forum Domotique touche une commission, sans surcoût pour vous. »
 2. **Liens d’un tiers.** Sur certaines créations, des liens AliExpress d’affiliation appartiennent à un compte qui n’est ni le mien, ni celui du Forum Domotique. Ces liens sont signalés comme **lien affilié d’un tiers**. Les liens Amazon et AliExpress de la création « Box domotique impression 3D » ont été remplacés par des liens neutres le 29 novembre 2026, en attendant mes propres comptes. Pour les autres liens d’un tiers encore présents, leur conservation, leur remplacement par des liens neutres, ou leur remplacement par de futurs liens personnels n’est pas tranché à cette date.
-3. **Mes propres liens affiliés.** Je n’en utilise pas sur cette vitrine à la date de cette page, sauf mention contraire et explicite dans l’article.
+3. **Mes propres liens affiliés.** Depuis le 24 décembre 2026, j’utilise mes propres liens affiliés Nuki (programme Nuki via CJ Affiliate), signalés par la mention « lien affilié ». Voir le paragraphe « Affiliation » ci-dessous.
 
-Les liens vers le site officiel d’une marque, sans paramètre d’affiliation, ne donnent lieu à aucune commission de ce type. C’est par exemple le cas des liens vers [nuki.io](https://nuki.io/) dans mon test de la Nuki Smart Lock Pro 5e génération.
+## Affiliation
+
+Cette vitrine contient des liens d’affiliation, notamment ceux du programme Nuki via CJ Affiliate. Si vous achetez après avoir suivi l’un de ces liens, je peux percevoir une commission, **sans surcoût pour vous** : le prix reste le même. Ces liens sont signalés, à côté de chacun, par la mention « lien affilié ». Mes tests restent indépendants : une éventuelle commission ne change pas mon avis.
+
+Les liens vers le site officiel d’une marque, sans paramètre d’affiliation, ne donnent lieu à aucune commission de ce type.
 
 Pour le détail par article, voir aussi les mentions placées dans les tests et créations concernés, et le règlement public de [Forum Domotique](https://forumdomotique.com/regles/).
 
@@ -94,4 +98,4 @@ Les textes et visuels de cette vitrine sont protégés par le droit d’auteur. 
 
 Cette page de mentions légales pourra être mise à jour si mon statut, mes liens ou mes partenariats changent.
 
-<p class="ha-note">Dernière mise à jour : 29 novembre 2026.</p>
+<p class="ha-note">Dernière mise à jour : 24 décembre 2026.</p>

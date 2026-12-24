@@ -10,7 +10,7 @@
     <p class="product-meta-shop-label"><span>{{ page.shop_heading | default: "Voir sur la boutique" }}</span></p>
     <ul class="product-meta-shop-list">
       {% for link in page.shop_links %}
-      <li><a href="{{ link.url }}" rel="noopener noreferrer">{{ link.label }}</a></li>
+      {% if link.affiliate %}<li><a href="{{ link.url }}" target="_blank" rel="sponsored nofollow noopener">{{ link.label }}</a> <span class="lien-affilie">(lien affilié)</span></li>{% else %}<li><a href="{{ link.url }}" rel="noopener noreferrer">{{ link.label }}</a></li>{% endif %}
       {% endfor %}
     </ul>
   </nav>

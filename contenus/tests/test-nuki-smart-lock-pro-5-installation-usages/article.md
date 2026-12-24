@@ -17,7 +17,8 @@ pdf: /contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/test-nuki-sm
 shop_heading: "Voir sur la boutique Nuki"
 shop_links:
   - label: "Smart Lock Pro 5e génération"
-    url: "https://nuki.io/fr-fr/produits/smart-lock-pro-5eme-gen"
+    url: "https://www.anrdoezrs.net/click-101947751-17208239?url=https%3A%2F%2Fnuki.io%2Ffr-fr%2Fproduits%2Fsmart-lock-pro-5eme-gen"
+    affiliate: true
   - label: "Keypad 2 NFC"
     url: "https://nuki.io/fr-fr/produits/keypad-2-nfc"
   - label: "Door Sensor"
@@ -41,7 +42,7 @@ seo:
 
 {% include product-meta.html %}
 
-<p class="ha-note" role="note">Produit offert par Nuki pour ce test, avis indépendant. Les liens vers la boutique Nuki ne sont pas des liens affiliés. Détail : <a href="{{ '/mentions-legales/' | relative_url }}">mentions légales et transparence</a>.</p>
+<p class="ha-note" role="note">Produit offert par Nuki pour ce test, avis indépendant. Certains liens vers la boutique Nuki sont des liens affiliés, signalés par la mention « lien affilié ». Détail : <a href="{{ '/mentions-legales/' | relative_url }}">mentions légales et transparence</a>.</p>
 
 <aside class="code-promo" aria-labelledby="code-promo-nuki-titre">
   <h2 id="code-promo-nuki-titre">Code promo réservé aux lecteurs de Forum Domotique</h2>
@@ -57,8 +58,10 @@ seo:
     <li>valable du 1er au 31 décembre 2026</li>
     <li>utilisable une fois par personne, non cumulable avec d’autres réductions, limité à 1&nbsp;000 utilisations</li>
   </ul>
-  <p class="code-promo-shop">Pour la Smart Lock Pro, le code s’utilise sur la <a href="https://nuki.io/fr-fr/produits/smart-lock-pro-5eme-gen" rel="noopener noreferrer">boutique officielle Nuki</a>.</p>
+  <p class="code-promo-shop">Pour la Smart Lock Pro, le code s’utilise sur la <a href="https://www.anrdoezrs.net/click-101947751-17208239?url=https%3A%2F%2Fnuki.io%2Ffr-fr%2Fproduits%2Fsmart-lock-pro-5eme-gen" target="_blank" rel="sponsored nofollow noopener">boutique officielle Nuki</a> <span class="lien-affilie">(lien affilié)</span>.</p>
 </aside>
+
+{% include nuki-liens-affilies.html %}
 
 <section class="carousel photo-carousel" data-carousel data-lightbox aria-roledescription="carrousel" aria-label="Photos du matériel Nuki" tabindex="0">
 <div class="carousel-track" data-track>
@@ -194,7 +197,7 @@ Le **12 novembre 2026**, Nuki a annoncé les **Google Wallet Home Keys** sur ce 
 
 <p class="ha-note">Avant de poser quoi que ce soit, je rassemble ici les caractéristiques officielles. Ce n’est pas encore mon avis. Les liens pointent vers les fiches Nuki.</p>
 
-D’après la [fiche de la Smart Lock Pro](https://nuki.io/fr/produits/smart-lock-pro-5eme-gen), la serrure se monte en quelques minutes à l’intérieur de la porte, **sans perçage**, sur un cylindre existant (profil européen, et certains cylindres suisses ronds). Le corps est en acier inoxydable, livré avec un anneau de base noir et un anneau blanc. Le moteur est **sans balais**, avec trois vitesses de verrouillage. Nuki indique, pour un double tour : moins de 1,5 seconde en mode Insane, 2 secondes en Standard, et moins de 3,3 secondes en Gentle, ce dernier étant présenté comme plus silencieux. L’accu lithium-ion se recharge en **deux heures**, y compris sur la porte grâce à un connecteur magnétique, et Nuki annonce une autonomie de plusieurs mois selon l’usage. Le Wi-Fi est intégré, l’accès à distance est inclus, et la serrure parle **Matter via Thread**. Jusqu’à **200 autorisations** d’accès peuvent être gérées dans l’application, avec des fonctions comme Auto Unlock, Auto Lock, Lock ’n’ Go et le mode nuit.
+D’après la <a href="https://www.anrdoezrs.net/click-101947751-17208239?url=https%3A%2F%2Fnuki.io%2Ffr-fr%2Fproduits%2Fsmart-lock-pro-5eme-gen" target="_blank" rel="sponsored nofollow noopener">fiche de la Smart Lock Pro</a> <span class="lien-affilie">(lien affilié)</span>, la serrure se monte en quelques minutes à l’intérieur de la porte, **sans perçage**, sur un cylindre existant (profil européen, et certains cylindres suisses ronds). Le corps est en acier inoxydable, livré avec un anneau de base noir et un anneau blanc. Le moteur est **sans balais**, avec trois vitesses de verrouillage. Nuki indique, pour un double tour : moins de 1,5 seconde en mode Insane, 2 secondes en Standard, et moins de 3,3 secondes en Gentle, ce dernier étant présenté comme plus silencieux. L’accu lithium-ion se recharge en **deux heures**, y compris sur la porte grâce à un connecteur magnétique, et Nuki annonce une autonomie de plusieurs mois selon l’usage. Le Wi-Fi est intégré, l’accès à distance est inclus, et la serrure parle **Matter via Thread**. Jusqu’à **200 autorisations** d’accès peuvent être gérées dans l’application, avec des fonctions comme Auto Unlock, Auto Lock, Lock ’n’ Go et le mode nuit.
 
 Le [Keypad 2 NFC](https://nuki.io/fr/produits/keypad-2-nfc) permet, selon Nuki, jusqu’à **20 empreintes**, **200 codes** (dont des accès temporaires) et jusqu’à **35 clés Tap to Unlock**. Il est annoncé avec une certification **IP54**, une autonomie allant jusqu’à 12 mois, et six façons d’entrer : Google Wallet Home Keys, Apple Home Key, Samsung Digital Home Key, Tap to Unlock dans le mode de l’app Nuki, empreinte ou code.
 
@@ -206,7 +209,7 @@ Le [Fob](https://nuki.io/fr/produits/fob) est une télécommande Bluetooth, pré
 
 Nuki le met en avant sur la fiche de la Pro : la serrure est **conçue en Autriche et fabriquée en Europe**, avec un accent annoncé sur la sécurité, la fiabilité et la protection des données. L’entreprise est basée à Graz.
 
-Sur le dessus de la boîte, on lit **made in EU**, avec le cercle d’étoiles de l’Union européenne, et **designed by**, suivi d’un logo trop petit pour être lu clairement ici. La mention « conçue en Autriche » reste celle de la [fiche officielle](https://nuki.io/fr/produits/smart-lock-pro-5eme-gen), elle n’apparaît pas de façon lisible sur cette face de la boîte.
+Sur le dessus de la boîte, on lit **made in EU**, avec le cercle d’étoiles de l’Union européenne, et **designed by**, suivi d’un logo trop petit pour être lu clairement ici. La mention « conçue en Autriche » reste celle de la <a href="https://www.anrdoezrs.net/click-101947751-17208239?url=https%3A%2F%2Fnuki.io%2Ffr-fr%2Fproduits%2Fsmart-lock-pro-5eme-gen" target="_blank" rel="sponsored nofollow noopener">fiche officielle</a> <span class="lien-affilie">(lien affilié)</span>, elle n’apparaît pas de façon lisible sur cette face de la boîte.
 
 <figure>
 <picture>

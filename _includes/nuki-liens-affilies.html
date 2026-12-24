@@ -1,0 +1,12 @@
+{% comment %}Liens affiliés Nuki (CJ Affiliate), ajoutés le 24/12/2026. Paramètre include.titre : niveau de titre (h2 par défaut).{% endcomment %}
+{% assign nuki_titre = include.titre | default: "h2" %}
+<aside class="nuki-acheter" aria-labelledby="nuki-ou-acheter-titre">
+  <{{ nuki_titre }} class="nuki-acheter-titre" id="nuki-ou-acheter-titre">Où acheter les Nuki Smart Lock</{{ nuki_titre }}>
+  <p>Les serrures concernées par le code <strong>forumdomotique15</strong> sur la boutique Nuki :</p>
+  <ul class="nuki-acheter-liste">
+    <li><a href="https://www.anrdoezrs.net/click-101947751-17208239?url=https%3A%2F%2Fnuki.io%2Ffr-fr%2Fproduits%2Fsmart-lock-go" target="_blank" rel="sponsored nofollow noopener">Nuki Smart Lock Go</a> <span class="lien-affilie">(lien affilié)</span></li>
+    <li><a href="https://www.anrdoezrs.net/click-101947751-17208239?url=https%3A%2F%2Fnuki.io%2Ffr-fr%2Fproduits%2Fsmart-lock-pro-5eme-gen" target="_blank" rel="sponsored nofollow noopener">Nuki Smart Lock Pro (5<sup>e</sup> génération)</a> <span class="lien-affilie">(lien affilié)</span></li>
+    <li><a href="https://www.anrdoezrs.net/click-101947751-17208239?url=https%3A%2F%2Fnuki.io%2Ffr-fr%2Fproduits%2Fsmart-lock-ultra" target="_blank" rel="sponsored nofollow noopener">Nuki Smart Lock Ultra</a> <span class="lien-affilie">(lien affilié)</span></li>
+  </ul>
+  <p class="nuki-acheter-note">Liens affiliés : si vous achetez après avoir suivi l’un de ces liens, je peux percevoir une commission, sans surcoût pour vous. Mon avis sur les produits reste indépendant. Détail : <a href="{{ '/mentions-legales/' | relative_url }}">mentions légales et transparence</a>.</p>
+</aside>

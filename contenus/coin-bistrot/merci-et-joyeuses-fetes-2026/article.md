@@ -273,8 +273,9 @@ Je tiens aussi à adresser un grand merci aux fournisseurs et aux fabricants qui
     <li>valable jusqu’au <strong>31 décembre 2026</strong></li>
     <li>utilisable une fois par personne, non cumulable avec d’autres réductions, limité à 1&#160;000 utilisations</li>
   </ul>
-  <p>Pour la Smart Lock Pro, le code s’utilise sur la <a href="https://nuki.io/fr-fr/produits/smart-lock-pro-5eme-gen" target="_blank" rel="noopener noreferrer">boutique officielle Nuki</a>. Mon retour complet au quotidien est à lire dans le <a href="{{ '/contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html' | relative_url }}">test de la Nuki Smart Lock Pro 5e génération</a>.</p>
-  <p class="voeux-promo-note">En toute transparence : la serrure de mon test m’a été offerte par Nuki, pour un test indépendant. Aucun lien d’affiliation dans cet encadré.</p>
+  <p>Pour la Smart Lock Pro, le code s’utilise sur la <a href="https://www.anrdoezrs.net/click-101947751-17208239?url=https%3A%2F%2Fnuki.io%2Ffr-fr%2Fproduits%2Fsmart-lock-pro-5eme-gen" target="_blank" rel="sponsored nofollow noopener">boutique officielle Nuki</a> <span class="lien-affilie">(lien affilié)</span>. Mon retour complet au quotidien est à lire dans le <a href="{{ '/contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html' | relative_url }}">test de la Nuki Smart Lock Pro 5e génération</a>.</p>
+  {% include nuki-liens-affilies.html titre="h4" %}
+  <p class="voeux-promo-note">En toute transparence : la serrure de mon test m’a été offerte par Nuki, pour un test indépendant. Les liens vers la boutique Nuki de cet encadré sont des liens affiliés : je peux percevoir une commission sur les achats, sans surcoût pour vous.</p>
 </aside>
 
 ## L’année en quelques chiffres

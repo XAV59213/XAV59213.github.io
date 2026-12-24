@@ -2953,3 +2953,31 @@ img.img-opt { height: auto; }
   overflow: visible;
 }
 .fleche-wrap { white-space: nowrap; }
+
+/* Liens affiliés Nuki (24/12/2026) */
+.lien-affilie {
+  font-size: 0.82em;
+  font-weight: 400;
+  color: #5b6470;
+  white-space: nowrap;
+}
+.nuki-acheter {
+  margin: 1.4rem 0 1.6rem;
+  padding: 0.9rem 1.15rem 0.4rem;
+  border: 1px solid #d9dee5;
+  border-left: 4px solid #155799;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+.nuki-acheter .nuki-acheter-titre {
+  margin: 0 0 0.5rem;
+  padding: 0;
+  border: 0;
+  font-size: 1.15rem;
+}
+.nuki-acheter p { margin: 0 0 0.6rem; }
+.nuki-acheter-liste { margin: 0.2rem 0 0.7rem; padding-left: 1.2rem; }
+.nuki-acheter-liste li { margin: 0 0 0.3rem; }
+.nuki-acheter-liste a { font-weight: 600; }
+.nuki-acheter .nuki-acheter-note { font-size: 0.88rem; color: #4a5260; }
+.voeux-promo .nuki-acheter { margin: 0.8rem 0 1rem; }
