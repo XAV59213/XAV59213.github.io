@@ -1,7 +1,7 @@
 ---
 title: "Frigate sous Docker dans un LXC Proxmox avec un Coral USB : le guide complet (et pourquoi j’ai quitté l’installation community-scripts)"
 short_title: "Frigate sous Docker dans un LXC Proxmox + Coral USB"
-description: "Frigate 0.18.3 dans Docker, dans un LXC Proxmox VE 9 avec un Coral USB : commandes à copier, sécurité du port 5000, Home Assistant et mise à jour simple."
+description: "Guide Frigate sous Docker dans un LXC Proxmox VE 9 avec un Coral USB : commandes à copier, sécurité du port 5000, Home Assistant et mise à jour simple."
 image: /contenus/guides/frigate-docker-lxc-proxmox-coral-usb/images/couverture-frigate-docker-lxc-proxmox.jpg
 cover_alt: "Couverture : Frigate en Docker dans un LXC Proxmox avec Coral USB, le guide complet"
 date: 2026-12-02
@@ -17,7 +17,7 @@ tags:
   - video-surveillance
 pdf: /contenus/guides/frigate-docker-lxc-proxmox-coral-usb/frigate-docker-lxc-proxmox-coral-usb.pdf
 seo:
-  title: "Frigate sous Docker dans un LXC Proxmox avec Coral USB | XAV59213"
+  title: "Frigate Proxmox LXC avec Coral USB : guide Docker pas à pas"
 faq_inline: true
 faq:
   - q: "Pourquoi un LXC privilégié ?"

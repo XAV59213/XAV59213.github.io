@@ -18,7 +18,7 @@ seo:
 - **Identifiant :** `5622`
 - **Lien :** https://forumdomotique.com/forums/topic/4116-frigate-sur-proxmox-enfin-une-mise-%C3%A0-jour-en-une-commande/?do=findComment&comment=5622
 
-![Frigate sur Proxmox — Docker, LXC et Coral USB, visuel de présentation du guide](https://xav59213.github.io/forumdomotique/contenus/guides/frigate-docker-lxc-proxmox-coral-usb/images/presentation-forum-frigate.jpg)
+![Frigate sur Proxmox — Docker, LXC et Coral USB, visuel de présentation du guide](https://xav59213.github.io/contenus/guides/frigate-docker-lxc-proxmox-coral-usb/images/presentation-forum-frigate.jpg)
 
 Bonjour à tous,
 
@@ -26,6 +26,6 @@ Mon Frigate, installé avec le script community-scripts, marchait très bien… 
 
 Au programme : l’architecture pas à pas, les commandes à copier-coller, et les pièges à connaître — en tête, le port 5000, sans authentification, à ne jamais ouvrir sur internet. Ensuite, une mise à jour tient en un numéro de version et une commande.
 
-Le guide complet est à lire [sur ma vitrine](https://xav59213.github.io/forumdomotique/contenus/guides/frigate-docker-lxc-proxmox-coral-usb/article.html).
+Le guide complet est à lire [sur ma vitrine](https://xav59213.github.io/contenus/guides/frigate-docker-lxc-proxmox-coral-usb/article.html).
 
 — XAV59213

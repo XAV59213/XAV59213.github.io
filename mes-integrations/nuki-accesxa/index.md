@@ -1,7 +1,7 @@
 ---
 title: "Nuki Accès XA : l’intégration Home Assistant (HACS) pour gérer les accès de votre Nuki"
 short_title: "Nuki Accès XA"
-description: "Nuki Accès XA : intégration HACS qui crée et supprime les codes du Keypad Nuki (séjours, profils, famille) dans Home Assistant via l’API Nuki Web."
+description: "Nuki Accès XA, intégration HACS officielle : crée et supprime les codes du Keypad Nuki dans Home Assistant, pour la maison principale et les locations."
 image: /mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa.jpg
 cover_alt: "Couverture : Nuki Accès XA, l’intégration HACS qui gère les accès de votre Nuki dans Home Assistant"
 date: 2026-12-06
@@ -17,7 +17,7 @@ tags:
   - serrure-connectee
   - location
 seo:
-  title: "Nuki Accès XA : intégration HACS pour les codes Keypad Nuki | XAV59213"
+  title: "Nuki Accès XA : codes Keypad Nuki gérés dans Home Assistant"
 faq_inline: true
 faq:
   - q: "Faut-il un Bridge Nuki ?"

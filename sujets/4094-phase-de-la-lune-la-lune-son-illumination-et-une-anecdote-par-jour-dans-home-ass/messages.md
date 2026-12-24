@@ -1,6 +1,6 @@
 ---
 title: "🌙 Phase de la Lune – La lune, son illumination et une anecdote par jour dans Home Assistant"
-description: "Phase de la Lune : intégration Home Assistant (HACS) qui calcule en local la phase, l’illumination et une anecdote du jour, sans API. Installation et FAQ."
+description: "Intégration Phase de la Lune pour Home Assistant (HACS) : phase en français, illumination, anecdote du jour et carte Lovelace, calculés en local, sans API."
 image: /sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/images/og-partage.jpg
 date: 2026-11-20
 last_modified_at: 2026-12-09
@@ -8,13 +8,13 @@ github_repo: phase_lune
 depot: phase_lune
 pdf: /sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/integration-phase_lune.pdf
 seo:
-  title: "Phase de la Lune – intégration Home Assistant | XAV59213"
+  title: "Phase de la Lune Home Assistant : intégration HACS en local"
   og_title_sync: true
 faq:
   - q: "Faut-il une API ou un compte en ligne ?"
     a: "Non. La phase de la lune, son illumination et le texte poétique sont calculés localement, sans API ni dépendance, et l’intégration n’utilise pas le réseau."
   - q: "Comment installer Phase de la Lune ?"
-    a: "Dans HACS, ouvrez le menu, puis Dépôts personnalisés, ajoutez `https://github.com/XAV59213/phase_lune` en catégorie Intégration, installez Phase de la Lune et redémarrez Home Assistant. Il faut Home Assistant 2024.12 ou plus récent. Ajoutez ensuite l’intégration dans Paramètres, puis Appareils et services."
+    a: "Phase de la Lune fait partie de la bibliothèque HACS par défaut. Dans HACS, cherchez Phase de la Lune, ouvrez la fiche, puis cliquez sur Télécharger et redémarrez Home Assistant. Il faut Home Assistant 2024.12 ou plus récent. Ajoutez ensuite l’intégration dans Paramètres, puis Appareils et services."
   - q: "Quels capteurs l’intégration crée-t-elle ?"
     a: "Quatre capteurs, regroupés sur un appareil de service « Phase de la Lune » : la phase (identifiant d’image en anglais), la phase en français, l’illumination en pourcentage et l’anecdote du jour. La carte Lovelace `custom:phase-lune-card`, chargée automatiquement par l’intégration, les affiche."
   - q: "Pourquoi l’image de la lune est-elle inversée ?"
@@ -63,6 +63,10 @@ cas_usage:
 <div class="carousel-live" data-live aria-live="polite"></div>
 <p class="carousel-hint">Faites défiler les photos, ou ouvrez-les pour les agrandir (si JavaScript est activé).</p>
 </section>
+
+<div class="ha-callout info" markdown="1">
+**À lire aussi :** [Maison 3D]({{ '/sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/messages.html' | relative_url }}), l’intégration qui anime la photo de votre maison selon la météo, les saisons et la lune.
+</div>
 
 # 🌙 Phase de la Lune – La lune, son illumination et une anecdote par jour dans Home Assistant
 

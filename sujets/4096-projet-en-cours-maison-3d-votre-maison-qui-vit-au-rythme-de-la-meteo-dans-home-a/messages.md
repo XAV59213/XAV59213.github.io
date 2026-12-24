@@ -1,6 +1,6 @@
 ---
 title: "🏡 [Projet en cours] Maison 3D – Votre maison qui vit au rythme de la météo dans Home Assistant"
-description: "Maison 3D : intégration Home Assistant (HACS) qui anime la photo de votre maison selon la météo, les saisons et la lune. Installation, capteurs et FAQ."
+description: "Maison 3D, intégration Home Assistant (HACS) : une photo de votre maison animée selon la météo, les saisons et la lune, et une maquette 3D à explorer."
 image: /sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/images/og-partage.jpg
 date: 2026-11-20
 last_modified_at: 2026-12-09
@@ -8,7 +8,7 @@ github_repo: maison3d
 depot: maison3d
 pdf: /sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/integration-maison3d.pdf
 seo:
-  title: "Maison 3D – votre maison au rythme de la météo | XAV59213"
+  title: "Maison 3D pour Home Assistant : au rythme de la météo"
   og_title_sync: true
 short_title: "Maison 3D"
 faq:
@@ -59,6 +59,10 @@ cas_usage:
 <div class="carousel-live" data-live aria-live="polite"></div>
 <p class="carousel-hint">Faites défiler les photos, ou ouvrez-les pour les agrandir (si JavaScript est activé).</p>
 </section>
+
+<div class="ha-callout info" markdown="1">
+**À lire aussi :** [Phase de la Lune]({{ '/sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/messages.html' | relative_url }}), l’intégration qui calcule en local la phase de la lune, que Maison 3D peut utiliser comme capteur facultatif.
+</div>
 
 # 🏡 [Projet en cours] Maison 3D – Votre maison qui vit au rythme de la météo dans Home Assistant
 

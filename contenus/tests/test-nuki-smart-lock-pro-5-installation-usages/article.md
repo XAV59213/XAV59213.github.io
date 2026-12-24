@@ -1,6 +1,6 @@
 ---
 title: "Test Nuki Smart Lock Pro 5e génération : l’installation et les usages au quotidien"
-description: "J’ai installé la Nuki Smart Lock Pro de 5e génération, avec le Keypad 2 NFC, le Door Sensor et le Fob : montage, application et usages au quotidien."
+description: "Test de la Nuki Smart Lock Pro 5e génération avec Keypad 2 NFC, Door Sensor et Fob : montage en moins de cinq minutes, application et usages au quotidien."
 image: /contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/images/cover-nuki-smart-lock-pro-5-og.jpg
 cover_alt: "Nuki Smart Lock Pro de 5e génération installée à l’intérieur d’une porte blanche, anneau lumineux bleu allumé, sous la poignée."
 date: 2026-11-25
@@ -26,7 +26,7 @@ shop_links:
     url: "https://nuki.io/fr-fr/produits/fob"
 forum_url: https://forumdomotique.com/forums/topic/4101-test-nuki-smart-lock-pro-5e-g%C3%A9n%C3%A9ration-linstallation-et-les-usages-au-quotidien/
 seo:
-  title: "Test Nuki Smart Lock Pro 5 : installation et usages"
+  title: "Test Nuki Smart Lock Pro 5 : montage, Keypad 2 NFC et usages"
 ---
 
 # Test Nuki Smart Lock Pro 5e génération : l’installation et les usages au quotidien
@@ -752,6 +752,8 @@ Ils ont aussi pensé au barillet débrayable, à une installation classique euro
 J’ai adoré l’installer.
 
 </div>
+
+<p class="ha-note">Pour aller plus loin avec Home Assistant : mon intégration <a href="{{ '/mes-integrations/nuki-accesxa/' | relative_url }}">Nuki Accès XA</a> gère les codes du Keypad Nuki, pour la maison principale comme pour les locations.</p>
 
 <p class="ha-note">Le volet 2 (Home Assistant) et un bilan après plusieurs semaines suivront.</p>
 
