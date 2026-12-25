@@ -69,6 +69,47 @@
 </script>
 {%- endif -%}
 {%- if page.section == "tests" and page.canonical_url == nil and page.sitemap != false %}
+{%- if page.review_rating %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": {{ page.product | default: page.title | jsonify }}
+  {%- if page.brand -%},
+  "brand": { "@type": "Brand", "name": {{ page.brand | jsonify }} }
+  {%- endif -%}
+  {%- if ld_img -%},
+  "image": {{ ld_img | jsonify }}
+  {%- endif %},
+  "review": {
+    "@type": "Review",
+    "name": {{ page.title | jsonify }},
+    "datePublished": {{ page.date | date: "%Y-%m-%d" | jsonify }},
+    {%- if page.description %}
+    "reviewBody": {{ page.description | jsonify }},
+    {%- endif %}
+    "url": {{ ld_url | jsonify }},
+    "author": {
+      "@type": "Person",
+      "name": "Xavier Descamps",
+      "alternateName": "XAV59213",
+      "url": {{ ld_home | jsonify }}
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": {{ site.title | jsonify }},
+      "url": {{ ld_home | jsonify }}
+    },
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": {{ page.review_rating | jsonify }},
+      "bestRating": 5,
+      "worstRating": 1
+    }
+  }
+}
+</script>
+{%- else %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -110,6 +151,7 @@
   }
 }
 </script>
+{%- endif %}
 {%- endif -%}
 {%- if page.url == "/mes-integrations/" and site.data.integrations %}
 <script type="application/ld+json">
