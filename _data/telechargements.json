@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-24T19:57:59+01:00",
-  "generated_fr": "24 décembre 2026 à 19:57",
-  "generated_date_fr": "24 décembre 2026",
+  "generated": "2026-12-25T07:30:22+01:00",
+  "generated_fr": "25 décembre 2026 à 07:30",
+  "generated_date_fr": "25 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 7331,
-  "total_label": "7 331",
+  "total": 7339,
+  "total_label": "7 339",
   "official_hacs": 9,
   "depots": {
     "nuki_accesxa": {
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3872,
-      "label": "3 872",
+      "downloads": 3877,
+      "label": "3 877",
       "release_count": 169,
       "asset_count": 65,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -51,8 +51,8 @@
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 955,
-      "label": "955",
+      "downloads": 957,
+      "label": "957",
       "release_count": 26,
       "asset_count": 9,
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
@@ -75,8 +75,8 @@
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 907,
-      "label": "907",
+      "downloads": 908,
+      "label": "908",
       "release_count": 24,
       "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3872,
-      "label": "3 872",
+      "downloads": 3877,
+      "label": "3 877",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -169,8 +169,8 @@
       "name": "Free Mobile SMS XA",
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
-      "downloads": 955,
-      "label": "955",
+      "downloads": 957,
+      "label": "957",
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
     },
     {
@@ -178,8 +178,8 @@
       "name": "Saints du Jour",
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
-      "downloads": 907,
-      "label": "907",
+      "downloads": 908,
+      "label": "908",
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
     },
     {
