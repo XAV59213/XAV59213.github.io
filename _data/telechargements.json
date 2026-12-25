@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-25T07:30:22+01:00",
-  "generated_fr": "25 décembre 2026 à 07:30",
+  "generated": "2026-12-25T19:51:25+01:00",
+  "generated_fr": "25 décembre 2026 à 19:51",
   "generated_date_fr": "25 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 7339,
-  "total_label": "7 339",
+  "total": 7360,
+  "total_label": "7 360",
   "official_hacs": 9,
   "depots": {
     "nuki_accesxa": {
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3877,
-      "label": "3 877",
+      "downloads": 3892,
+      "label": "3 892",
       "release_count": 169,
       "asset_count": 65,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -39,8 +39,8 @@
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 720,
-      "label": "720",
+      "downloads": 723,
+      "label": "723",
       "release_count": 122,
       "asset_count": 89,
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
@@ -51,8 +51,8 @@
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 957,
-      "label": "957",
+      "downloads": 958,
+      "label": "958",
       "release_count": 26,
       "asset_count": 9,
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
@@ -63,8 +63,8 @@
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 298,
-      "label": "298",
+      "downloads": 299,
+      "label": "299",
       "release_count": 26,
       "asset_count": 10,
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
@@ -75,8 +75,8 @@
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 908,
-      "label": "908",
+      "downloads": 909,
+      "label": "909",
       "release_count": 24,
       "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3877,
-      "label": "3 877",
+      "downloads": 3892,
+      "label": "3 892",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -169,8 +169,8 @@
       "name": "Free Mobile SMS XA",
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
-      "downloads": 957,
-      "label": "957",
+      "downloads": 958,
+      "label": "958",
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
     },
     {
@@ -178,8 +178,8 @@
       "name": "Saints du Jour",
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
-      "downloads": 908,
-      "label": "908",
+      "downloads": 909,
+      "label": "909",
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
     },
     {
@@ -187,8 +187,8 @@
       "name": "Chauffage fil pilote FR",
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
-      "downloads": 720,
-      "label": "720",
+      "downloads": 723,
+      "label": "723",
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
     },
     {
@@ -196,8 +196,8 @@
       "name": "Jour Férié",
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
-      "downloads": 298,
-      "label": "298",
+      "downloads": 299,
+      "label": "299",
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
     },
     {
