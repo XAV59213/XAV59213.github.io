@@ -9,6 +9,7 @@ featured: true
 promo_mention: "Code promo -15 % en décembre"
 product: "Smart Lock Pro 5e génération"
 brand: Nuki
+review_rating: 5
 tags:
   - serrure
   - domotique

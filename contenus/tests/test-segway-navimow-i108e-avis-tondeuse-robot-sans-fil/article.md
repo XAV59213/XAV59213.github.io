@@ -6,6 +6,7 @@ date: 2026-03-29
 section: tests
 product: Navimow i108E
 brand: Segway
+review_rating: 4
 tags:
   - jardin
   - domotique

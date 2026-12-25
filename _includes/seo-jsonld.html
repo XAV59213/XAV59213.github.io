@@ -90,6 +90,14 @@
     "name": {{ site.title | jsonify }},
     "url": {{ ld_home | jsonify }}
   },
+  {%- if page.review_rating -%}
+  "reviewRating": {
+    "@type": "Rating",
+    "ratingValue": {{ page.review_rating | jsonify }},
+    "bestRating": 5,
+    "worstRating": 1
+  },
+  {%- endif %}
   "itemReviewed": {
     "@type": "Product",
     "name": {{ page.product | default: page.title | jsonify }}

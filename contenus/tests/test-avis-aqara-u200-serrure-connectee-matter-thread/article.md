@@ -6,6 +6,7 @@ date: 2025-12-28
 section: tests
 product: U200
 brand: Aqara
+review_rating: 4.5
 tags:
   - domotique
   - sécurité

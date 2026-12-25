@@ -6,6 +6,7 @@ date: 2025-11-17
 section: tests
 product: SLZB-MR4U
 brand: SMLight
+review_rating: 4.5
 tags:
   - domotique
   - zigbee
