@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-26T14:29:07+01:00",
-  "generated_fr": "26 décembre 2026 à 14:29",
+  "generated": "2026-12-26T23:05:55+01:00",
+  "generated_fr": "26 décembre 2026 à 23:05",
   "generated_date_fr": "26 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 7380,
-  "total_label": "7 380",
+  "total": 7390,
+  "total_label": "7 390",
   "official_hacs": 9,
   "depots": {
     "nuki_accesxa": {
@@ -15,8 +15,8 @@
       "page": "/mes-integrations/nuki-accesxa/",
       "official": true,
       "has_downloads": true,
-      "downloads": 147,
-      "label": "147",
+      "downloads": 148,
+      "label": "148",
       "release_count": 25,
       "asset_count": 25,
       "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3904,
-      "label": "3 904",
+      "downloads": 3912,
+      "label": "3 912",
       "release_count": 169,
       "asset_count": 65,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -39,8 +39,8 @@
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 723,
-      "label": "723",
+      "downloads": 724,
+      "label": "724",
       "release_count": 122,
       "asset_count": 89,
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3904,
-      "label": "3 904",
+      "downloads": 3912,
+      "label": "3 912",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -187,8 +187,8 @@
       "name": "Chauffage fil pilote FR",
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
-      "downloads": 723,
-      "label": "723",
+      "downloads": 724,
+      "label": "724",
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
     },
     {
@@ -214,8 +214,8 @@
       "name": "Nuki Accès XA",
       "page": "/mes-integrations/nuki-accesxa/",
       "official": true,
-      "downloads": 147,
-      "label": "147",
+      "downloads": 148,
+      "label": "148",
       "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
     },
     {
