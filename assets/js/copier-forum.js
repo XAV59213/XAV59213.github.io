@@ -235,34 +235,40 @@
       s.parentNode.insertBefore(document.createTextNode(" : "), s.nextSibling);
     });
 
-    /* Cartes du lexique : un encadré du forum par terme. */
-    each(root.querySelectorAll("article.lexique-card"), function (card) {
+    /* Cartes du lexique : un tableau du forum à 2 colonnes par thème, une carte par case. */
+    function lexiqueCell(card) {
+      var td = make("td");
+      if (!card) { td.appendChild(make("p")); return td; }
       var h = card.querySelector("h3");
       var badge = card.querySelector(".lexique-badge");
       var aka = card.querySelector(".lexique-aka");
-      var title = [];
+      var tp = make("p");
       if (h) {
         var st = make("strong");
-        while (h.firstChild) st.appendChild(h.firstChild);
-        title.push(st);
+        var col = colorSpan("green");
+        var big = make("span");
+        big.setAttribute("data-ips-font-size", "125");
+        while (h.firstChild) big.appendChild(h.firstChild);
+        col.appendChild(big);
+        st.appendChild(col);
+        tp.appendChild(st);
         h.parentNode.removeChild(h);
       }
       if (aka) {
-        title.push(document.createTextNode(" ("));
+        tp.appendChild(document.createTextNode(h ? " (" : "("));
         var em = make("em");
         while (aka.firstChild) em.appendChild(aka.firstChild);
-        title.push(em);
-        title.push(document.createTextNode(")"));
+        tp.appendChild(em);
+        tp.appendChild(document.createTextNode(")"));
         aka.parentNode.removeChild(aka);
       }
-      var content = [];
+      if (tp.childNodes.length) td.appendChild(tp);
       if (badge) {
         var bp = make("p");
         var bs = colorSpan("orange");
-        var bb = make("strong", badge.textContent.trim());
-        bs.appendChild(bb);
+        bs.appendChild(make("strong", badge.textContent.trim()));
         bp.appendChild(bs);
-        content.push(bp);
+        td.appendChild(bp);
         badge.parentNode.removeChild(badge);
       }
       each(card.querySelectorAll(".lexique-note"), function (n) {
@@ -270,8 +276,35 @@
         blockify(childNodesOf(n)).forEach(function (c) { bq.appendChild(c); });
         n.parentNode.replaceChild(bq, n);
       });
-      content = content.concat(blockify(childNodesOf(card)));
-      card.parentNode.replaceChild(forumBox(title, content, null, false), card);
+      blockify(childNodesOf(card)).forEach(function (c) { td.appendChild(c); });
+      if (td.children.length < 1) td.appendChild(make("p"));
+      return td;
+    }
+
+    each(root.querySelectorAll(".lexique-grid"), function (grid) {
+      var cards = Array.prototype.slice.call(grid.querySelectorAll("article.lexique-card"));
+      if (!cards.length) return;
+      var table = make("table");
+      var tbody = make("tbody");
+      table.appendChild(tbody);
+      for (var i = 0; i < cards.length; i += 2) {
+        var tr = make("tr");
+        tr.appendChild(lexiqueCell(cards[i]));
+        tr.appendChild(lexiqueCell(cards[i + 1] || null));
+        tbody.appendChild(tr);
+      }
+      grid.parentNode.replaceChild(table, grid);
+    });
+    /* Cartes isolées, hors grille : un encadré du forum par terme. */
+    each(root.querySelectorAll("article.lexique-card"), function (card) {
+      var td = lexiqueCell(card);
+      var title = [];
+      var first = td.firstElementChild;
+      if (first && first.tagName === "P") {
+        while (first.firstChild) title.push(first.firstChild);
+        td.removeChild(first);
+      }
+      card.parentNode.replaceChild(forumBox(title, childNodesOf(td), null, false), card);
     });
 
     /* Encadrés de la vitrine : encadrés ou citations du forum. */
