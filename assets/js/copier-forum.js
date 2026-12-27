@@ -29,6 +29,12 @@
   var KEEP_ATTRS = {
     A: ["href"],
     IMG: ["src", "alt"],
+    SPAN: ["data-i-color", "data-ips-font-size"],
+    DIV: ["class", "data-i-background-color"],
+    DETAILS: ["class", "open", "data-i-background-color"],
+    SUMMARY: ["class"],
+    P: ["style"],
+    PRE: ["class"],
     TD: ["colspan", "rowspan"],
     TH: ["colspan", "rowspan"],
     OL: ["start"]
@@ -97,6 +103,55 @@
     return m ? "https://www.youtube.com/watch?v=" + m[1] : src;
   }
 
+
+  /* Mise en forme reprise par l’éditeur du forum (Invision Community 5) :
+     encadrés <div class="ipsRichTextBox">, citations <blockquote>, séparateurs <hr>,
+     couleurs de la palette du forum <span data-i-color="…">. Les styles CSS (style="color")
+     sont retirés par l’éditeur au collage. */
+  function colorSpan(color) {
+    var s = make("span");
+    s.setAttribute("data-i-color", color);
+    return s;
+  }
+
+  function forumBox(titleNodes, contentNodes, color, collapsible) {
+    var boxEl = make(collapsible ? "details" : "div");
+    boxEl.setAttribute("class", "ipsRichTextBox ipsRichTextBox--" + (collapsible ? "collapsible" : "alwaysopen"));
+    if (collapsible) boxEl.setAttribute("open", "");
+    if (color) boxEl.setAttribute("data-i-background-color", color);
+    var title = make(collapsible ? "summary" : "div");
+    title.setAttribute("class", "ipsRichTextBox__title");
+    var tp = make("p");
+    (titleNodes || []).forEach(function (n) { tp.appendChild(n); });
+    title.appendChild(tp);
+    boxEl.appendChild(title);
+    (contentNodes || []).forEach(function (n) { boxEl.appendChild(n); });
+    if (!boxEl.childNodes.length || boxEl.children.length < 2) boxEl.appendChild(make("p"));
+    return boxEl;
+  }
+
+  function isForumBox(el) {
+    return el.nodeType === 1 && /(^|\s)ipsRichTextBox(\s|$)/.test(el.getAttribute("class") || "");
+  }
+
+  function childNodesOf(el) { return Array.prototype.slice.call(el.childNodes); }
+
+  /* Regroupe le contenu d’un conteneur en blocs (les nœuds en ligne vont dans un paragraphe). */
+  function blockify(nodes) {
+    var out = [];
+    var p = null;
+    nodes.forEach(function (n) {
+      var isBlock = n.nodeType === 1 && BLOCKS.indexOf(n.tagName) !== -1;
+      if (isBlock) { p = null; out.push(n); return; }
+      if (n.nodeType === 3 && !n.textContent.trim() && !p) return;
+      if (!p) { p = make("p"); out.push(p); }
+      p.appendChild(n);
+    });
+    return out.filter(function (n) {
+      return !(n.nodeType === 1 && n.tagName === "P" && !n.textContent.trim() && !n.querySelector("img"));
+    });
+  }
+
   function buildFragment() {
     var main = document.getElementById("content") || document.querySelector("main") || document.body;
     var root = make("div");
@@ -112,9 +167,13 @@
     /* Sommaires du lexique : gardés comme listes simples, sans liens internes (les ancres n’existent pas sur le forum). */
     each(root.querySelectorAll("nav.lexique-toc, nav.lexique-alpha"), function (nav) {
       each(nav.querySelectorAll("a"), function (a) { replaceWithChildren(a); });
-      var div = make("div");
-      while (nav.firstChild) div.appendChild(nav.firstChild);
-      nav.parentNode.replaceChild(div, nav);
+      var label = nav.querySelector(".lexique-toc-label");
+      var title = [];
+      if (label) {
+        title.push(make("strong", label.textContent.trim()));
+        label.parentNode.removeChild(label);
+      }
+      nav.parentNode.replaceChild(forumBox(title, blockify(childNodesOf(nav)), null, false), nav);
     });
     each(root.querySelectorAll("a[href^='#']"), function (a) { replaceWithChildren(a); });
 
@@ -169,21 +228,87 @@
       cap.parentNode.replaceChild(captionParagraph(cap), cap);
     });
 
-    /* Blocs repliables (correctifs) : titre en gras puis contenu. */
-    each(root.querySelectorAll("details"), function (d) {
-      var sum = d.querySelector(":scope > summary");
-      if (sum) {
-        var p = make("p");
-        var strong = make("strong");
-        var parts = Array.prototype.map.call(sum.children, function (c) { return c.textContent.trim(); }).filter(Boolean);
-        strong.textContent = parts.length ? parts.join(" · ") : sum.textContent.replace(/\s+/g, " ").trim();
-        p.appendChild(strong);
-        d.parentNode.insertBefore(p, d);
-      }
-      replaceWithChildren(d);
-      if (sum && sum.parentNode) sum.parentNode.removeChild(sum);
+
+
+    /* Libellés de la fiche produit affichés en bloc : ajouter « : » (avant la mise en encadré). */
+    each(root.querySelectorAll(".product-meta p > span"), function (s) {
+      s.parentNode.insertBefore(document.createTextNode(" : "), s.nextSibling);
     });
-    each(root.querySelectorAll("summary"), function (s) { s.parentNode.removeChild(s); });
+
+    /* Cartes du lexique : un encadré du forum par terme. */
+    each(root.querySelectorAll("article.lexique-card"), function (card) {
+      var h = card.querySelector("h3");
+      var badge = card.querySelector(".lexique-badge");
+      var aka = card.querySelector(".lexique-aka");
+      var title = [];
+      if (h) {
+        var st = make("strong");
+        while (h.firstChild) st.appendChild(h.firstChild);
+        title.push(st);
+        h.parentNode.removeChild(h);
+      }
+      if (aka) {
+        title.push(document.createTextNode(" ("));
+        var em = make("em");
+        while (aka.firstChild) em.appendChild(aka.firstChild);
+        title.push(em);
+        title.push(document.createTextNode(")"));
+        aka.parentNode.removeChild(aka);
+      }
+      var content = [];
+      if (badge) {
+        var bp = make("p");
+        var bs = colorSpan("orange");
+        var bb = make("strong", badge.textContent.trim());
+        bs.appendChild(bb);
+        bp.appendChild(bs);
+        content.push(bp);
+        badge.parentNode.removeChild(badge);
+      }
+      each(card.querySelectorAll(".lexique-note"), function (n) {
+        var bq = make("blockquote");
+        blockify(childNodesOf(n)).forEach(function (c) { bq.appendChild(c); });
+        n.parentNode.replaceChild(bq, n);
+      });
+      content = content.concat(blockify(childNodesOf(card)));
+      card.parentNode.replaceChild(forumBox(title, content, null, false), card);
+    });
+
+    /* Encadrés de la vitrine : encadrés ou citations du forum. */
+    var BOXES = [
+      [".ha-callout.info", "blue"], [".ha-callout", "yellow"], [".ha-note", "blue"],
+      [".ha-avis", "green"], [".product-meta", null], [".code-promo", "green"], [".nuki-acheter", null],
+      [".voeux-promo", "green"], [".debuter-demo", "blue"], [".ha-patch-security", "red"]
+    ];
+    BOXES.forEach(function (spec) {
+      each(root.querySelectorAll(spec[0]), function (el) {
+        if (!el.parentNode || el.closest(".ipsRichTextBox")) return;
+        var kids = blockify(childNodesOf(el));
+        var title = [];
+        if (kids.length && kids[0].nodeType === 1 && /^H[1-6]$/.test(kids[0].tagName)) {
+          var hh = kids.shift();
+          var stb = make("strong");
+          while (hh.firstChild) stb.appendChild(hh.firstChild);
+          title.push(stb);
+        }
+        el.parentNode.replaceChild(forumBox(title, kids, spec[1], false), el);
+      });
+    });
+
+    /* Correctifs des versions : encadrés repliables du forum. */
+    each(root.querySelectorAll("details"), function (d) {
+      if (isForumBox(d)) return;
+      var sum = d.querySelector(":scope > summary");
+      var title = [];
+      if (sum) {
+        var parts = Array.prototype.map.call(sum.children, function (c) { return c.textContent.trim(); }).filter(Boolean);
+        var stb = make("strong", parts.length ? parts.join(" · ") : sum.textContent.replace(/\s+/g, " ").trim());
+        title.push(stb);
+        sum.parentNode.removeChild(sum);
+      }
+      var kids = blockify(childNodesOf(d));
+      d.parentNode.replaceChild(forumBox(title, kids, null, true), d);
+    });
 
     /* Titres : le forum utilise h2 et h3. */
     each(root.querySelectorAll("h1"), function (h) {
@@ -197,10 +322,43 @@
       h.parentNode.replaceChild(h3, h);
     });
 
-    /* Libellés de la fiche produit affichés en bloc : ajouter « : ». */
-    each(root.querySelectorAll(".product-meta p > span"), function (s) {
-      s.parentNode.insertBefore(document.createTextNode(" : "), s.nextSibling);
+
+    /* Titres en vert (palette du forum), comme sur la vitrine. */
+    each(root.querySelectorAll("h2, h3"), function (h) {
+      if (h.closest(".ipsRichTextBox__title") || h.closest("summary")) return;
+      if (!h.textContent.trim()) return;
+      var s = colorSpan("green");
+      while (h.firstChild) s.appendChild(h.firstChild);
+      h.appendChild(s);
     });
+
+    /* Séparateur avant chaque grande section (h2), sauf le titre de l’article. */
+    (function () {
+      var first = root.querySelector("h2");
+      function outside(list) {
+        return Array.prototype.filter.call(list, function (h) { return !h.closest(".ipsRichTextBox"); });
+      }
+      /* Certaines pages (créations) découpent leurs grandes sections en h3, sans h2. */
+      var sections = outside(root.querySelectorAll("h2"));
+      if (sections.length <= 1) sections = sections.concat(outside(root.querySelectorAll("h3")));
+      sections.forEach(function (h) {
+        if (h === first) return;
+        var prev = h.previousElementSibling;
+        if (prev && prev.tagName === "HR") return;
+        h.parentNode.insertBefore(make("hr"), h);
+      });
+    })();
+
+    /* Légendes centrées sous les images. */
+    each(root.querySelectorAll("p"), function (p) {
+      var only = p.children.length === 1 && p.children[0].tagName === "EM" && p.textContent.trim() === p.children[0].textContent.trim();
+      var prev = p.previousElementSibling;
+      var afterImg = prev && (prev.tagName === "IMG" || (prev.querySelector && prev.querySelector("img") && !prev.textContent.trim()));
+      if (only && afterImg) {
+        p.setAttribute("style", "text-align: center;");
+      }
+    });
+
 
     /* Adresses absolues. */
     each(root.querySelectorAll("a[href]"), function (a) { a.setAttribute("href", absolute(a.getAttribute("href"))); });
@@ -216,6 +374,7 @@
       changed = false;
       each(root.querySelectorAll("div, section, aside, article, header, footer, main, span:empty"), function (el) {
         if (!el.parentNode) return;
+        if (isForumBox(el) || (el.parentNode.nodeType === 1 && isForumBox(el.parentNode) && el.classList.contains("ipsRichTextBox__title"))) return;
         var hasBlock = Array.prototype.some.call(el.children, function (c) { return BLOCKS.indexOf(c.tagName) !== -1; });
         if (hasBlock || !el.textContent.trim() && !el.querySelector("img")) {
           replaceWithChildren(el);
@@ -227,7 +386,10 @@
         changed = true;
       });
     }
-    each(root.querySelectorAll("span"), function (s) { replaceWithChildren(s); });
+    each(root.querySelectorAll("span"), function (s) {
+      if (s.hasAttribute("data-i-color") || s.hasAttribute("data-ips-font-size")) return;
+      replaceWithChildren(s);
+    });
 
     /* Attributs inutiles retirés. */
     each(root.querySelectorAll("*"), function (el) {
@@ -255,7 +417,8 @@
     a.setAttribute("href", canon);
     end.appendChild(document.createTextNode("Article original : "));
     end.appendChild(a);
-    root.appendChild(end);
+    root.appendChild(make("hr"));
+    root.appendChild(forumBox([], [end], null, false));
     return root;
   }
 
