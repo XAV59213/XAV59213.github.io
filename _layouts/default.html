@@ -187,6 +187,14 @@
         {% endif %}
       {% endif %}
       {% include pdf-download.html body=don_before %}
+      {% assign copy_forum = is_editorial %}
+      {% if page.url contains "/sujets/" or page.url contains "/brouillons/" or page.url contains "/commentaires-autres/" %}{% assign copy_forum = false %}{% endif %}
+      {% if copy_forum %}
+      <div class="copier-forum" data-copier-forum hidden>
+        <button type="button" class="copier-forum-btn">Copier pour Forum Domotique</button>
+        <span class="copier-forum-status" role="status" aria-live="polite"></span>
+      </div>
+      {% endif %}
       {% if is_editorial %}<div class="article-body">{% endif %}
       {{ don_before }}
       {% if is_editorial %}</div>{% endif %}

@@ -2981,3 +2981,38 @@ img.img-opt { height: auto; }
 .nuki-acheter-liste a { font-weight: 600; }
 .nuki-acheter .nuki-acheter-note { font-size: 0.88rem; color: #4a5260; }
 .voeux-promo .nuki-acheter { margin: 0.8rem 0 1rem; }
+
+/* Bouton « Copier pour Forum Domotique » sur les pages article. */
+.copier-forum {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.8rem;
+  margin: 0 0 0.9rem;
+}
+.copier-forum[hidden] { display: none; }
+.copier-forum-btn {
+  font-family: "Open Sans", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #155799;
+  background: #fff;
+  border: 1px solid #155799;
+  border-radius: 6px;
+  padding: 0.42rem 0.85rem;
+  min-height: 2.25rem;
+  cursor: pointer;
+}
+.copier-forum-btn:hover {
+  background: #f4f8fb;
+}
+.copier-forum-btn:focus-visible {
+  outline: 2px solid #155799;
+  outline-offset: 2px;
+}
+.copier-forum-status {
+  font-size: 0.9rem;
+  color: #0f7a45;
+}
+.copier-forum-status.is-error { color: #9b2c2c; }
