@@ -3,6 +3,7 @@ title: "Test du SMLight SLZB-MR4U : un coordinateur Zigbee + Thread/Matter qui s
 description: "Mon test du SMLight SLZB-MR4U : deux radios indépendantes Zigbee et Thread/Matter, Ethernet PoE ou USB-C, installation et usage dans Home Assistant."
 image: /contenus/tests/test-slzb-mr4u-coordinateur-zigbee-thread-matter/images/cover-slzb-mr4u.jpg
 date: 2025-11-17
+canonical_url: "https://forumdomotique.com/tests/dongles-passerelles/test-slzb-mr4u-coordinateur-zigbee-thread-matter/"
 section: tests
 product: SLZB-MR4U
 brand: SMLight

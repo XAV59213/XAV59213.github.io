@@ -4,6 +4,7 @@ description: "D'abord, oui, tu es au bon endroit pour ce genre de question techn
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-10-11
+canonical_url: "https://forumdomotique.com/forums/topic/441-alerte-sms-en-cas-de-coupure-de-courant-sur-le-cong%C3%A9lateur-sim-ou-onduleur/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 seo:
   title: "Alerte SMS coupure de courant – SIM ou onduleur | XAV59213"

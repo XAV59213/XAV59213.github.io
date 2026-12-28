@@ -3,6 +3,7 @@ title: "Modification de Home Assistant 2025.12 : la mise à jour de décembre 20
 description: "On l'attendait avec impatience, elle arrive pile pour les fêtes ! La mise à jour Home Assistant de décembre 2025 (2025.12), sortie comme prévu le premier…"
 image: /contenus/actualites/home-assistant-2025-12-labs-tableau-de-bord-energie/images/cover-2025-12.png
 date: 2025-11-30
+canonical_url: "https://forumdomotique.com/actualites/home-assistant/home-assistant-2025-12-labs-tableau-de-bord-energie/"
 section: actualites
 tags:
   - domotique

@@ -4,6 +4,7 @@ description: "Plusieurs instances Zigbee2MQTT portent le même nom dans le menu 
 image: /contenus/coin-bistrot/renommer-instances-zigbee2mqtt/images/cover-renommer-z2m-og.jpg
 cover_alt: "Comptoir de bistrot, un café, une clé USB Zigbee et une tablette dont le menu affiche clairement Z2M Salon, Z2M Étage, Z2M Jardin et Z2M Grange."
 date: 2025-11-23
+canonical_url: "https://forumdomotique.com/forums/topic/509-comment-renommer-proprement-ses-instances-zigbee2mqtt-dans-le-menu-lat%C3%A9ral-de-home-assistant-et-arr%C3%AAter-davoir-dix-fois-%C2%AB-zigbee2mqtt-%C2%BB-qui-se-battent-en-duel/"
 section: coin-bistrot
 tags:
   - home-assistant

@@ -4,6 +4,7 @@ description: "Je suis moi même sur freebox dès ce week-end je t’aiderai à m
 image: /assets/images/vignettes-themes/freebox.jpg
 
 date: 2025-07-24
+canonical_url: "https://forumdomotique.com/forums/topic/277-acc%C3%A8s-https-home-assistant-z2m-sur-proxmox-via-freebox-revolution/"
 cover_alt: "Vignette de rubrique Freebox — XAV59213, Forum Domotique"
 seo:
   title: "Accès HTTPS Home Assistant et Z2M – Proxmox, Freebox | XAV59213"

@@ -4,6 +4,7 @@ description: "Félicitations te voilà dans le monde de la domotique ! Pas de so
 image: /sujets/644-eleve-nul-novice-en-domotique/images/og-partage.jpg
 
 date: 2025-12-31
+canonical_url: "https://forumdomotique.com/forums/topic/644-eleve-nul-novice-en-domotique/"
 cover_alt: "Passerelle Zigbee filaire Tuya (prise RJ45) présentée sur un visuel constructeur"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/644-eleve-nul-novice-en-domotique/">Lire et commenter sur Forum Domotique</a></p>

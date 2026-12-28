@@ -4,6 +4,7 @@ description: "Ravi de voir une Nordiste dans le coin ! 🕺 N’hésite pas à p
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-10-14
+canonical_url: "https://forumdomotique.com/forums/topic/445-nouvelle-chtite-nordiste/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/445-nouvelle-chtite-nordiste/">Lire et commenter sur Forum Domotique</a></p>

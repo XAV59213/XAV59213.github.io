@@ -3,6 +3,7 @@ title: "Finalisation de configuration"
 description: "Peux tu envoyer les logs du journal de z2mqtt D’après les logs que vous avez partagés, le problème principal semble venir de la configuration MQTT dans…"
 image: /sujets/680-finalisation-de-configuration/images/og-partage.jpg
 date: 2026-01-12
+canonical_url: "https://forumdomotique.com/forums/topic/680-finalisation-de-configuration/"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/680-finalisation-de-configuration/">Lire et commenter sur Forum Domotique</a></p>
 

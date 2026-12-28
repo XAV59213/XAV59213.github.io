@@ -3,6 +3,7 @@ title: "Repartir de zéro avec Home Assistant : installation propre et séparati
 description: "Ton retour d’expérience est top, j’ai connu la même galère avec une setup HA qui grossit et devient lourd Ton idée de séparer Zigbee2MQTT sur un RPi dédié…"
 image: /sujets/490-repartir-de-zero-avec-home-assistant-installation-propre-et-separation-zigbee2mq/images/og-partage.jpg
 date: 2025-11-09
+canonical_url: "https://forumdomotique.com/forums/topic/490-repartir-de-z%C3%A9ro-avec-home-assistant-installation-propre-et-s%C3%A9paration-zigbee2mqttmqtt-sur-raspberry-pi-pour-migrer-45-appareils/"
 seo:
   title: "Réinstaller Home Assistant proprement – Zigbee2MQTT | XAV59213"
 ---

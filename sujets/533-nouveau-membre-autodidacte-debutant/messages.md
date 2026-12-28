@@ -4,6 +4,7 @@ description: "C’est super que tu suives ces chaînes YouTube, elles sont vraim
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-11-25
+canonical_url: "https://forumdomotique.com/forums/topic/533-nouveau-membre-autodidacte-d%C3%A9butant/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/533-nouveau-membre-autodidacte-d%C3%A9butant/">Lire et commenter sur Forum Domotique</a></p>

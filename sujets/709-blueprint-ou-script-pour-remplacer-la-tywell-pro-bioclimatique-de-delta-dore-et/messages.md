@@ -4,6 +4,7 @@ description: "Oui, il est tout à fait possible de reproduire les fonctionnalit�
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2026-01-24
+canonical_url: "https://forumdomotique.com/forums/topic/709-blueprint-ou-script-pour-remplacer-la-tywell-pro-bioclimatique-de-delta-dore-et-piloter-les-volets-selon-luminosit%C3%A9-et-temp%C3%A9rature/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 seo:
   title: "Remplacer la Tywell Pro de Delta Dore – volets | XAV59213"

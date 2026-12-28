@@ -4,6 +4,7 @@ description: "on peut réaliser ton scénario avec une automation en YAML (ou vi
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2026-01-31
+canonical_url: "https://forumdomotique.com/forums/topic/728-planifier-des-automatismes-durant-une-p%C3%A9riode-born%C3%A9e/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 ---
 {% raw %}

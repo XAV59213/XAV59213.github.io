@@ -3,6 +3,7 @@ title: "Chauffage fil pilote : un panneau « Chauffage » s'invite dans la barre
 description: "Mon intégration HACS Chauffage fil pilote FR ajoute un panneau « Chauffage » dans le menu de gauche de Home Assistant : ce qu'il apporte, comment l'afficher et les nouveautés v3.2.2."
 image: /sujets/4238-chauffage-fil-pilote-un-panneau-chauffage-sinvite-dans-la-barre-laterale-de-home-assistant/images/entete-panneau-chauffage.png
 date: 2026-12-21
+canonical_url: "https://forumdomotique.com/forums/topic/4238-chauffage-fil-pilote-un-panneau-%C2%AB-chauffage-%C2%BB-sinvite-dans-la-barre-lat%C3%A9rale-de-home-assistant/"
 seo:
   title: "Chauffage fil pilote : un panneau « Chauffage » s'invite dans la barre latérale de Home Assistant | XAV59213"
 ---

@@ -4,6 +4,7 @@ description: "J’ai repris la chanson « Home Assistant Made Me Do It! » et je
 image: /contenus/coin-bistrot/version-francaise-home-assistant-made-me-do-it/images/cover-chanson-home-assistant-made-me-do-it-og.jpg
 cover_alt: "Illustration animée : un homme à lunettes bleues rit devant un ordinateur portable, une femme souriante penchée derrière lui, dans une pièce éclairée de bleu."
 date: 2026-12-16
+canonical_url: "https://forumdomotique.com/forums/topic/4151-version-fran%C3%A7aise-de-%C2%AB-home-assistant-made-me-do-it-%C2%BB-pour-rire-en-famille/"
 section: coin-bistrot
 tags:
   - home-assistant

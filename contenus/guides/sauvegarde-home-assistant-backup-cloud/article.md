@@ -4,6 +4,7 @@ description: "Tout commence avec le système natif de Home Assistant, qui a vrai
 image: /contenus/guides/sauvegarde-home-assistant-backup-cloud/images/cover-sauvegarde.png
 image_alt: "Couverture du guide Sauvegarde Home Assistant : backups locaux, Google Drive et cloud"
 date: 2026-01-18
+canonical_url: "https://forumdomotique.com/guides-tutoriels/home-assistant/sauvegarde-home-assistant-backup-cloud/"
 section: guides
 tags:
   - domotique

@@ -4,6 +4,7 @@ description: "Ton setup a l’air sympa et bien parti, avec un mélange de marqu
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-12-03
+canonical_url: "https://forumdomotique.com/forums/topic/581-nouveau-sur-le-forum/"
 seo:
   title: "Nouveau sur le forum (sujet 581) | XAV59213"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"

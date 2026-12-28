@@ -203,7 +203,7 @@ Liens : [la pull request n° 3424](https://github.com/frenck/spook/pull/3424) et
 
 ## L’avis de XAV59213
 
-<blockquote><p>« Très fière d’avoir participé, même pour 10 lignes de code. Félicitations à Franck, très belle intégration. »</p><p>— XAV59213</p></blockquote>
+<blockquote><p>« Très fier d’avoir participé, même pour 10 lignes de code. Félicitations à Franck, très belle intégration. »</p><p>— XAV59213</p></blockquote>
 
 ## Sources
 

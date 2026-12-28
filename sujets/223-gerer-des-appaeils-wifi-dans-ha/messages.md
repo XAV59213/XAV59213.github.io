@@ -3,6 +3,7 @@ title: "gérer des appareils wifi dans HA"
 description: "il y a plusieurs modules et plusieurs façon pour les camera Instructions on how to integrate IP cameras within Home Assistant Home Assistant integration…"
 image: /sujets/223-gerer-des-appaeils-wifi-dans-ha/images/default-social.png
 date: 2025-06-18
+canonical_url: "https://forumdomotique.com/forums/topic/223-g%C3%A9rer-des-appaeils-wifi-dans-ha/"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/223-g%C3%A9rer-des-appaeils-wifi-dans-ha/">Lire et commenter sur Forum Domotique</a></p>
 

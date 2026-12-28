@@ -3,6 +3,7 @@ title: "Test Segway Navimow i108E : un mois avec la tondeuse robot sans câble p
 description: "Un mois avec la tondeuse robot Segway Navimow i108E sans câble périmétrique : antenne GNSS RTK, carte de 750 m², qualité de tonte et Home Assistant."
 image: /contenus/tests/test-segway-navimow-i108e-avis-tondeuse-robot-sans-fil/images/cover-navimow-i108e.jpg
 date: 2026-03-29
+canonical_url: "https://forumdomotique.com/tests/accessoires/test-segway-navimow-i108e-avis-tondeuse-robot-sans-fil/"
 section: tests
 product: Navimow i108E
 brand: Segway

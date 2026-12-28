@@ -4,6 +4,7 @@ description: "Voici les solutions réalistes pour ton besoin : suivre la tempér
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-01-10
+canonical_url: "https://forumdomotique.com/forums/topic/673-installation-basique/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/673-installation-basique/">Lire et commenter sur Forum Domotique</a></p>

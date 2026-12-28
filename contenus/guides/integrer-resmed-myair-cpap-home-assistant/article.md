@@ -5,6 +5,7 @@ image: /contenus/guides/integrer-resmed-myair-cpap-home-assistant/images/entete-
 image_alt: "Appareil ResMed, tube et réservoir, logo Forum Domotique, sur un fond végétal."
 cover_alt: "Appareil ResMed, tube et réservoir, logo Forum Domotique, sur un fond végétal."
 date: 2025-11-08
+canonical_url: "https://forumdomotique.com/forums/topic/489-int%C3%A9grer-resmed-myair-cpap-dans-home-assistant/"
 section: guides
 tags:
   - domotique

@@ -4,6 +4,7 @@ description: "Salut ! La différence entre ZHA (Zigbee Home Automation) et Z2M (
 image: /sujets/153-test-home-assistant-connect-zbt-1-la-cle-zigbee-officielle-pour-home-assistant/images/og-partage.jpg
 
 date: 2025-05-22
+canonical_url: "https://forumdomotique.com/forums/topic/153-test-home-assistant-connect-zbt-1-la-cl%C3%A9-zigbee-officielle-pour-home-assistant/"
 cover_alt: "Clé USB Zigbee Sonoff avec antenne externe (ce n’est pas la clé officielle Home Assistant Connect ZBT-1)"
 seo:
   title: "Test Home Assistant Connect ZBT-1 – clé Zigbee | XAV59213"

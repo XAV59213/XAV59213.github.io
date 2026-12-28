@@ -3,6 +3,7 @@ title: "Quel module Zigbee à contact sec pour piloter une chaudière avec Home 
 description: "NodOn SIN-4-1-21 : Un module multifonction 16A à contact sec avec mesure de consommation Le Module Multifonction SIN-4-1-21 avec mesure de consommation…"
 image: /sujets/454-quel-module-zigbee-a-contact-sec-pour-piloter-une-chaudiere-avec-home-assistant/images/og-partage.jpg
 date: 2025-10-21
+canonical_url: "https://forumdomotique.com/forums/topic/454-quel-module-zigbee-%C3%A0-contact-sec-pour-piloter-une-chaudi%C3%A8re-avec-home-assistant-via-zigbee2mqtt/"
 seo:
   title: "Module Zigbee contact sec pour chaudière – Z2M | XAV59213"
 ---

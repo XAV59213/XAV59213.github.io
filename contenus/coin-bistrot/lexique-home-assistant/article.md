@@ -4,6 +4,7 @@ description: "Le vocabulaire de Home Assistant, expliqué simplement : Marketpla
 image: /contenus/coin-bistrot/lexique-home-assistant/images/cover-coin-bistrot-og.jpg
 cover_alt: "Comptoir de bistrot chaleureux, une tablette affiche un tableau de bord de maison connectée à côté d’un café et d’objets connectés."
 date: 2026-11-24
+canonical_url: "https://forumdomotique.com/forums/topic/4310-le-lexique-home-assistant/"
 section: coin-bistrot
 featured: true
 tags:

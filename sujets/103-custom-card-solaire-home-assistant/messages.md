@@ -3,6 +3,7 @@ title: "Custom card Solaire home assistant"
 description: "Custom card Solaire home assistant. Publication de XAV59213 sur Forum Domotique, à propos de Home Assistant et de la domotique."
 image: /sujets/103-custom-card-solaire-home-assistant/images/og-partage.jpg
 date: 2025-04-29
+canonical_url: "https://forumdomotique.com/forums/topic/103-custom-card-solaire-home-assistant/"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/103-custom-card-solaire-home-assistant/">Lire et commenter sur Forum Domotique</a></p>
 

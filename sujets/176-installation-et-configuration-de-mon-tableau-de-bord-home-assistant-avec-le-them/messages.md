@@ -3,6 +3,7 @@ title: "Installation et configuration de mon tableau de bord Home Assistant avec
 description: "Suite à plusieurs demandes, voici les étapes pour installer et configurer un tableau de bord Home Assistant (HA) similaire à celui que j’ai partagé, avec…"
 image: /sujets/176-installation-et-configuration-de-mon-tableau-de-bord-home-assistant-avec-le-them/images/og-partage.jpg
 date: 2025-05-30
+canonical_url: "https://forumdomotique.com/forums/topic/176-installation-et-configuration-de-mon-tableau-de-bord-home-assistant-avec-le-th%C3%A8me-transparent-blue-et-hacs/"
 seo:
   title: "Tableau de bord Home Assistant – Transparent Blue | XAV59213"
 ---

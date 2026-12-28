@@ -4,6 +4,7 @@ description: "Guide complet pour installer le SONOFF ZBMINIL2 Zigbee sans neutre
 image: /contenus/guides/installer-sonoff-zbminil2-home-assistant-zigbee-sans-neutre/images/sonoff-zbminil2-couverture.jpg
 cover_alt: "Bannière du guide SONOFF ZBMINIL2 : le module à gauche, sur fond bleu nuit, avec le texte « Rendez vos interrupteurs intelligents avec le SONOFF ZBMINIL2 et Home Assistant » et le logo Zigbee."
 date: 2025-10-12
+canonical_url: "https://forumdomotique.com/guides-tutoriels/home-assistant/installer-sonoff-zbminil2-home-assistant-zigbee-sans-neutre/"
 section: guides
 tags:
   - domotique

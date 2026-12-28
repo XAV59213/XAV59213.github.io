@@ -4,6 +4,7 @@ description: "Ta liste est super complète, t’as bien bossé Pour le HDMI : pa
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2025-11-28
+canonical_url: "https://forumdomotique.com/forums/topic/548-box-domotique-raspberry-pi5-pour-ha-et-capteurs-zigbee/"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/548-box-domotique-raspberry-pi5-pour-ha-et-capteurs-zigbee/">Lire et commenter sur Forum Domotique</a></p>

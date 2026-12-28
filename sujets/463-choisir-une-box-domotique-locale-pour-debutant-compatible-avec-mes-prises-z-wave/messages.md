@@ -3,6 +3,7 @@ title: "Choisir une box domotique locale pour débutant, compatible avec mes pri
 description: "Oui, Home Assistant (HA) est conçu pour être principalement local : il fonctionne sans internet pour les automatisations de base une fois configuré Pas de…"
 image: /sujets/463-choisir-une-box-domotique-locale-pour-debutant-compatible-avec-mes-prises-z-wave/images/default-social.png
 date: 2025-10-27
+canonical_url: "https://forumdomotique.com/forums/topic/463-choisir-une-box-domotique-locale-pour-d%C3%A9butant-compatible-avec-mes-prises-z-wave-home-assistant-ou-eedomusfibaro/"
 seo:
   title: "Box domotique locale pour débutant – Z-Wave | XAV59213"
 ---

@@ -3,6 +3,7 @@ title: "Mon projet domotique : caddies 3D pour sécuriser les disques de mon HP 
 description: "Depuis 3 jours , j’ai subi des coupures Internet à répétition à cause d’un vrai déluge dans ma région Internet est revenu ce matin seulement 😅 j’ai…"
 image: /sujets/460-mon-projet-domotique-caddies-3d-pour-securiser-les-disques-de-mon-hp-gen8/images/og-partage.jpg
 date: 2025-10-25
+canonical_url: "https://forumdomotique.com/forums/topic/460-mon-projet-domotique-caddies-3d-pour-s%C3%A9curiser-les-disques-de-mon-hp-gen8/"
 seo:
   title: "Caddies 3D pour les disques d’un HP Gen8 | XAV59213"
 ---

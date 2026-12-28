@@ -4,7 +4,7 @@ description: "La bêta Home Assistant 2026.12 : dialogue de volets qu’on attra
 image: /actualite-ha-dev/home-assistant-2026-12-beta/images/cover.png
 cover_alt: "Couverture : la bêta de Home Assistant 2026.12, décembre 2026"
 date: 2026-11-26
-canonical_url: https://xav59213.github.io/actualite-ha-dev/home-assistant-2026-12-beta/
+canonical_url: "https://forumdomotique.com/forums/topic/4102-home-assistant-202612-b%C3%AAta-un-dialogue-de-volets-quon-attrape-des-boutons-multi-appuis-et-home-assistant-link/"
 sitemap: false
 seo:
   title: "Bêta Home Assistant 2026.12 – volets et HA Link | XAV59213"

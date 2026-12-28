@@ -3,6 +3,7 @@ title: "🕊️ Intégration Home Assistant – Saints du Jour 🇫🇷"
 description: "Je vous présente une petite intégration personnalisée que j’ai développée pour Home Assistant : Saints du Jour Ce composant affiche automatiquement le…"
 image: /sujets/193-integration-home-assistant-saints-du-jour/images/banner-saintdujour.png
 date: 2025-06-07
+canonical_url: "https://forumdomotique.com/forums/topic/193-%F0%9F%95%8A%EF%B8%8F-int%C3%A9gration-home-assistant-saints-du-jour-%F0%9F%87%AB%F0%9F%87%B7/"
 last_modified_at: 2026-12-09
 github_repo: saintdujour
 depot: saintdujour

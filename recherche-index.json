@@ -21,7 +21,10 @@ robots: noindex, follow
   {%- if p.robots contains "noindex" -%}{%- assign include_page = false -%}{%- endif -%}
   {%- if p.layout == "redirect" -%}{%- assign include_page = false -%}{%- endif -%}
   {%- if p.url contains "/brouillons/" -%}{%- assign include_page = false -%}{%- endif -%}
-  {%- if p.section == "actualites" and p.canonical_url -%}{%- assign include_page = false -%}{%- endif -%}
+  {%- if p.section == "actualites" and p.canonical_url -%}
+    {%- assign canon_debut = p.canonical_url | slice: 0, 1 -%}
+    {%- if p.canonical_url contains "xav59213.github.io" or canon_debut == "/" -%}{%- assign include_page = false -%}{%- endif -%}
+  {%- endif -%}
   {%- unless p.title -%}{%- assign include_page = false -%}{%- endunless -%}
   {%- if include_page -%}
     {%- if p.section == "guides" -%}

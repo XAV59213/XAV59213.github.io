@@ -4,6 +4,7 @@ description: "Senior retraité. Publication de XAV59213 sur Forum Domotique, à 
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-01-10
+canonical_url: "https://forumdomotique.com/forums/topic/672-senior-retrait%C3%A9/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/672-senior-retrait%C3%A9/">Lire et commenter sur Forum Domotique</a></p>

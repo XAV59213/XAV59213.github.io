@@ -4,6 +4,7 @@ description: "Parmi les trois protocoles, KNX est de loin le plus adapté pour t
 image: /assets/images/vignettes-themes/chauffage.jpg
 
 date: 2025-11-04
+canonical_url: "https://forumdomotique.com/forums/topic/482-relier-home-assistant-au-chauffage-daikin-via-passerelle-modbus-bacnet-ou-knx/"
 cover_alt: "Vignette de rubrique Chauffage — XAV59213, Forum Domotique"
 seo:
   title: "Chauffage Daikin dans Home Assistant – Modbus, KNX | XAV59213"

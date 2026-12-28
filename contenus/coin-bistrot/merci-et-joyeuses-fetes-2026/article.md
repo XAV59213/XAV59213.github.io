@@ -6,6 +6,7 @@ excerpt_fr: "Avant de prendre une petite pause pour cette fin d’année, je vou
 image: /contenus/coin-bistrot/merci-et-joyeuses-fetes-2026/images/couverture-merci-joyeuses-fetes-2026-og.jpg
 cover_alt: "Illustration de fin d’année : sur fond de ciel étoilé et de maison illuminée sous la neige avec un sapin décoré, le titre Merci à tous et joyeuses fêtes, le sous-titre Une petite pause pour finir l’année et plein de nouveautés en 2027, et la signature de Xavier Descamps (XAV59213)."
 date: 2026-12-23
+canonical_url: "https://forumdomotique.com/forums/topic/4278-merci-%C3%A0-tous-petite-pause-de-fin-dann%C3%A9e-et-joyeuses-f%C3%AAtes/"
 section: coin-bistrot
 tags:
   - communaute

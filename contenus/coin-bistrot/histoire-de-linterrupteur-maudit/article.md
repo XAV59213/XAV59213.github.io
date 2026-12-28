@@ -4,6 +4,7 @@ description: "Papa geek installe un interrupteur connecté pour appeler tout le 
 image: /contenus/coin-bistrot/histoire-de-linterrupteur-maudit/images/cover-interrupteur-maudit-og.jpg
 cover_alt: "Comptoir de bistrot, un café et une tablette de maison connectée, et au mur un interrupteur double qui brille d’un orange un peu trop vif."
 date: 2025-12-14
+canonical_url: "https://forumdomotique.com/forums/topic/605-quand-papa-geek-essaie-de-faire-plaisir-%C3%A0-maman-lhistoire-de-linterrupteur-maudit/"
 section: coin-bistrot
 tags:
   - home-assistant

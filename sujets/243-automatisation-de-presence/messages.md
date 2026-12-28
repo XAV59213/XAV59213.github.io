@@ -3,6 +3,7 @@ title: "Automatisation de présence"
 description: "Automatisation de présence — Voici un bout de code que tu peux adapter. Message archivé sur la vitrine XAV59213 de Forum Domotique."
 image: /sujets/243-automatisation-de-presence/images/og-partage.jpg
 date: 2025-07-03
+canonical_url: "https://forumdomotique.com/forums/topic/243-automatisation-de-pr%C3%A9sence/"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/243-automatisation-de-pr%C3%A9sence/">Lire et commenter sur Forum Domotique</a></p>
 

@@ -4,6 +4,7 @@ description: "Il existe des petits hubs Zigbee pas trop chers J’en utilise un 
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-12-23
+canonical_url: "https://forumdomotique.com/forums/topic/627-demande-infos-pour-passerelle-wifi-smartlife/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/627-demande-infos-pour-passerelle-wifi-smartlife/">Lire et commenter sur Forum Domotique</a></p>

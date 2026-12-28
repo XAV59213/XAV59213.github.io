@@ -4,6 +4,7 @@ description: "D’abord, merci pour ta question, et oui, tu es au bon endroit po
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-11-19
+canonical_url: "https://forumdomotique.com/forums/topic/506-smart-switch-4ch/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 {% raw %}

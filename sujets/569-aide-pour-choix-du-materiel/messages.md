@@ -4,6 +4,7 @@ description: "Bonjour @yvanbricard64 et bienvenue dans l’univers Home Assistan
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-11-30
+canonical_url: "https://forumdomotique.com/forums/topic/569-aide-pour-choix-du-mat%C3%A9riel/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/569-aide-pour-choix-du-mat%C3%A9riel/">Lire et commenter sur Forum Domotique</a></p>

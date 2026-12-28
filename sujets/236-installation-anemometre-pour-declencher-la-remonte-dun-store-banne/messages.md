@@ -4,6 +4,7 @@ description: "Pour intégrer votre store banne Franciaflex avec commande radio W
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-06-26
+canonical_url: "https://forumdomotique.com/forums/topic/236-installation-an%C3%A9mom%C3%A8tre-pour-d%C3%A9clencher-la-remont%C3%A9-dun-store-banne/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 seo:
   title: "Anémomètre pour remonter un store banne | XAV59213"

@@ -130,7 +130,13 @@
         {% assign home_articles = home_tests | plus: home_guides | plus: home_creations | plus: home_ha | plus: home_ha_dev %}
         {% assign home_news = site.pages | where: "section", "actualites" %}
         {% for p in home_news %}
-          {% unless p.canonical_url %}
+          {% assign canon_vitrine = false %}
+          {% if p.canonical_url %}
+            {% assign canon_debut = p.canonical_url | slice: 0, 1 %}
+            {% if p.canonical_url contains "xav59213.github.io" or canon_debut == "/" %}{% assign canon_vitrine = true %}{% endif %}
+          {% endif %}
+          {% if p.sitemap == false %}{% assign canon_vitrine = true %}{% endif %}
+          {% unless canon_vitrine %}
             {% assign home_articles = home_articles | plus: 1 %}
           {% endunless %}
         {% endfor %}
@@ -155,7 +161,12 @@
       {% endif %}
       {% include telechargements-compteur.html %}
       {% include forum-ha-lien.html %}
-      {% if page.section == "actualites" and page.canonical_url %}
+      {% assign canon_vitrine = false %}
+      {% if page.canonical_url %}
+        {% assign canon_debut = page.canonical_url | slice: 0, 1 %}
+        {% if page.canonical_url contains "xav59213.github.io" or canon_debut == "/" %}{% assign canon_vitrine = true %}{% endif %}
+      {% endif %}
+      {% if page.section == "actualites" and canon_vitrine %}
       <p class="ha-note">Cette page conserve l’archive du message publié sur le forum. <a href="{{ page.canonical_url }}">Voir l’article détaillé</a> dans la section Actualité Home Assistant.</p>
       {% endif %}
       {% assign page_body = content %}

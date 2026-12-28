@@ -4,6 +4,7 @@ description: "Commande intelligente de volet roulant ? Réponses de XAV59213 des
 image: /assets/images/vignettes-themes/home-assistant.jpg
 
 date: 2026-11-30
+canonical_url: "https://forumdomotique.com/forums/topic/4105-commande-intelligente-de-volet-roulant/"
 seo:
   title: "Commande intelligente de volet roulant (sujet 4105) | XAV59213"
 cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"

@@ -4,6 +4,7 @@ description: "Voici un petit récapitulatif clair des problèmes observés dans 
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2026-01-03
+canonical_url: "https://forumdomotique.com/forums/topic/649-slzb-06-smlight-interface-zigbee2mqtt-absente-apr%C3%A8s-installation-probl%C3%A8me-mqttport-s%C3%A9rie/"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 seo:
   title: "SLZB-06 SMLight – interface Zigbee2MQTT absente | XAV59213"

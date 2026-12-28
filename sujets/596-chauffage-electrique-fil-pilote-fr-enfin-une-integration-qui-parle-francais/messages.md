@@ -3,6 +3,7 @@ title: "Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle
 description: "Je vous présente Chauffage Électrique Fil Pilote FR , une intégration Home Assistant 100 % locale spécialement conçue pour les radiateurs à fil pilote 6…"
 image: /sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/images/og-partage.jpg
 date: 2025-12-09
+canonical_url: "https://forumdomotique.com/forums/topic/596-chauffage-%C3%A9lectrique-fil-pilote-fr-enfin-une-int%C3%A9gration-qui-parle-fran%C3%A7ais/"
 last_modified_at: 2026-12-21
 github_repo: chauffage
 depot: chauffage

@@ -4,6 +4,7 @@ description: "Prometheus et Grafana pour homelab: trop lourds pour une supervisi
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-11-04
+canonical_url: "https://forumdomotique.com/forums/topic/468-prometheus-et-grafana-pour-homelab-trop-lourds-pour-une-supervision-simple/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 seo:
   title: "Prometheus et Grafana pour homelab – supervision | XAV59213"

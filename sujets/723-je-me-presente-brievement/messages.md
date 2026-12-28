@@ -4,6 +4,7 @@ description: "Je me présente brièvement!. Publication de XAV59213 sur Forum Do
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-01-31
+canonical_url: "https://forumdomotique.com/forums/topic/723-je-me-pr%C3%A9sente-bri%C3%A8vement/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/723-je-me-pr%C3%A9sente-bri%C3%A8vement/">Lire et commenter sur Forum Domotique</a></p>

@@ -4,6 +4,7 @@ description: "Il n’y a pas de limite pour les protocoles : soit tu passes par 
 image: /assets/images/vignettes-themes/home-assistant.jpg
 
 date: 2025-11-26
+canonical_url: "https://forumdomotique.com/forums/topic/540-home-assistant-green/"
 cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/540-home-assistant-green/">Lire et commenter sur Forum Domotique</a></p>

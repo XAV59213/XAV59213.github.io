@@ -3,6 +3,7 @@ title: "🌙 Phase de la Lune – La lune, son illumination et une anecdote par 
 description: "Intégration Phase de la Lune pour Home Assistant (HACS) : phase en français, illumination, anecdote du jour et carte Lovelace, calculés en local, sans API."
 image: /sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/images/og-partage.jpg
 date: 2026-11-20
+canonical_url: "https://forumdomotique.com/forums/topic/4094-%F0%9F%8C%99-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-assistant/"
 last_modified_at: 2026-12-09
 github_repo: phase_lune
 depot: phase_lune

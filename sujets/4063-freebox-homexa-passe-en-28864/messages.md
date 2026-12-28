@@ -3,6 +3,7 @@ title: "🏠 Freebox Homexa passe en 28.8.64 !"
 description: "🏠 Freebox Homexa passe en 28.8.64 !. Publication de XAV59213 sur Forum Domotique, à propos de Home Assistant et de la domotique."
 image: /sujets/4063-freebox-homexa-passe-en-28864/images/og-partage.jpg
 date: 2026-10-25
+canonical_url: "https://forumdomotique.com/forums/topic/4063-%F0%9F%8F%A0-freebox-homexa-passe-en-28864/"
 github_repo: freebox_homexa
 depot: freebox_homexa
 ---

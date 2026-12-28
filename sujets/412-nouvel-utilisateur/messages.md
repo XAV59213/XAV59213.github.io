@@ -4,6 +4,7 @@ description: "J'ai commencer cette intégration pour home assistant pour les pis
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-09-25
+canonical_url: "https://forumdomotique.com/forums/topic/412-nouvel-utilisateur/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/412-nouvel-utilisateur/">Lire et commenter sur Forum Domotique</a></p>

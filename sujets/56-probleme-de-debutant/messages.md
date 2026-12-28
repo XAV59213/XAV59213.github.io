@@ -3,6 +3,7 @@ title: "Problème de débutant..."
 description: "Si tu est chez free tu peux les ajouter sur freebox home et reconnu via mon intégration. Message archivé sur la vitrine XAV59213 de Forum Domotique."
 image: /sujets/56-probleme-de-debutant/images/og-partage.jpg
 date: 2025-05-23
+canonical_url: "https://forumdomotique.com/forums/topic/56-probl%C3%A8me-de-d%C3%A9butant/"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/56-probl%C3%A8me-de-d%C3%A9butant/">Lire et commenter sur Forum Domotique</a></p>
 

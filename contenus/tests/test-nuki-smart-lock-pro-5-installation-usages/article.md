@@ -4,6 +4,7 @@ description: "Test de la Nuki Smart Lock Pro 5e génération avec Keypad 2 NFC, 
 image: /contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/images/cover-nuki-smart-lock-pro-5-og.jpg
 cover_alt: "Nuki Smart Lock Pro de 5e génération installée à l’intérieur d’une porte blanche, anneau lumineux bleu allumé, sous la poignée."
 date: 2026-11-25
+canonical_url: "https://forumdomotique.com/forums/topic/4101-test-nuki-smart-lock-pro-5e-g%C3%A9n%C3%A9ration-linstallation-et-les-usages-au-quotidien/"
 section: tests
 featured: true
 promo_mention: "Code promo -15 % en décembre"

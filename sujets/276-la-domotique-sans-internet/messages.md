@@ -4,6 +4,7 @@ description: "Je suis curieux à tu une intégration sur home assistant quel pro
 image: /sujets/276-la-domotique-sans-internet/images/og-partage.jpg
 
 date: 2025-07-24
+canonical_url: "https://forumdomotique.com/forums/topic/276-la-domotique-sans-internet/"
 cover_alt: "Modules myha filaire et radio, boîtiers gris avec antennes, posés sur une table"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/276-la-domotique-sans-internet/">Lire et commenter sur Forum Domotique</a></p>

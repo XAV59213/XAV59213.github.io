@@ -3,6 +3,7 @@ title: "Test et avis Aqara U200 : une serrure Matter et Thread vraiment taillée
 description: "Mon test de la serrure connectée Aqara U200 en Matter over Thread : installation retrofit sur une porte existante, empreintes, codes PIN et Home Assistant."
 image: /contenus/tests/test-avis-aqara-u200-serrure-connectee-matter-thread/images/cover-aqara-u200.jpg
 date: 2025-12-28
+canonical_url: "https://forumdomotique.com/tests/securite-surveillance/test-avis-aqara-u200-serrure-connectee-matter-thread/"
 section: tests
 product: U200
 brand: Aqara

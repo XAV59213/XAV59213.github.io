@@ -6,6 +6,7 @@ excerpt_fr: "Le 21 décembre 2026, Home Assistant a publié son installateur off
 image: /contenus/actualites/home-assistant-installer-installation-guidee-raspberry-pi-mini-pc-proxmox/images/couverture-home-assistant-installer-og.jpg
 cover_alt: "Illustration : à gauche, le titre Home Assistant Installer, la mention 21 décembre 2026 v1.0 et les pastilles Windows, macOS, Linux, Gratuit et Open source ; à droite, une maison avec une flèche d’installation reliée à quatre cibles matérielles : Raspberry Pi, Mini-PC par USB, Proxmox VM et Mac UTM"
 date: 2026-12-22
+canonical_url: "https://forumdomotique.com/forums/topic/4312-home-assistant-installer-un-seul-outil-officiel-pour-installer-home-assistant-sur-raspberry-pi-mini-pc-ou-proxmox/"
 section: actualites
 tags:
   - home-assistant

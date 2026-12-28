@@ -3,6 +3,7 @@ title: "Présentation du projet freebox_homexa"
 description: "Je suis ravi de vous présenter freebox homexa , un projet open-source disponible sur GitHub L'objectif principal de ce projet est de réunifier et…"
 image: /sujets/101-presentation-du-projet-freebox-homexa/images/og-partage.jpg
 date: 2025-04-28
+canonical_url: "https://forumdomotique.com/forums/topic/101-pr%C3%A9sentation-du-projet-freebox_homexa/"
 github_repo: freebox_homexa
 depot: freebox_homexa
 ---

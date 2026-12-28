@@ -4,6 +4,7 @@ description: "En 230 V Zigbee, à part les modules 1 voie, 3 ou 4 voies, ça va 
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2025-12-19
+canonical_url: "https://forumdomotique.com/forums/topic/613-quel-module-zigbee-230-v-%C3%A0-2-contacts-secs-pour-volets-roulants-nice-radio-ttbus-compatible-home-assistant/"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 seo:
   title: "Module Zigbee 2 contacts secs – volets Nice TTBUS | XAV59213"

@@ -4,6 +4,7 @@ description: "presentation — Désoler du retard je remonte le temps au fur a m
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-11-04
+canonical_url: "https://forumdomotique.com/forums/topic/64-presentation/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/64-presentation/">Lire et commenter sur Forum Domotique</a></p>

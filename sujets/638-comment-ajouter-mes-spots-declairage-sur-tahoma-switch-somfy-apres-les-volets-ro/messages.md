@@ -4,6 +4,7 @@ description: "Peux-tu me dire quels spots tu utilises ? Et utilises-tu une appli
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-12-30
+canonical_url: "https://forumdomotique.com/forums/topic/638-comment-ajouter-mes-spots-d%C3%A9clairage-sur-tahoma-switch-somfy-apr%C3%A8s-les-volets-roulants/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 seo:
   title: "Spots d’éclairage sur TaHoma Switch Somfy | XAV59213"

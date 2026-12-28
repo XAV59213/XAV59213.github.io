@@ -4,6 +4,7 @@ description: "Home Assistant est une plateforme puissante pour l'automatisation 
 image: /assets/images/vignettes-themes/home-assistant.jpg
 
 date: 2025-04-26
+canonical_url: "https://forumdomotique.com/forums/topic/67-pr%C3%A9sentation-de-la-gestion-de-code-dans-home-assistant/"
 cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/67-pr%C3%A9sentation-de-la-gestion-de-code-dans-home-assistant/">Lire et commenter sur Forum Domotique</a></p>

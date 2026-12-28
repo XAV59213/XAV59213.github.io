@@ -4,6 +4,7 @@ description: "Peux tu nous transmettre plus d’informations sur ton opérateur 
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-10-29
+canonical_url: "https://forumdomotique.com/forums/topic/461-tout-nouveau-et-tout-%C3%A0-d%C3%A9couvrir/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/461-tout-nouveau-et-tout-%C3%A0-d%C3%A9couvrir/">Lire et commenter sur Forum Domotique</a></p>

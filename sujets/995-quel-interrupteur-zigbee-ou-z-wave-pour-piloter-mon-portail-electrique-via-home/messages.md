@@ -4,6 +4,7 @@ description: "Quel interrupteur Zigbee ou Z-Wave pour piloter mon portail élect
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2026-11-27
+canonical_url: "https://forumdomotique.com/forums/topic/995-quel-interrupteur-zigbee-ou-z-wave-pour-piloter-mon-portail-%C3%A9lectrique-via-home-assistant/"
 seo:
   title: "Interrupteur Zigbee ou Z-Wave pour portail | XAV59213"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"

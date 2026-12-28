@@ -5,6 +5,7 @@ image: /contenus/guides/connecter-imprimante-3d-home-assistant-octoprint/images/
 image_alt: "Raspberry Pi posé sur le plateau d’une imprimante 3D Artillery Genius, éclairage bleu et violet, logo Home Assistant sur la tête d’impression."
 cover_alt: "Raspberry Pi posé sur le plateau d’une imprimante 3D Artillery Genius, éclairage bleu et violet, logo Home Assistant sur la tête d’impression."
 date: 2025-12-21
+canonical_url: "https://forumdomotique.com/forums/topic/620-connecter-son-imprimante-3d-%C3%A0-home-assistant-avec-octoprint-sur-raspberry-pi-mon-retour-dexp%C3%A9rience/"
 section: guides
 tags:
   - domotique

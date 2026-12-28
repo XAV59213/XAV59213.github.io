@@ -4,6 +4,7 @@ description: "Pour remettre le compteur à zéro sur le circuit actuel (la recha
 image: /assets/images/vignettes-themes/home-assistant.jpg
 
 date: 2026-01-15
+canonical_url: "https://forumdomotique.com/forums/topic/689-refoss-m06-remettre-une-pince-%C3%A0-0-sur-ha/"
 cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/689-refoss-m06-remettre-une-pince-%C3%A0-0-sur-ha/">Lire et commenter sur Forum Domotique</a></p>

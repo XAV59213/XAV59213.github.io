@@ -4,6 +4,7 @@ description: "Code promo forumdomotique15 : 15 % de remise sur les Nuki Smart Lo
 image: /contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/images/code-promo-nuki-15-decembre-2026.jpg
 cover_alt: "Code promo forumdomotique15 : 15 % de remise sur les Nuki Smart Lock Go, Pro et Ultra, du 1er au 31 décembre 2026, avec la Smart Lock Pro installée, anneau lumineux bleu allumé."
 date: 2026-12-01
+canonical_url: "https://forumdomotique.com/forums/topic/4108-code-promo-nuki-%E2%88%9215-pour-les-lecteurs-de-forum-domotique-jusquau-31-d%C3%A9cembre-2026/"
 seo:
   title: "Code promo Nuki −15 % – lecteurs de Forum Domotique | XAV59213"
 ---

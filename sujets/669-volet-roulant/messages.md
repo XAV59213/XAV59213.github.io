@@ -4,6 +4,7 @@ description: "Oui, c'est tout à fait possible et même assez classique en Home 
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2026-01-10
+canonical_url: "https://forumdomotique.com/forums/topic/669-volet-roulant/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 ---
 {% raw %}

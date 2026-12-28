@@ -4,6 +4,7 @@ description: "Nouveau venu et sa présentation. Publication de XAV59213 sur Foru
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-11-04
+canonical_url: "https://forumdomotique.com/forums/topic/479-nouveau-venu-et-sa-pr%C3%A9sentation/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/479-nouveau-venu-et-sa-pr%C3%A9sentation/">Lire et commenter sur Forum Domotique</a></p>

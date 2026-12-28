@@ -3,6 +3,7 @@ title: "🔐🌦️ Deux tests à venir : Nuki Smart Lock Pro et Station Météo
 description: "Deux nouveaux tests se préparent, et j'avais envie de vous les annoncer avant de les commencer : l'un pour la porte d'entrée, l'autre pour le jardin et la…"
 image: /sujets/4098-deux-tests-a-venir-nuki-smart-lock-pro-et-station-meteo-netatmo/images/nuki-smart-lock-pro-keypad-2-nfc-blanc.jpg
 date: 2026-11-21
+canonical_url: "https://forumdomotique.com/forums/topic/4098-%F0%9F%94%90%F0%9F%8C%A6%EF%B8%8F-deux-tests-%C3%A0-venir-nuki-smart-lock-pro-et-station-m%C3%A9t%C3%A9o-netatmo/"
 seo:
   title: "Deux tests à venir – Nuki Smart Lock Pro et Netatmo | XAV59213"
 ---

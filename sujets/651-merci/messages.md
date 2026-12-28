@@ -4,6 +4,7 @@ description: "On est en train de franchir les 1000 membres sur le forum ! 😍 E
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-01-03
+canonical_url: "https://forumdomotique.com/forums/topic/651-merci/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/651-merci/">Lire et commenter sur Forum Domotique</a></p>

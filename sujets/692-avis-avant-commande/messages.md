@@ -4,6 +4,7 @@ description: "Merci pour ton message détaillé et bravo pour ton projet ! C'est
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2026-01-18
+canonical_url: "https://forumdomotique.com/forums/topic/692-avis-avant-commande/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/692-avis-avant-commande/">Lire et commenter sur Forum Domotique</a></p>

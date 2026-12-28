@@ -4,6 +4,7 @@ description: "Jenova70 (JLo) : de la passion du dimanche à salarié chez Nabu C
 image: /assets/images/vignettes-themes/home-assistant.jpg
 
 date: 2025-12-01
+canonical_url: "https://forumdomotique.com/forums/topic/573-horizon-domotique-le-fran%C3%A7ais-qui-fait-briller-home-assistant-dans-tout-lhexagone-et-au-del%C3%A0/"
 cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"
 seo:
   title: "Horizon Domotique – Home Assistant en France | XAV59213"

@@ -4,6 +4,7 @@ description: "Nouveau Membre Electricien. Publication de XAV59213 sur Forum Domo
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-02-22
+canonical_url: "https://forumdomotique.com/forums/topic/782-nouveau-membre-electricien/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/782-nouveau-membre-electricien/">Lire et commenter sur Forum Domotique</a></p>

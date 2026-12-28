@@ -3,6 +3,7 @@ title: "Envoyer des SMS depuis le dashboard Home Assistant (avec l’intégratio
 description: "Mettre un formulaire simple sur Lovelace pour choisir un destinataire (Papa, Maman, …) avoir une confirmation d’envoi et vider le champ Optionnel…"
 image: /sujets/353-envoyer-des-sms-depuis-le-dashboard-home-assistant-avec-lintegration-free-mobile/images/og-partage.jpg
 date: 2025-08-24
+canonical_url: "https://forumdomotique.com/forums/topic/353-envoyer-des-sms-depuis-le-dashboard-home-assistant-avec-lint%C3%A9gration-free-mobile-sms-xa/"
 github_repo: freesmsxa
 depot: freesmsxa
 seo:

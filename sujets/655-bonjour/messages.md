@@ -4,6 +4,7 @@ description: "Pense à passer des RJ45 pour smligth PoE et par la suite pour tes
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-01-05
+canonical_url: "https://forumdomotique.com/forums/topic/655-bonjour/"
 seo:
   title: "Bonjour (sujet 655) | XAV59213"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"

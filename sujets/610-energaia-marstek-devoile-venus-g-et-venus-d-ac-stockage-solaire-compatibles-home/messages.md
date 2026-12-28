@@ -4,6 +4,7 @@ description: "EnerGaïa : Marstek dévoile VENUS G et VENUS D AC (stockage solai
 image: /sujets/610-energaia-marstek-devoile-venus-g-et-venus-d-ac-stockage-solaire-compatibles-home/images/og-partage.jpg
 
 date: 2025-12-17
+canonical_url: "https://forumdomotique.com/forums/topic/610-energa%C3%AFa-marstek-d%C3%A9voile-venus-g-et-venus-d-ac-stockage-solaire-compatibles-home-assistant/"
 cover_alt: "Batterie de stockage solaire Marstek Venus sur une terrasse, visuel de présentation du fabricant"
 seo:
   title: "Marstek Venus G et Venus D AC – EnerGaïa | XAV59213"

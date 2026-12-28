@@ -4,6 +4,7 @@ description: "kikou @romantho bienvenue a toi et désoler pour le retard il y a 
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-11-30
+canonical_url: "https://forumdomotique.com/forums/topic/289-shema-de-principe/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/289-shema-de-principe/">Lire et commenter sur Forum Domotique</a></p>

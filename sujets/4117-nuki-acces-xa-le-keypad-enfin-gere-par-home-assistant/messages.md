@@ -4,6 +4,7 @@ description: "Présentation de Nuki Accès XA : en Matter, Home Assistant ne gè
 image: /mes-integrations/nuki-accesxa/images/presentation-forum-nuki-accesxa.jpg
 cover_alt: "Nuki Accès XA — Codes Keypad, locations et maison principale, visuel de présentation"
 date: 2026-12-06
+canonical_url: "https://forumdomotique.com/forums/topic/4117-nuki-acc%C3%A8s-xa-le-keypad-enfin-g%C3%A9r%C3%A9-par-home-assistant/"
 seo:
   title: "Nuki Accès XA : les codes Keypad que Matter ne gère pas"
 depot: nuki_accesxa

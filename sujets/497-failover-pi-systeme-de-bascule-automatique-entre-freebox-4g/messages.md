@@ -3,6 +3,7 @@ title: "Failover Pi — Système de bascule automatique entre Freebox & 4G"
 description: "Surveille en temps réel la connexion Freebox Basculent automatiquement sur une connexion 4G (SIM7600) en cas de coupure M’envoie une alerte SMS pour me…"
 image: /sujets/497-failover-pi-systeme-de-bascule-automatique-entre-freebox-4g/images/og-partage.jpg
 date: 2025-11-15
+canonical_url: "https://forumdomotique.com/forums/topic/497-failover-pi-syst%C3%A8me-de-bascule-automatique-entre-freebox-4g/"
 github_repo: failover-pi
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/497-failover-pi-syst%C3%A8me-de-bascule-automatique-entre-freebox-4g/">Lire et commenter sur Forum Domotique</a></p>

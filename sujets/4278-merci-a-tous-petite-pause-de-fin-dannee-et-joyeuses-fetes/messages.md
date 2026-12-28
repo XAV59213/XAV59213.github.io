@@ -3,6 +3,7 @@ title: "Merci à tous, petite pause de fin d’année et joyeuses fêtes !"
 description: "Mon message de fin d’année sur Forum Domotique : merci à la communauté et aux partenaires, 7 215 téléchargements HACS, code Nuki -15 % jusqu’au 31/12 et petite pause avant 2027."
 image: /sujets/4278-merci-a-tous-petite-pause-de-fin-dannee-et-joyeuses-fetes/images/merci-joyeuses-fetes-2026.jpg
 date: 2026-12-23
+canonical_url: "https://forumdomotique.com/forums/topic/4278-merci-%C3%A0-tous-petite-pause-de-fin-dann%C3%A9e-et-joyeuses-f%C3%AAtes/"
 seo:
   title: "Merci à tous, petite pause de fin d’année et joyeuses fêtes ! | XAV59213"
 ---

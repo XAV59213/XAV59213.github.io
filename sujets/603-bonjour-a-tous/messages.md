@@ -4,6 +4,7 @@ description: "À 69 ans, avec ton parcours de frigoriste climaticien et ta passi
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-12-13
+canonical_url: "https://forumdomotique.com/forums/topic/603-bonjour-a-tous/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/603-bonjour-a-tous/">Lire et commenter sur Forum Domotique</a></p>

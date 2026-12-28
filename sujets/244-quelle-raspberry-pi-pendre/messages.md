@@ -4,6 +4,7 @@ description: "Quelle Raspberry PI pendre ? — Un Raspberry Pi 4 Modèle B - 4GB
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-07-04
+canonical_url: "https://forumdomotique.com/forums/topic/244-quelle-raspberry-pi-pendre/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/244-quelle-raspberry-pi-pendre/">Lire et commenter sur Forum Domotique</a></p>

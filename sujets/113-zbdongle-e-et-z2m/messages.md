@@ -4,6 +4,7 @@ description: "Sur le Home Assistant Yellow , ce message d’erreur est très cou
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2026-01-31
+canonical_url: "https://forumdomotique.com/forums/topic/113-zbdongle-e-et-z2m/"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/113-zbdongle-e-et-z2m/">Lire et commenter sur Forum Domotique</a></p>

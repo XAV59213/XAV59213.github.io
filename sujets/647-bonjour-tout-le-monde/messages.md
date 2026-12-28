@@ -4,6 +4,7 @@ description: "Bonjour tout le monde. Publication de XAV59213 sur Forum Domotique
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-01-03
+canonical_url: "https://forumdomotique.com/forums/topic/647-bonjour-tout-le-monde/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 seo:
   title: "Bonjour tout le monde (sujet 647) | XAV59213"

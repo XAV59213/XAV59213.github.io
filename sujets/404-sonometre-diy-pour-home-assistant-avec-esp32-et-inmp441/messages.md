@@ -4,6 +4,7 @@ description: "Montre-moi ton fichier YAML complet (surtout les parties i2s audio
 image: /sujets/404-sonometre-diy-pour-home-assistant-avec-esp32-et-inmp441/images/og-partage.jpg
 
 date: 2026-03-18
+canonical_url: "https://forumdomotique.com/forums/topic/404-sonom%C3%A8tre-diy-pour-home-assistant-avec-esp32-et-inmp441/"
 cover_alt: "Sonomètre DIY dans un boîtier blanc imprimé en 3D, avec afficheur 4 digits et micro mousse"
 seo:
   title: "Sonomètre DIY pour Home Assistant – ESP32 et INMP441 | XAV59213"

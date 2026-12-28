@@ -4,6 +4,7 @@ description: "J’avais un vieux Raspberry Pi qui traînait sans rien faire, je 
 image: /sujets/611-homey-passe-en-self-hosted-docker-synology-proxmox-tout-y-passe/images/og-partage.jpg
 
 date: 2025-12-18
+canonical_url: "https://forumdomotique.com/forums/topic/611-homey-passe-en-self-hosted-docker-synology-proxmox-tout-y-passe/"
 cover_alt: "Visuel officiel Homey self-hosted : mini-PC, Synology et écran de démonstration"
 seo:
   title: "Homey en self-hosted – Docker, Synology, Proxmox | XAV59213"

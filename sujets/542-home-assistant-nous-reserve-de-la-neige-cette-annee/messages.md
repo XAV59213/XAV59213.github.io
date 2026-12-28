@@ -3,6 +3,7 @@ title: "Home Assistant nous réserve de la neige cette année !"
 description: "Plus de détails sur le Winter Mode dans Home Assistant 2025.12 Le Winter Mode ❄️ est la toute première fonctionnalité preview introduite dans Home…"
 image: /sujets/542-home-assistant-nous-reserve-de-la-neige-cette-annee/images/og-partage.jpg
 date: 2025-11-27
+canonical_url: "https://forumdomotique.com/forums/topic/542-home-assistant-nous-r%C3%A9serve-de-la-neige-cette-ann%C3%A9e/"
 ---
 {% raw %}
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/542-home-assistant-nous-r%C3%A9serve-de-la-neige-cette-ann%C3%A9e/">Lire et commenter sur Forum Domotique</a></p>

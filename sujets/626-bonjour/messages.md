@@ -4,6 +4,7 @@ description: "Bonjour ! — Avec plaisir, n’hésite pas à créer des posts su
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-12-22
+canonical_url: "https://forumdomotique.com/forums/topic/626-bonjour/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/626-bonjour/">Lire et commenter sur Forum Domotique</a></p>

@@ -4,6 +4,7 @@ description: "Borne 4 et Borne 2 pour valider la fonction bouton poussoir de ta 
 image: /sujets/481-aide-cablage-relais-ajax-contact-sec-pour-porte-de-garage-double-appui-et-choix/images/og-partage.jpg
 
 date: 2025-11-04
+canonical_url: "https://forumdomotique.com/forums/topic/481-aide-c%C3%A2blage-relais-ajax-contact-sec-pour-porte-de-garage-double-appui-et-choix-nonc/"
 cover_alt: "Schéma de raccordement d’un connecteur de portail, bornes 1 à 6 (contacts et alimentation)"
 seo:
   title: "Relais Ajax contact sec – porte de garage NO/NC | XAV59213"

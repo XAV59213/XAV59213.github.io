@@ -3,6 +3,7 @@ title: "Zigbee 4.0 : Révolution IoT – Adieu les Pannes, Bonjour la Magie Conn
 description: "La Connectivity Standards Alliance, anciennement connue sous le nom de Zigbee Alliance, a récemment dévoilé la mise à jour Zigbee 4.0 , une évolution…"
 image: /sujets/536-zigbee-40-revolution-iot-adieu-les-pannes-bonjour-la-magie-connectee/images/og-partage.jpg
 date: 2025-11-26
+canonical_url: "https://forumdomotique.com/forums/topic/536-zigbee-40-r%C3%A9volution-iot-adieu-les-pannes-bonjour-la-magie-connect%C3%A9e/"
 seo:
   title: "Zigbee 4.0 – la révolution de l’IoT ? | XAV59213"
 ---

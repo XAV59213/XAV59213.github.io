@@ -4,6 +4,7 @@ description: "Bienvenue sur le forum et bravo pour ton message très clair ! Hab
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-12-20
+canonical_url: "https://forumdomotique.com/forums/topic/462-pr%C3%A9sentation-nouvel-inscrit/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/462-pr%C3%A9sentation-nouvel-inscrit/">Lire et commenter sur Forum Domotique</a></p>

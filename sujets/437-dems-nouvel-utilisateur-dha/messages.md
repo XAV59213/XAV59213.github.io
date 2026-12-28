@@ -4,6 +4,7 @@ description: "Dems nouvel utilisateur d'HA !. Publication de XAV59213 sur Forum 
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-10-11
+canonical_url: "https://forumdomotique.com/forums/topic/437-dems-nouvel-utilisateur-dha/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/437-dems-nouvel-utilisateur-dha/">Lire et commenter sur Forum Domotique</a></p>

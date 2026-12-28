@@ -4,6 +4,7 @@ description: "il existe une multitude de protocole comme tu la indiquer ton SONO
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2025-05-22
+canonical_url: "https://forumdomotique.com/forums/topic/121-sonoff-zbminil2-zigbee/"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/121-sonoff-zbminil2-zigbee/">Lire et commenter sur Forum Domotique</a></p>

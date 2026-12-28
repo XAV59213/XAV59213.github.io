@@ -4,6 +4,7 @@ description: "Merci pour ton message et bienvenue dans la domotique ! 😊 SLZB 
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2025-10-21
+canonical_url: "https://forumdomotique.com/forums/topic/449-probl%C3%A8me-de-d%C3%A9marrage-avec-zigbee2mqtt-et-dongle-slzb-mr2-erreur-de-configuration/"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 seo:
   title: "Zigbee2MQTT ne démarre pas – dongle SLZB-MR2 | XAV59213"

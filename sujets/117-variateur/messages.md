@@ -4,6 +4,7 @@ description: "Variateur. Publication de XAV59213 sur Forum Domotique, à propos 
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-07-03
+canonical_url: "https://forumdomotique.com/forums/topic/117-variateur/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/117-variateur/">Lire et commenter sur Forum Domotique</a></p>

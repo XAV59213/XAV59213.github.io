@@ -4,6 +4,7 @@ description: "L’intégration Chauffage Électrique Fil Pilote FR est maintenan
 image: /assets/images/vignettes-themes/chauffage.jpg
 
 date: 2025-12-09
+canonical_url: "https://forumdomotique.com/forums/topic/597-logo-ic%C3%B4ne-officielle-pour-%C2%AB-chauffage-%C3%A9lectrique-fil-pilote-fr-%C2%BB-dimensions-noms-de-fichiers-impos%C3%A9s/"
 github_repo: chauffage
 depot: chauffage
 cover_alt: "Vignette de rubrique Chauffage — XAV59213, Forum Domotique"

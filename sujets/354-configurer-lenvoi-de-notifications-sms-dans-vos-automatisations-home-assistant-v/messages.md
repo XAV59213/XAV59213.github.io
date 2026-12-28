@@ -3,6 +3,7 @@ title: "Configurer l’envoi de notifications SMS dans vos automatisations Home 
 description: "1. Installe et configure l’intégration Free Mobile SMS XA (HACS → Dépôts personnalisés → ajouter le dépôt → installer → redémarrer → Paramètres →…"
 image: /sujets/354-configurer-lenvoi-de-notifications-sms-dans-vos-automatisations-home-assistant-v/images/og-partage.jpg
 date: 2025-08-24
+canonical_url: "https://forumdomotique.com/forums/topic/354-configurer-lenvoi-de-notifications-sms-dans-vos-automatisations-home-assistant-via-free-mobile-sms-xa/"
 github_repo: freesmsxa
 depot: freesmsxa
 seo:

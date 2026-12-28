@@ -4,6 +4,7 @@ description: "Tu peux laisser to: vide si tu veux supprimer le mot \"Batterie\" 
 image: /assets/images/vignettes-themes/home-assistant.jpg
 
 date: 2025-10-21
+canonical_url: "https://forumdomotique.com/forums/topic/339-fini-les-pannes-de-piles-sur-home-assistant-le-syst%C3%A8me-parfait/"
 cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/339-fini-les-pannes-de-piles-sur-home-assistant-le-syst%C3%A8me-parfait/">Lire et commenter sur Forum Domotique</a></p>

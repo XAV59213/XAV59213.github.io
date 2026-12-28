@@ -4,6 +4,7 @@ description: "Présentation — sujet dans Présentez-vous — ouvert le 10 déc
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-12-10
+canonical_url: "https://forumdomotique.com/forums/topic/598-pr%C3%A9sentation/"
 seo:
   title: "Présentation (sujet 598) | XAV59213"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"

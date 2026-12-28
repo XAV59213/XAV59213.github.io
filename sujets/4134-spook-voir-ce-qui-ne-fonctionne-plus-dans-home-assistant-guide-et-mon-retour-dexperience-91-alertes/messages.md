@@ -4,6 +4,7 @@ description: "Spook, l’intégration de frenck qui repère ce qui ne fonctionne
 image: /contenus/guides/spook-home-assistant-reparations-actions/images/couverture-spook.jpg
 cover_alt: "Couverture : « Spook : voir ce qui ne fonctionne plus dans Home Assistant », avec le petit fantôme de Spook et le chiffre 91, le nombre d’alertes remontées dès l’installation"
 date: 2026-12-15
+canonical_url: "https://forumdomotique.com/forums/topic/4134-spook-voir-ce-qui-ne-fonctionne-plus-dans-home-assistant-guide-et-mon-retour-dexp%C3%A9rience-91-alertes/"
 seo:
   title: "Spook : voir ce qui ne fonctionne plus dans Home Assistant | XAV59213"
 ---

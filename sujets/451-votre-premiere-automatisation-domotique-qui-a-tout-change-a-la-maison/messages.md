@@ -4,6 +4,7 @@ description: "Pour moi, le vrai déclic domotique, c’est quand j’ai mis en p
 image: /sujets/451-votre-premiere-automatisation-domotique-qui-a-tout-change-a-la-maison/images/og-partage.jpg
 
 date: 2025-10-19
+canonical_url: "https://forumdomotique.com/forums/topic/451-votre-premi%C3%A8re-automatisation-domotique-qui-a-tout-chang%C3%A9-%C3%A0-la-maison/"
 cover_alt: "Fenêtre beige avec volets blancs motorisés, ouverts sur une façade crépie"
 seo:
   title: "La première automatisation qui a tout changé | XAV59213"

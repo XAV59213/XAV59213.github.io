@@ -4,6 +4,7 @@ description: "Le problème que tu rencontre semble provenir d’une incompatibil
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2026-01-30
+canonical_url: "https://forumdomotique.com/forums/topic/726-smlight-slzb-06mg26u-ne-d%C3%A9marre-pas-avec-zigbee2mqtt-sur-home-assistant-erreur-zigbee-herdsman/"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 seo:
   title: "SLZB-06Mg26U ne démarre pas – Zigbee2MQTT | XAV59213"

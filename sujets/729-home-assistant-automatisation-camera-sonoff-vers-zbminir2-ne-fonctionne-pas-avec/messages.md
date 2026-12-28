@@ -4,6 +4,7 @@ description: "Merci pour ta description détaillée. Ton problème semble lié �
 image: /assets/images/vignettes-themes/securite.jpg
 
 date: 2026-01-31
+canonical_url: "https://forumdomotique.com/forums/topic/729-home-assistant-automatisation-cam%C3%A9ra-sonoff-vers-zbminir2-ne-fonctionne-pas-avec-la-condition-coucher-du-soleil/"
 cover_alt: "Vignette de rubrique Caméras / Sécurité — XAV59213, Forum Domotique"
 seo:
   title: "Automatisation caméra Sonoff et ZBMINIR2 | XAV59213"

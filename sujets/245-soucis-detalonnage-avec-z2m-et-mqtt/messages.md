@@ -4,6 +4,7 @@ description: "https://www.productinfo.schneider-electric.com/wiser home/mureva-e
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2025-07-04
+canonical_url: "https://forumdomotique.com/forums/topic/245-soucis-d%C3%A9talonnage-avec-z2m-et-mqtt/"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/245-soucis-d%C3%A9talonnage-avec-z2m-et-mqtt/">Lire et commenter sur Forum Domotique</a></p>

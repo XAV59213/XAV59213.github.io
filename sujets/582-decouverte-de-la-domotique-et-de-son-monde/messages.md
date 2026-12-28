@@ -4,6 +4,7 @@ description: "Le RFXCOM peut prendre en charge ton problème, mais l’installat
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-12-04
+canonical_url: "https://forumdomotique.com/forums/topic/582-decouverte-de-la-domotique-et-de-son-monde/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/582-decouverte-de-la-domotique-et-de-son-monde/">Lire et commenter sur Forum Domotique</a></p>

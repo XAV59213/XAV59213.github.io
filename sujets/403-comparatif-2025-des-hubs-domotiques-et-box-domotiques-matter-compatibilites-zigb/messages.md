@@ -4,6 +4,7 @@ description: "Ce sont des dispositifs centraux qui permettent de connecter et co
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2025-09-20
+canonical_url: "https://forumdomotique.com/forums/topic/403-comparatif-2025-des-hubs-domotiques-et-box-domotiques-matter-compatibilit%C3%A9s-zigbeez-wavethread-prix-et-conseils/"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 seo:
   title: "Comparatif des box domotiques – Matter, Zigbee, Z-Wave | XAV59213"

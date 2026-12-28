@@ -4,6 +4,7 @@ description: "Merci pour les détails sur votre installation. Je comprends bien 
 image: /sujets/616-consulta/images/og-partage.jpg
 
 date: 2025-12-21
+canonical_url: "https://forumdomotique.com/forums/topic/616-consulta/"
 cover_alt: "Schéma de câblage d’une alarme avec modules Sonoff RFR2 et RE5V1C, barrière et sirène"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/616-consulta/">Lire et commenter sur Forum Domotique</a></p>

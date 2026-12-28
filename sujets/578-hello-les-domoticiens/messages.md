@@ -4,6 +4,7 @@ description: "Bien sûr ! Et effectivement, tu trouveras pas mal de personnes pa
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-12-02
+canonical_url: "https://forumdomotique.com/forums/topic/578-hello-les-domoticiens/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/578-hello-les-domoticiens/">Lire et commenter sur Forum Domotique</a></p>

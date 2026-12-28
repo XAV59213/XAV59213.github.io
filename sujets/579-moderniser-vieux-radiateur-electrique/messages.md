@@ -4,6 +4,7 @@ description: "Oui, tu as parfaitement compris le principe, et bravo pour ton ava
 image: /assets/images/vignettes-themes/chauffage.jpg
 
 date: 2025-12-03
+canonical_url: "https://forumdomotique.com/forums/topic/579-moderniser-vieux-radiateur-%C3%A9lectrique/"
 cover_alt: "Vignette de rubrique Chauffage — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/579-moderniser-vieux-radiateur-%C3%A9lectrique/">Lire et commenter sur Forum Domotique</a></p>

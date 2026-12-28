@@ -4,6 +4,7 @@ description: "@Ellywick a tout à fait raison : si vous voulez débuter à moind
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-06-22
+canonical_url: "https://forumdomotique.com/forums/topic/205-domotiser-un-appartement/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/205-domotiser-un-appartement/">Lire et commenter sur Forum Domotique</a></p>

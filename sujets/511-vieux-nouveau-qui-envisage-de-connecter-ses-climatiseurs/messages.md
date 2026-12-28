@@ -4,6 +4,7 @@ description: "À 80 ans et avec une maîtrise en informatique de gestion, vous �
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-11-25
+canonical_url: "https://forumdomotique.com/forums/topic/511-vieux-nouveau-qui-envisage-de-connecter-ses-climatiseurs/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/511-vieux-nouveau-qui-envisage-de-connecter-ses-climatiseurs/">Lire et commenter sur Forum Domotique</a></p>

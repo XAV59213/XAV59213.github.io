@@ -4,6 +4,7 @@ description: "J’ai bien rigolé 🤣en lisant ton post, que de péripéties ! 
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-11-04
+canonical_url: "https://forumdomotique.com/forums/topic/483-appelez-moi-dartagnan/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/483-appelez-moi-dartagnan/">Lire et commenter sur Forum Domotique</a></p>

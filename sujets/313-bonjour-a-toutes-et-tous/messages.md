@@ -4,6 +4,7 @@ description: "Bonjour à toutes et tous. Publication de XAV59213 sur Forum Domot
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-08-07
+canonical_url: "https://forumdomotique.com/forums/topic/313-bonjour-%C3%A0-toutes-et-tous/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/313-bonjour-%C3%A0-toutes-et-tous/">Lire et commenter sur Forum Domotique</a></p>

@@ -4,6 +4,7 @@ description: "Désolé pour le troll indonésien qui nous a spammé notre forum 
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-11-25
+canonical_url: "https://forumdomotique.com/forums/topic/535-spam/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/535-spam/">Lire et commenter sur Forum Domotique</a></p>

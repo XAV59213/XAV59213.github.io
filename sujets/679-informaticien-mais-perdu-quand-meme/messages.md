@@ -4,6 +4,7 @@ description: "Ravi de te voir revenir aux forums ,c’est sympa de bricoler un p
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-01-12
+canonical_url: "https://forumdomotique.com/forums/topic/679-informaticien-mais-perdu-quand-m%C3%AAme/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/679-informaticien-mais-perdu-quand-m%C3%AAme/">Lire et commenter sur Forum Domotique</a></p>

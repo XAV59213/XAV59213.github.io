@@ -4,6 +4,7 @@ description: "Guide complet Freebox Homexa : installation HACS, appairage Server
 image: /contenus/guides/guide-utilisateur-freebox-homexa/images/entete-freebox-homexa-og.jpg
 image_alt: "Freebox Homexa — Guide utilisateur, de l’installation à l’utilisation"
 date: 2026-11-24
+canonical_url: "https://forumdomotique.com/forums/topic/4008-guide-utilisateur-freebox-homexa-de-linstallation-%C3%A0-lutilisation-v28824/"
 section: guides
 tags:
   - domotique

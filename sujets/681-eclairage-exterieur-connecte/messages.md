@@ -4,6 +4,7 @@ description: "Pas de panique, ton setup est tout à fait réalisable avec la dom
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-01-13
+canonical_url: "https://forumdomotique.com/forums/topic/681-eclairage-exterieur-connect%C3%A9/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/681-eclairage-exterieur-connect%C3%A9/">Lire et commenter sur Forum Domotique</a></p>

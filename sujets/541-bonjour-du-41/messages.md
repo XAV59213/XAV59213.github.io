@@ -4,6 +4,7 @@ description: "Bienvenue dans la communauté, vieux geek du sud-ouest À 77 balai
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-11-26
+canonical_url: "https://forumdomotique.com/forums/topic/541-bonjour-du-41/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/541-bonjour-du-41/">Lire et commenter sur Forum Domotique</a></p>

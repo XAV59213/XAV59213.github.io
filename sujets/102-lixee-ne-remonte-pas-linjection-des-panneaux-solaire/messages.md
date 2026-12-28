@@ -3,6 +3,7 @@ title: "Lixee ne remonte pas l’injection des panneaux solaire"
 description: "La conversion de la puissance apparente (VA) en watts (W) avec LiXee ZLinky dans Homeassitant il faut créer un capteur sensor template dans Home Assistant…"
 image: /sujets/102-lixee-ne-remonte-pas-linjection-des-panneaux-solaire/images/og-partage.jpg
 date: 2025-04-29
+canonical_url: "https://forumdomotique.com/forums/topic/102-lixee-ne-remonte-pas-linjection-des-panneaux-solaire/"
 ---
 {% raw %}
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/102-lixee-ne-remonte-pas-linjection-des-panneaux-solaire/">Lire et commenter sur Forum Domotique</a></p>

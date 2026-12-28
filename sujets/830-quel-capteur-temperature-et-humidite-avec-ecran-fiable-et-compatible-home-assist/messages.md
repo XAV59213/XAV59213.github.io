@@ -4,6 +4,7 @@ description: "Moi j’utilise depuis plus de 2 ans les capteurs Sonoff SNZB-02 (
 image: /assets/images/vignettes-themes/home-assistant.jpg
 
 date: 2026-03-21
+canonical_url: "https://forumdomotique.com/forums/topic/830-quel-capteur-temp%C3%A9rature-et-humidit%C3%A9-avec-%C3%A9cran-fiable-et-compatible-home-assistant/"
 cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"
 seo:
   title: "Capteur température et humidité avec écran | XAV59213"

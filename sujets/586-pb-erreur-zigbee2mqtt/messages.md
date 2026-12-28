@@ -4,6 +4,7 @@ description: "Tu as deux réseaux Zigbee qui utilisent exactement les mêmes par
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2025-12-05
+canonical_url: "https://forumdomotique.com/forums/topic/586-pb-erreur-zigbee2mqtt/"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/586-pb-erreur-zigbee2mqtt/">Lire et commenter sur Forum Domotique</a></p>

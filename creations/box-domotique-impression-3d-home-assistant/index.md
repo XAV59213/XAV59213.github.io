@@ -3,6 +3,7 @@ title: "Créer sa box domotique parfaite : de l'impression 3D à la configuratio
 description: "Mes projets fabriqués de A à Z : j’ai imprimé le boîtier, monté le Raspberry Pi, câblé les LEDs WLED et configuré Home Assistant."
 image: /creations/box-domotique-impression-3d-home-assistant/images/box-domotique-a-z-couverture.jpg
 date: 2025-09-20
+canonical_url: "https://forumdomotique.com/forums/topic/402-cr%C3%A9er-sa-box-domotique-parfaite-de-limpression-3d-%C3%A0-la-configuration-home-assistant/"
 section: creations
 forum_comments: false
 tags:

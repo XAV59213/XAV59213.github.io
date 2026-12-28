@@ -24,7 +24,22 @@ seo:
 
 <p class="ha-note">📰 Retrouvez aussi chaque version 2025 et 2026 expliquée en détail dans la section <a href="{{ '/actualite-home-assistant/' | relative_url }}">Actualité Home Assistant</a>.</p>
 
-{% assign news_legacy = site.pages | where: "section", "actualites" | where_exp: "item", "item.canonical_url == nil" %}
+{% comment %}Une actualité n'est écartée comme doublon que si son canonical_url pointe vers la vitrine elle-même
+(ou si elle est marquée sitemap: false, cas des archives 2026.1 à 2026.3). Un canonical vers Forum Domotique ne la masque pas.{% endcomment %}
+{% assign news_legacy_all = site.pages | where: "section", "actualites" %}
+{% assign news_legacy = "" | split: "" %}
+{% for item in news_legacy_all %}
+  {% assign canon_vitrine = false %}
+  {% if item.canonical_url %}
+    {% assign canon_debut = item.canonical_url | slice: 0, 1 %}
+    {% if item.canonical_url contains "xav59213.github.io" or canon_debut == "/" %}{% assign canon_vitrine = true %}{% endif %}
+  {% endif %}
+  {% if item.sitemap == false %}{% assign canon_vitrine = true %}{% endif %}
+  {% unless canon_vitrine %}
+    {% assign une_news = news_legacy_all | slice: forloop.index0, 1 %}
+    {% assign news_legacy = news_legacy | concat: une_news %}
+  {% endunless %}
+{% endfor %}
 {% assign news_ha = site.pages | where: "section", "actualite-ha" %}
 {% assign news = news_legacy | concat: news_ha | sort: "date" | reverse %}
 {% assign news_une = news | first %}

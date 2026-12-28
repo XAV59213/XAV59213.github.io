@@ -4,6 +4,7 @@ description: "Bonsoir et merci pour cette présentation pleine d’humour et de 
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-12-14
+canonical_url: "https://forumdomotique.com/forums/topic/606-lexique-ha/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/606-lexique-ha/">Lire et commenter sur Forum Domotique</a></p>

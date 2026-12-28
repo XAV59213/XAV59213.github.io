@@ -4,6 +4,7 @@ description: "Présentation pintovic. Publication de XAV59213 sur Forum Domotiqu
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-01-15
+canonical_url: "https://forumdomotique.com/forums/topic/691-pr%C3%A9sentation-pintovic/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/691-pr%C3%A9sentation-pintovic/">Lire et commenter sur Forum Domotique</a></p>

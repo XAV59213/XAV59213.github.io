@@ -3,6 +3,7 @@ title: "Compteur d’eau connecté à moins de 20 € : ma consommation enfin so
 description: "Avec un débitmètre à une dizaine d’euros et un ESP32, je suis enfin ma consommation d’eau dans Home Assistant, et les fuites ne sont plus une surprise."
 image: /creations/compteur-deau-connecte-moins-de-20-euros/images/compteur-eau-couverture.jpg
 date: 2025-11-30
+canonical_url: "https://forumdomotique.com/forums/topic/567-compteur-deau-connect%C3%A9-%C3%A0-moins-de-20-%E2%82%AC-ma-consommation-enfin-sous-contr%C3%B4le-et-les-fuites-plus-jamais-une-surprise/"
 section: creations
 forum_comments: false
 featured: false

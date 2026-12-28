@@ -4,6 +4,7 @@ description: "Bonjour @Jyfy et bienvenue sur le forum ! Je suis ravi de voir des
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-11-01
+canonical_url: "https://forumdomotique.com/forums/topic/477-un-chti-presque-nouveau/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/477-un-chti-presque-nouveau/">Lire et commenter sur Forum Domotique</a></p>

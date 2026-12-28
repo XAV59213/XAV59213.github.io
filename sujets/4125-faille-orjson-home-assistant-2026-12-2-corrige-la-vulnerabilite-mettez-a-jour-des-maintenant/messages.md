@@ -4,6 +4,7 @@ description: "Faille orjson : Home Assistant 2026.12.2 la corrige et l’accès 
 image: /contenus/actualites/faille-orjson-home-assistant-2026-12-2-mise-a-jour-securite/images/couverture-faille-orjson-home-assistant-og.jpg
 cover_alt: "Illustration : bouclier de sécurité, mention « Alerte de sécurité » et passage de la version 2026.12.1 à la 2026.12.2"
 date: 2026-12-11
+canonical_url: "https://forumdomotique.com/forums/topic/4125-faille-orjson-home-assistant-2026122-corrige-la-vuln%C3%A9rabilit%C3%A9-mettez-%C3%A0-jour-d%C3%A8s-maintenant/"
 seo:
   title: "Faille orjson : mettez Home Assistant à jour en 2026.12.2 | XAV59213"
 ---

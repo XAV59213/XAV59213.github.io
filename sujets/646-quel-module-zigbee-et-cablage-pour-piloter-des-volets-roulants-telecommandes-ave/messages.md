@@ -4,6 +4,7 @@ description: "Vos volets roulants sont commandés par télécommande radio (prob
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2026-01-03
+canonical_url: "https://forumdomotique.com/forums/topic/646-quel-module-zigbee-et-c%C3%A2blage-pour-piloter-des-volets-roulants-t%C3%A9l%C3%A9command%C3%A9s-avec-home-assistant/"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 seo:
   title: "Module Zigbee et câblage pour volets roulants | XAV59213"

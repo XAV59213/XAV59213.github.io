@@ -69,7 +69,10 @@
     {%- if p.sitemap == false or p.layout == "redirect" -%}{%- assign ok = false -%}{%- endif -%}
     {%- if p.robots contains "noindex" -%}{%- assign ok = false -%}{%- endif -%}
     {%- if p.url contains "/brouillons/" -%}{%- assign ok = false -%}{%- endif -%}
-    {%- if p.section == "actualites" and p.canonical_url -%}{%- assign ok = false -%}{%- endif -%}
+    {%- if p.section == "actualites" and p.canonical_url -%}
+      {%- assign canon_debut = p.canonical_url | slice: 0, 1 -%}
+      {%- if p.canonical_url contains "xav59213.github.io" or canon_debut == "/" -%}{%- assign ok = false -%}{%- endif -%}
+    {%- endif -%}
     {%- unless p.title -%}{%- assign ok = false -%}{%- endunless -%}
     {%- assign already = picked | append: "§" -%}
     {%- assign needle = p.url | append: "|" -%}

@@ -4,6 +4,7 @@ description: "nouveau sur forum domotique. Publication de XAV59213 sur Forum Dom
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-11-26
+canonical_url: "https://forumdomotique.com/forums/topic/539-nouveau-sur-forum-domotique/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/539-nouveau-sur-forum-domotique/">Lire et commenter sur Forum Domotique</a></p>

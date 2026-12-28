@@ -4,6 +4,7 @@ description: "Home Assistant inaccessible sur Raspberry Pi 3B+ avec HAOS 16.2 vi
 image: /assets/images/vignettes-themes/home-assistant.jpg
 
 date: 2026-01-22
+canonical_url: "https://forumdomotique.com/forums/topic/705-home-assistant-inaccessible-sur-raspberry-pi-3b-avec-haos-162-via-homeassistantlocal81234357-led-rj45-ne-clignote-pas/"
 cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"
 seo:
   title: "Home Assistant inaccessible sur Raspberry Pi 3B+ | XAV59213"

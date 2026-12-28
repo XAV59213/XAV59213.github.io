@@ -3,6 +3,7 @@ title: "🚀 Starship Tracker – Suivez les lancements Starship de SpaceX dans 
 description: "Les fans d’espace vont aimer 🚀 Je vous présente Starship Tracker , une intégration Home Assistant qui suit le programme Starship de SpaceX : la prochaine…"
 image: /sujets/4095-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/images/banner-starship.jpg
 date: 2026-11-20
+canonical_url: "https://forumdomotique.com/forums/topic/4095-%F0%9F%9A%80-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/"
 last_modified_at: 2026-12-09
 github_repo: starship_tracker
 depot: starship_tracker

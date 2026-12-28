@@ -4,6 +4,7 @@ description: "L’erreur « Matter-over-Thread en mode Ethernet nécessite une c
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2025-10-21
+canonical_url: "https://forumdomotique.com/forums/topic/435-slzb-mr2-migrer-de-zha-%C3%A0-zigbee2mqtt-config-efr32mg21-zigbee-et-cc2652p-matter-over-thread-conseils-firmwares/"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 seo:
   title: "SLZB-MR2 – migrer de ZHA à Zigbee2MQTT | XAV59213"

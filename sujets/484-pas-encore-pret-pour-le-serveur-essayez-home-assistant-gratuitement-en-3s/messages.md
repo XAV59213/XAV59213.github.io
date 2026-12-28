@@ -4,6 +4,7 @@ description: "Pas encore prêt pour le serveur ? Essayez Home Assistant gratuite
 image: /sujets/484-pas-encore-pret-pour-le-serveur-essayez-home-assistant-gratuitement-en-3s/images/og-partage.jpg
 
 date: 2025-11-05
+canonical_url: "https://forumdomotique.com/forums/topic/484-pas-encore-pr%C3%AAt-pour-le-serveur-essayez-home%E2%80%AFassistant-gratuitement-en-3s/"
 cover_alt: "Visuel « Tester Home Assistant » avec le logo de la maison et d’un circuit"
 seo:
   title: "Essayer Home Assistant gratuitement, sans serveur | XAV59213"

@@ -4,6 +4,7 @@ description: "J’ai hâte de lire tes posts pour suivre ton aventure avec Home 
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2025-12-22
+canonical_url: "https://forumdomotique.com/forums/topic/625-premi%C3%A8re-installation-home-assistant-green-avis-sur-capteurs-zigbee-et-recharge-de-voiture-%C3%A9lectrique-en-heures-creuses/"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 seo:
   title: "Première installation Home Assistant Green | XAV59213"

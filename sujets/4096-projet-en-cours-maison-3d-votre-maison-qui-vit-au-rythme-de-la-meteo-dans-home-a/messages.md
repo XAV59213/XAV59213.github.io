@@ -3,6 +3,7 @@ title: "🏡 [Projet en cours] Maison 3D – Votre maison qui vit au rythme de l
 description: "Maison 3D, intégration Home Assistant (HACS) : une photo de votre maison animée selon la météo, les saisons et la lune, et une maquette 3D à explorer."
 image: /sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/images/og-partage.jpg
 date: 2026-11-20
+canonical_url: "https://forumdomotique.com/forums/topic/4096-%F0%9F%8F%A1-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-m%C3%A9t%C3%A9o-dans-home-assistant/"
 last_modified_at: 2026-12-09
 github_repo: maison3d
 depot: maison3d

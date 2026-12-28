@@ -4,6 +4,7 @@ description: "Je ne suis pas un pro du chauffage (et pour des raisons de sécuri
 image: /assets/images/vignettes-themes/chauffage.jpg
 
 date: 2026-01-10
+canonical_url: "https://forumdomotique.com/forums/topic/663-aide-pour-domotiser-mes-radiateurs-avec-ma-chaudi%C3%A8re-pour-r%C3%A9guler-pi%C3%A8ce-par-pi%C3%A8ce-sans-se-brancher-directement-%C3%A0-la-chaudi%C3%A8re-trv-sonoff-et-vitodens-100-w-opentherm/"
 cover_alt: "Vignette de rubrique Chauffage — XAV59213, Forum Domotique"
 seo:
   title: "Domotiser ses radiateurs pièce par pièce – Vitodens | XAV59213"

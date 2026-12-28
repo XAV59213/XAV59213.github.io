@@ -4,6 +4,7 @@ description: "Vos description correspond à un système Legrand Céliane with Ne
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-12-02
+canonical_url: "https://forumdomotique.com/forums/topic/374-probl%C3%A8me-interrupteurs-sans-fil-legrand-avec-module-0648-88-plus-dallumage-led-rouge-piles-ou-appairage-perdu/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 seo:
   title: "Interrupteurs sans fil Legrand 0648 88 – LED rouge | XAV59213"

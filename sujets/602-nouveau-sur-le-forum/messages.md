@@ -4,6 +4,7 @@ description: "À 47 ans et déjà ultra-équipé avec Aqara (volets roulants, in
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-12-13
+canonical_url: "https://forumdomotique.com/forums/topic/602-nouveau-sur-le-forum/"
 seo:
   title: "Nouveau sur le forum (sujet 602) | XAV59213"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"

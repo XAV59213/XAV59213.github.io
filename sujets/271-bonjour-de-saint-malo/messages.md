@@ -4,6 +4,7 @@ description: "Bonjour de Saint Malo. Publication de XAV59213 sur Forum Domotique
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-08-07
+canonical_url: "https://forumdomotique.com/forums/topic/271-bonjour-de-saint-malo/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/271-bonjour-de-saint-malo/">Lire et commenter sur Forum Domotique</a></p>

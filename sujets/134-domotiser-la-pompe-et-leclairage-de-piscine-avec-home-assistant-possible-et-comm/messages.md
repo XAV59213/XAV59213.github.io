@@ -3,6 +3,7 @@ title: "Domotiser la pompe et l’éclairage de piscine avec Home Assistant : po
 description: "Je suis actuellement en train de déployer une intégration personnalisée pour Home Assistant appelée Piscinexa , qui permet de gérer la qualité de l'eau de…"
 image: /sujets/134-domotiser-la-pompe-et-leclairage-de-piscine-avec-home-assistant-possible-et-comm/images/og-partage.jpg
 date: 2025-05-14
+canonical_url: "https://forumdomotique.com/forums/topic/134-domotiser-la-pompe-et-l%C3%A9clairage-de-piscine-avec-home-assistant-possible-et-comment-faire/"
 github_repo: piscinexa
 seo:
   title: "Pompe et éclairage de piscine – Home Assistant | XAV59213"

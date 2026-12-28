@@ -3,6 +3,7 @@ title: "Projet Piscine BESOIN DE TESTEUR"
 description: "Objectif : L'intégration Piscinexa est une solution personnalisée pour la gestion et la surveillance des piscines via Home Assistant. Elle permet de…"
 image: /sujets/133-projet-piscine-besoin-de-testeur/images/banner-piscinexa.jpg
 date: 2025-05-08
+canonical_url: "https://forumdomotique.com/forums/topic/133-projet-piscine-besoin-de-testeur/"
 last_modified_at: 2026-12-09
 github_repo: piscinexa
 depot: piscinexa

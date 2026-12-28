@@ -4,7 +4,7 @@ description: "Après une 2026.1 un peu plus calme post-fêtes, l'équipe frappe 
 image: /contenus/actualites/home-assistant-20262-la-mise-a-jour-de-fevrier-2026-rend-le-dashboard-home-par-defaut-et-l/images/cover-2026-2.jpg
 date: 2026-01-31
 section: actualites
-canonical_url: https://xav59213.github.io/actualite-home-assistant/home-assistant-2026-2/
+canonical_url: "https://forumdomotique.com/actualites/home-assistant/home-assistant-20262-la-mise-%C3%A0-jour-de-f%C3%A9vrier-2026-rend-le-dashboard-home-par-d%C3%A9faut-et-lance-la-device-database-r12/"
 tags:
   - domotique
   - home-assistant

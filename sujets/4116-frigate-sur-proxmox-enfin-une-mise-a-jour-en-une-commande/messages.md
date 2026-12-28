@@ -4,6 +4,7 @@ description: "Présentation du guide Frigate sous Docker dans un LXC Proxmox ave
 image: /contenus/guides/frigate-docker-lxc-proxmox-coral-usb/images/presentation-forum-frigate.jpg
 cover_alt: "Frigate sur Proxmox — Docker, LXC et Coral USB, visuel de présentation du guide"
 date: 2026-12-06
+canonical_url: "https://forumdomotique.com/forums/topic/4116-frigate-sur-proxmox-enfin-une-mise-%C3%A0-jour-en-une-commande/"
 seo:
   title: "Frigate sur Proxmox : une mise à jour en une commande | XAV59213"
 ---

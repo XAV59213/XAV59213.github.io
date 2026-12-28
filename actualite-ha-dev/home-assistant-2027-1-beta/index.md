@@ -7,6 +7,7 @@ excerpt_fr: 'Avant la première bêta : MQTT 5 devient obligatoire, le capteur A
 image: /actualite-ha-dev/home-assistant-2027-1-beta/images/cover.png
 cover_alt: 'Couverture : la bêta de Home Assistant 2027.1, janvier 2027'
 date: 2026-12-28
+canonical_url: "https://forumdomotique.com/forums/topic/4315-b%C3%AAta-home-assistant-20271-mqtt-5-obligatoire-aqara-en-matter-et-cartes-personnalis%C3%A9es/"
 section: actualite-ha-dev
 cycle: 2027-1
 version: '2027.1'

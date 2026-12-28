@@ -4,6 +4,7 @@ description: "Pour domotiser vos volets roulants sur Home Assistant avec une ins
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-06-08
+canonical_url: "https://forumdomotique.com/forums/topic/197-conseil-domotique/"
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/197-conseil-domotique/">Lire et commenter sur Forum Domotique</a></p>

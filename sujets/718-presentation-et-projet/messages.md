@@ -4,6 +4,7 @@ description: "Bienvenue sur le forum ! Ton problème est très courant quand on 
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-02-02
+canonical_url: "https://forumdomotique.com/forums/topic/718-pr%C3%A9sentation-et-projet/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/718-pr%C3%A9sentation-et-projet/">Lire et commenter sur Forum Domotique</a></p>

@@ -4,6 +4,7 @@ description: "Ton situation actuelle (WiFi/Tuya/Smart Life) Avantages : C’est 
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-01-03
+canonical_url: "https://forumdomotique.com/forums/topic/650-bonjour-et-bonne-ann%C3%A9e-%C3%A0-tous/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/650-bonjour-et-bonne-ann%C3%A9e-%C3%A0-tous/">Lire et commenter sur Forum Domotique</a></p>

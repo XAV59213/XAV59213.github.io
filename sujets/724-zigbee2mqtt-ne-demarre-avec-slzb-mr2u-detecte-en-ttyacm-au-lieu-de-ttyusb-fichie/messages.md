@@ -4,6 +4,7 @@ description: "Puisque ton dongle est un SLZB-MR2U (version USB multi-radio simil
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2026-01-30
+canonical_url: "https://forumdomotique.com/forums/topic/724-zigbee2mqtt-ne-d%C3%A9marre-avec-slzb-mr2u-d%C3%A9tect%C3%A9-en-ttyacm-au-lieu-de-ttyusb-fichier-introuvable/"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 seo:
   title: "SLZB-MR2U en ttyACM – Zigbee2MQTT ne démarre pas | XAV59213"

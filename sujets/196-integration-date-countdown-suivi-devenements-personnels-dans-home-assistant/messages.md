@@ -3,6 +3,7 @@ title: "📆 [Intégration] Date Countdown – Suivi d’événements personnels
 description: "Date Countdown est une intégration personnalisée pour Home Assistant qui permet de suivre les jours restants avant des événements personnels tels que…"
 image: /sujets/196-integration-date-countdown-suivi-devenements-personnels-dans-home-assistant/images/og-partage.jpg
 date: 2025-06-07
+canonical_url: "https://forumdomotique.com/forums/topic/196-%F0%9F%93%86-int%C3%A9gration-date-countdown-suivi-d%C3%A9v%C3%A9nements-personnels-dans-home-assistant/"
 github_repo: date_countdown
 depot: date_countdown
 seo:

@@ -4,6 +4,7 @@ description: "Six mois après avoir installé Mushroom Cards « juste pour voir 
 image: /contenus/coin-bistrot/faire-ses-premiers-dashboards-mushroom-cards/images/cover-mushroom-cards-og.jpg
 cover_alt: "Comptoir de bistrot, une tasse de café fumante et une tablette aux cartes arrondies colorées, comme un dashboard Mushroom."
 date: 2025-12-01
+canonical_url: "https://forumdomotique.com/forums/topic/577-faire-ses-premiers-dashboards-vraiment-sympas-avec-mushroom-cards-mon-retour-apr%C3%A8s-plusieurs-mois-dutilisation-intensive-sur-home-assistant/"
 section: coin-bistrot
 tags:
   - home-assistant

@@ -4,6 +4,7 @@ description: "Super présentation, et quel parcours déjà impressionnant ! Une 
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-10-23
+canonical_url: "https://forumdomotique.com/forums/topic/458-pr%C3%A9sentation/"
 seo:
   title: "Présentation (sujet 458) | XAV59213"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"

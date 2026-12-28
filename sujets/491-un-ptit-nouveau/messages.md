@@ -4,6 +4,7 @@ description: "Ravi de te voir rejoindre la communauté Home Assistant c’est cl
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-11-19
+canonical_url: "https://forumdomotique.com/forums/topic/491-un-ptit-nouveau/"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/491-un-ptit-nouveau/">Lire et commenter sur Forum Domotique</a></p>
