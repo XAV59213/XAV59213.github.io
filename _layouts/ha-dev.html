@@ -14,10 +14,11 @@ layout: default
     <h1>{{ page.title }}</h1>
     {% include auteur.html class="auteur-article" %}
     <p class="ha-meta">
-      <span>Bêta ouverte le {{ betas[0].date_fr }}</span>
-      <span>{{ nb_betas }} bêta{% if nb_betas > 1 %}s{% endif %} ({{ betas[0].v }} → {{ last_beta.v }}), {{ nb_changes }} changements</span>
-      {% if final %}<span>Version finale le {{ final.date_fr }}</span>{% elsif page.planned_fr %}<span>Version finale annoncée le {{ page.planned_fr }}</span>{% endif %}
-      <span><a href="{{ page.release_url }}">{% if final %}Notes officielles{% else %}Notes de la bêta{% endif %} (en anglais)</a></span>
+      {% if page.preview %}<span>Première bêta attendue le {{ page.beta_prevue_fr }}</span>
+      <span>Aucune bêta publiée au 28/12/2026</span>{% else %}<span>Bêta ouverte le {{ betas[0].date_fr }}</span>
+      <span>{{ nb_betas }} bêta{% if nb_betas > 1 %}s{% endif %} ({{ betas[0].v }} → {{ last_beta.v }}), {{ nb_changes }} changements</span>{% endif %}
+      {% if final %}<span>Version finale le {{ final.date_fr }}</span>{% elsif page.planned_fr %}<span>Version finale {% if page.preview %}attendue{% else %}annoncée{% endif %} le {{ page.planned_fr }}</span>{% endif %}
+      {% unless page.preview %}<span><a href="{{ page.release_url }}">{% if final %}Notes officielles{% else %}Notes de la bêta{% endif %} (en anglais)</a></span>{% endunless %}
     </p>
     {% include audience-mention.html page=page class="audience-article" %}
   </header>
@@ -29,7 +30,8 @@ layout: default
   {% elsif final %}
   <p class="hd-stable-link">✅ Cette bêta est devenue la version stable <strong>{{ page.version }}</strong> le {{ final.date_fr }} : <a href="{{ page.release_url }}">notes officielles de la version (en anglais)</a>.</p>
   {% else %}
-  <p class="hd-stable-link hd-ongoing">🧪 Bêta en cours : cet article suit les versions de test publiées jusqu’au {{ last_beta.date_fr }}. Les fonctionnalités peuvent encore changer avant la version finale.</p>
+  {% if page.preview %}<p class="hd-stable-link hd-ongoing">Avant la bêta : cet article présente ce qui est déjà annoncé ou fusionné dans le code de développement. Il sera complété à chaque bêta, puis à la sortie de la version finale.</p>
+  {% else %}<p class="hd-stable-link hd-ongoing">🧪 Bêta en cours : cet article suit les versions de test publiées jusqu’au {{ last_beta.date_fr }}. Les fonctionnalités peuvent encore changer avant la version finale.</p>{% endif %}
   {% endif %}
 
   <div class="ha-body">
@@ -39,8 +41,9 @@ layout: default
   {% include ha-beta-timeline.html betas=betas %}
 
   <aside class="ha-sources">
-    <p><strong>Sources :</strong> {% if final %}<a href="{{ page.release_url }}">billet officiel « {{ page.official_title }} »</a> sur home-assistant.io{% else %}<a href="{{ page.release_url }}">notes de la bêta « {{ page.official_title }} »</a> sur rc.home-assistant.io (document de travail, susceptible d’évoluer){% endif %} · listes de changements des bêtas sur GitHub (<a href="https://github.com/home-assistant/core/releases?q={{ page.version }}.0b&amp;expanded=true">{{ page.version }}.0b*</a>){% if page.contributors_url %} · <a href="{{ page.contributors_url }}">blog des contributeurs</a>{% endif %}{% if page.changelog_url %} · <a href="{{ page.changelog_url }}">journal complet des changements</a>{% endif %}.</p>
-    <p>Dates des bêtas : horodatage des publications GitHub, converti à l’heure de Paris. Nombre de changements : pull requests listées dans chaque bêta (hors b0). Captures d’écran : Home Assistant / Nabu Casa (Open Home Foundation), reproduites avec mention de la source. Couverture : XAV59213.</p>
+    {% if page.preview %}<p><strong>Sources :</strong> demandes de modification (pull requests) de <a href="https://github.com/home-assistant/core">home-assistant/core</a> et de <a href="https://github.com/home-assistant/frontend">home-assistant/frontend</a> sur GitHub, citées et liées dans l’article · <a href="https://github.com/home-assistant/core/releases">versions publiées sur GitHub</a>. Les notes de la bêta et le billet officiel seront ajoutés à leur publication.</p>
+    <p>Couverture : XAV59213.</p>{% else %}    <p><strong>Sources :</strong> {% if final %}<a href="{{ page.release_url }}">billet officiel « {{ page.official_title }} »</a> sur home-assistant.io{% else %}<a href="{{ page.release_url }}">notes de la bêta « {{ page.official_title }} »</a> sur rc.home-assistant.io (document de travail, susceptible d’évoluer){% endif %} · listes de changements des bêtas sur GitHub (<a href="https://github.com/home-assistant/core/releases?q={{ page.version }}.0b&amp;expanded=true">{{ page.version }}.0b*</a>){% if page.contributors_url %} · <a href="{{ page.contributors_url }}">blog des contributeurs</a>{% endif %}{% if page.changelog_url %} · <a href="{{ page.changelog_url }}">journal complet des changements</a>{% endif %}.</p>
+    <p>Dates des bêtas : horodatage des publications GitHub, converti à l’heure de Paris. Nombre de changements : pull requests listées dans chaque bêta (hors b0). Captures d’écran : Home Assistant / Nabu Casa (Open Home Foundation), reproduites avec mention de la source. Couverture : XAV59213.</p>{% endif %}
   </aside>
 
   {% include github-star.html %}

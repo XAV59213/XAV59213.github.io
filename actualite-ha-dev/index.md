@@ -15,10 +15,18 @@ seo:
 <p class="section-lead">Je suis sur le <strong>canal de développement</strong> de Home Assistant : j’installe les versions de test avant tout le monde. Cette rubrique suit chaque <strong>cycle bêta mensuel</strong> de 2026, et revient aussi sur les douze cycles de 2025 : ce qui arrive en test, ce qui est corrigé (ou retiré) d’une bêta à l’autre, les <strong>changements cassants annoncés</strong> et ce qui change pour les développeurs d’intégrations. Toutes les informations viennent des sources officielles (GitHub, notes de la bêta, blog des contributeurs), citées et liées dans chaque article.</p>
 
 {% assign cycles = site.pages | where: "section", "actualite-ha-dev" | sort: "date" | reverse %}
+{% assign cycles_2027 = cycles | where_exp: "p", "p.version contains '2027.'" %}
 {% assign cycles_2026 = cycles | where_exp: "p", "p.version contains '2026.'" %}
 {% assign cycles_2025 = cycles | where_exp: "p", "p.version contains '2025.'" %}
 
-{% include ha-dev-hero.html items=cycles_2026 label="Les derniers cycles bêta de Home Assistant" %}
+{% assign cycles_recents = cycles_2027 | concat: cycles_2026 %}
+{% include ha-dev-hero.html items=cycles_recents label="Les derniers cycles bêta de Home Assistant" %}
+
+{% if cycles_2027.size > 0 %}
+## Tous les cycles bêta de 2027
+
+{% include ha-dev-cards.html items=cycles_2027 label="Tous les cycles bêta de 2027" %}
+{% endif %}
 
 ## Tous les cycles bêta de 2026
 

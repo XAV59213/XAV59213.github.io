@@ -192,8 +192,14 @@ Chaque mise à jour mensuelle de Home Assistant expliquée en français : nouvea
 Les bêtas de Home Assistant suivies depuis le canal de développement : ce qui arrive en test, ce qui change d’une bêta à l’autre et les points à surveiller avant la version finale.
 
 {% assign ha_dev = site.pages | where: "section", "actualite-ha-dev" | sort: "date" | reverse %}
+{% assign ha_dev_2027 = ha_dev | where_exp: "p", "p.version contains '2027.'" %}
 {% assign ha_dev_2026 = ha_dev | where_exp: "p", "p.version contains '2026.'" %}
 {% assign ha_dev_2025 = ha_dev | where_exp: "p", "p.version contains '2025.'" %}
+{% if ha_dev_2027.size > 0 %}
+{% include ha-dev-cards.html items=ha_dev_2027 label="Actualité HA développement 2027" carousel=true %}
+
+### Cycles bêta de 2026
+{% endif %}
 {% include ha-dev-cards.html items=ha_dev_2026 label="Actualité HA développement 2026" carousel=true %}
 
 ### Cycles bêta de 2025
