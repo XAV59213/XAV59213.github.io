@@ -1266,3 +1266,15 @@
   wide_w: 1200
   wide_h: 630
   wide_srcset: "/assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2027-1-beta-images-cover-png-wide-640.webp 640w, /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2027-1-beta-images-cover-png-wide-960.webp 960w, /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2027-1-beta-images-cover-png-wide.webp 1200w"
+
+"contenus/actualites/spook-6-2-0-nouveautes-contribution-panneau/images/couverture-spook-6-2-0.jpg":
+  card_webp: /assets/images/vignettes-cartes/contenus-actualites-spook-6-2-0-nouveautes-contribution-panneau-images-couverture-spook-6-2-0.jpg-card.webp
+  card_jpg: /assets/images/vignettes-cartes/contenus-actualites-spook-6-2-0-nouveautes-contribution-panneau-images-couverture-spook-6-2-0.jpg-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/contenus-actualites-spook-6-2-0-nouveautes-contribution-panneau-images-couverture-spook-6-2-0.jpg-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/contenus-actualites-spook-6-2-0-nouveautes-contribution-panneau-images-couverture-spook-6-2-0.jpg-wide.jpg
+  card_w: 800
+  card_h: 450
+  card_srcset: "/assets/images/vignettes-cartes/contenus-actualites-spook-6-2-0-nouveautes-contribution-panneau-images-couverture-spook-6-2-0.jpg-card-400.webp 400w, /assets/images/vignettes-cartes/contenus-actualites-spook-6-2-0-nouveautes-contribution-panneau-images-couverture-spook-6-2-0.jpg-card-640.webp 640w, /assets/images/vignettes-cartes/contenus-actualites-spook-6-2-0-nouveautes-contribution-panneau-images-couverture-spook-6-2-0.jpg-card.webp 800w"
+  wide_w: 1200
+  wide_h: 630
+  wide_srcset: "/assets/images/vignettes-cartes/contenus-actualites-spook-6-2-0-nouveautes-contribution-panneau-images-couverture-spook-6-2-0.jpg-wide-640.webp 640w, /assets/images/vignettes-cartes/contenus-actualites-spook-6-2-0-nouveautes-contribution-panneau-images-couverture-spook-6-2-0.jpg-wide-960.webp 960w, /assets/images/vignettes-cartes/contenus-actualites-spook-6-2-0-nouveautes-contribution-panneau-images-couverture-spook-6-2-0.jpg-wide.webp 1200w"
