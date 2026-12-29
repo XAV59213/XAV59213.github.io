@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T12:47:33+01:00",
-  "generated_fr": "29 décembre 2026 à 12:47",
+  "generated": "2026-12-29T21:11:19+01:00",
+  "generated_fr": "29 décembre 2026 à 21:11",
   "generated_date_fr": "29 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 7495,
-  "total_label": "7 495",
+  "total": 7641,
+  "total_label": "7 641",
   "official_hacs": 9,
   "depots": {
     "groupexa": {
@@ -14,11 +14,11 @@
       "name": "Groupexa",
       "page": "/mes-integrations/groupexa/",
       "official": false,
-      "has_downloads": false,
-      "downloads": null,
-      "label": null,
-      "release_count": 5,
-      "asset_count": 0,
+      "has_downloads": true,
+      "downloads": 2,
+      "label": "2",
+      "release_count": 9,
+      "asset_count": 1,
       "releases_url": "https://github.com/XAV59213/groupexa/releases"
     },
     "nuki_accesxa": {
@@ -39,8 +39,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3961,
-      "label": "3 961",
+      "downloads": 3971,
+      "label": "3 971",
       "release_count": 169,
       "asset_count": 65,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -51,8 +51,8 @@
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 734,
-      "label": "734",
+      "downloads": 735,
+      "label": "735",
       "release_count": 122,
       "asset_count": 89,
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
@@ -63,8 +63,8 @@
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 977,
-      "label": "977",
+      "downloads": 1107,
+      "label": "1 107",
       "release_count": 28,
       "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
@@ -87,8 +87,8 @@
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 916,
-      "label": "916",
+      "downloads": 918,
+      "label": "918",
       "release_count": 24,
       "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
@@ -147,8 +147,8 @@
       "page": "/sujets/133-projet-piscine-besoin-de-testeur/messages.html",
       "official": false,
       "has_downloads": true,
-      "downloads": 37,
-      "label": "37",
+      "downloads": 38,
+      "label": "38",
       "release_count": 12,
       "asset_count": 10,
       "releases_url": "https://github.com/XAV59213/piscinexa/releases"
@@ -172,8 +172,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3961,
-      "label": "3 961",
+      "downloads": 3971,
+      "label": "3 971",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -181,8 +181,8 @@
       "name": "Free Mobile SMS XA",
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
-      "downloads": 977,
-      "label": "977",
+      "downloads": 1107,
+      "label": "1 107",
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
     },
     {
@@ -190,8 +190,8 @@
       "name": "Saints du Jour",
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
-      "downloads": 916,
-      "label": "916",
+      "downloads": 918,
+      "label": "918",
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
     },
     {
@@ -199,8 +199,8 @@
       "name": "Chauffage fil pilote FR",
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
-      "downloads": 734,
-      "label": "734",
+      "downloads": 735,
+      "label": "735",
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
     },
     {
@@ -253,8 +253,8 @@
       "name": "Piscinexa",
       "page": "/sujets/133-projet-piscine-besoin-de-testeur/messages.html",
       "official": false,
-      "downloads": 37,
-      "label": "37",
+      "downloads": 38,
+      "label": "38",
       "releases_url": "https://github.com/XAV59213/piscinexa/releases"
     },
     {
@@ -274,6 +274,15 @@
       "downloads": 3,
       "label": "3",
       "releases_url": "https://github.com/XAV59213/maison3d/releases"
+    },
+    {
+      "repo": "groupexa",
+      "name": "Groupexa",
+      "page": "/mes-integrations/groupexa/",
+      "official": false,
+      "downloads": 2,
+      "label": "2",
+      "releases_url": "https://github.com/XAV59213/groupexa/releases"
     }
   ]
 }
