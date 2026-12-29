@@ -61,3 +61,23 @@
       t: "L’entité de mise à jour du Supervisor ne reste plus bloquée en cours après un échec ; les versions du Marketplace sont triées de la plus récente à la plus ancienne ; Assist interrompt les requêtes au texte vide avant l’agent de conversation ; mise à jour du frontend en 20261125.7."
     - i: "Roborock, Sonos, Synology DSM, Plex, HomeKit"
       t: "Roborock charge les cartes en cache et diffère la vérification API si le robot est hors ligne au démarrage ; Sonos réinterroge la position de lecture après changement de transport ; la double authentification Synology DSM ne plante plus à la réouverture du flux ; Plex ne bloque plus la configuration si un serveur découvert est ignoré ; la luminosité des lumières HomeKit Device est arrondie à l’entier."
+- v: "2026.12.4"
+  date: 2026-12-28
+  date_fr: "28 décembre 2026"
+  fixes: 27
+  summary: "Quatrième corrective de la 2026.12, plus légère avec 27 changements : fiabilisation de Philips Hue et d’IMAP, lumières JSON MQTT configurées depuis l’interface, nom des lecteurs Music Assistant synchronisé, ainsi qu’une série de petits correctifs sur Huawei LTE, FRITZ!Box Tools, airOS, LIFX, SmartThings et d’autres intégrations."
+  notable:
+    - i: "Philips Hue"
+      t: "L’appairage attend l’appui sur le bouton du pont avec une tâche de progression ; la connexion au pont est fermée quand l’intégration est déchargée ; l’état « découverte en attente » manquant est ajouté au capteur de connectivité Zigbee (aiohue 4.9.5)."
+    - i: "IMAP"
+      t: "Les connexions sont fermées après un échec et après les vérifications de configuration ; une connexion refusée est retentée avant de lancer la réauthentification."
+    - i: "MQTT et Music Assistant"
+      t: "Correction des lumières JSON MQTT avec modes de couleur configurées depuis l’interface ; le nom de l’appareil Music Assistant est synchronisé quand un lecteur est renommé sur le serveur."
+    - i: "Huawei LTE, FRITZ!Box Tools, airOS"
+      t: "Huawei LTE retente la configuration si la première mise à jour expire ; les boutons Wake-on-LAN de FRITZ!Box Tools restent disponibles quand une mise à jour des données échoue ; la vérification des mises à jour de firmware airOS ne tourne plus seulement à la configuration."
+    - i: "LIFX, SmartThings, Comelit"
+      t: "Les effets firmware LIFX continuent quand seule la luminosité change ; les lumières couleur SmartThings sans niveau sur leur composant sont configurées ; Comelit conserve la position estimée d’un volet après un arrêt externe."
+    - i: "Electrolux, Midea, Miele, Cookidoo"
+      t: "Erreur ZeroDivisionError corrigée sur les programmes Electrolux à température fixe ; capteur d’humidité des réfrigérateurs Midea CA corrigé ; codes d’état Miele manquants ajoutés ; Cookidoo gère les abonnements VOUCHER et de type inconnu."
+    - i: "Workday, Open Router, HP Printer, ONVIF"
+      t: "Réparation Workday corrigée pour un pays pris en charge qui ne se charge pas ; blocage de la boucle d’événements corrigé dans Open Router ; un échec de lecture de l’identité d’une imprimante HP est signalé comme erreur de communication ; les sujets d’événements ONVIF ignorés sont sautés sans journalisation."
