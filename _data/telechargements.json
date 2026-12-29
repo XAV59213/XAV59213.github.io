@@ -1,14 +1,26 @@
 {
-  "generated": "2026-12-29T08:26:23+01:00",
-  "generated_fr": "29 décembre 2026 à 08:26",
+  "generated": "2026-12-29T12:47:33+01:00",
+  "generated_fr": "29 décembre 2026 à 12:47",
   "generated_date_fr": "29 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 7479,
-  "total_label": "7 479",
+  "total": 7495,
+  "total_label": "7 495",
   "official_hacs": 9,
   "depots": {
+    "groupexa": {
+      "repo": "groupexa",
+      "name": "Groupexa",
+      "page": "/mes-integrations/groupexa/",
+      "official": false,
+      "has_downloads": false,
+      "downloads": null,
+      "label": null,
+      "release_count": 5,
+      "asset_count": 0,
+      "releases_url": "https://github.com/XAV59213/groupexa/releases"
+    },
     "nuki_accesxa": {
       "repo": "nuki_accesxa",
       "name": "Nuki Accès XA",
@@ -27,8 +39,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3956,
-      "label": "3 956",
+      "downloads": 3961,
+      "label": "3 961",
       "release_count": 169,
       "asset_count": 65,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -51,10 +63,10 @@
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 970,
-      "label": "970",
-      "release_count": 26,
-      "asset_count": 9,
+      "downloads": 977,
+      "label": "977",
+      "release_count": 28,
+      "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
     },
     "jourferier": {
@@ -63,8 +75,8 @@
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 304,
-      "label": "304",
+      "downloads": 305,
+      "label": "305",
       "release_count": 26,
       "asset_count": 10,
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
@@ -87,8 +99,8 @@
       "page": "/sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 160,
-      "label": "160",
+      "downloads": 162,
+      "label": "162",
       "release_count": 21,
       "asset_count": 21,
       "releases_url": "https://github.com/XAV59213/phase_lune/releases"
@@ -135,8 +147,8 @@
       "page": "/sujets/133-projet-piscine-besoin-de-testeur/messages.html",
       "official": false,
       "has_downloads": true,
-      "downloads": 36,
-      "label": "36",
+      "downloads": 37,
+      "label": "37",
       "release_count": 12,
       "asset_count": 10,
       "releases_url": "https://github.com/XAV59213/piscinexa/releases"
@@ -160,8 +172,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3956,
-      "label": "3 956",
+      "downloads": 3961,
+      "label": "3 961",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -169,8 +181,8 @@
       "name": "Free Mobile SMS XA",
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
-      "downloads": 970,
-      "label": "970",
+      "downloads": 977,
+      "label": "977",
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
     },
     {
@@ -196,8 +208,8 @@
       "name": "Jour Férié",
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
-      "downloads": 304,
-      "label": "304",
+      "downloads": 305,
+      "label": "305",
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
     },
     {
@@ -205,8 +217,8 @@
       "name": "Phase de la Lune",
       "page": "/sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/messages.html",
       "official": true,
-      "downloads": 160,
-      "label": "160",
+      "downloads": 162,
+      "label": "162",
       "releases_url": "https://github.com/XAV59213/phase_lune/releases"
     },
     {
@@ -241,8 +253,8 @@
       "name": "Piscinexa",
       "page": "/sujets/133-projet-piscine-besoin-de-testeur/messages.html",
       "official": false,
-      "downloads": 36,
-      "label": "36",
+      "downloads": 37,
+      "label": "37",
       "releases_url": "https://github.com/XAV59213/piscinexa/releases"
     },
     {
