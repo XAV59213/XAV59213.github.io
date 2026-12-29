@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-28T23:44:31+01:00",
-  "generated_fr": "28 décembre 2026 à 23:44",
-  "generated_date_fr": "28 décembre 2026",
+  "generated": "2026-12-29T08:26:23+01:00",
+  "generated_fr": "29 décembre 2026 à 08:26",
+  "generated_date_fr": "29 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 7475,
-  "total_label": "7 475",
+  "total": 7479,
+  "total_label": "7 479",
   "official_hacs": 9,
   "depots": {
     "nuki_accesxa": {
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3953,
-      "label": "3 953",
+      "downloads": 3956,
+      "label": "3 956",
       "release_count": 169,
       "asset_count": 65,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -63,8 +63,8 @@
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 303,
-      "label": "303",
+      "downloads": 304,
+      "label": "304",
       "release_count": 26,
       "asset_count": 10,
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3953,
-      "label": "3 953",
+      "downloads": 3956,
+      "label": "3 956",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -196,8 +196,8 @@
       "name": "Jour Férié",
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
-      "downloads": 303,
-      "label": "303",
+      "downloads": 304,
+      "label": "304",
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
     },
     {
