@@ -1,6 +1,15 @@
 # Chaque intégration porte un champ version: (dernière release GitHub publiée,
 # sans le « v » initial). Il alimente l’affichage des cartes et le JSON-LD
 # SoftwareApplication. À mettre à jour ici uniquement, à chaque nouvelle release.
+- name: Groupexa
+  repo: groupexa
+  version: "0.3.0"
+  official: false
+  nouveau: true
+  blurb: Des groupes de personnes pour gérer qui voit quelles vues, cartes et entrées
+    du menu de gauche dans vos tableaux de bord.
+  image: /mes-integrations/groupexa/images/couverture-groupexa.jpg
+  page: /mes-integrations/groupexa/
 - name: Nuki Accès XA
   repo: nuki_accesxa
   version: "0.16.2"
