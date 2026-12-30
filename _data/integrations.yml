@@ -55,9 +55,9 @@
     url: /sujets/597-logo-icone-officielle-pour-chauffage-electrique-fil-pilote-fr-dimensions-noms-de/messages.html
 - name: Free Mobile SMS XA
   repo: freesmsxa
-  version: "6.12.14"
+  version: "6.13.1"
   official: true
-  blurb: Recevez les alertes de la maison par SMS, gratuitement, avec l’option Free.
+  blurb: Recevez les alertes de la maison par SMS, gratuitement, avec l’option Free, et gérez vos envois depuis un panneau latéral.
   image: /sujets/110-free-mobile-sms-xa-integration-home-assistant/images/banner-freesmsxa.png
   page: /sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html
   forum_ha: https://community.home-assistant.io/t/custom-integration-free-mobile-sms-xa-sms-notifications-via-free-mobile-hacs-france/1038368
@@ -117,9 +117,9 @@
   page: /sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/messages.html
 - name: Piscinexa
   repo: piscinexa
-  version: "1.0.22"
+  version: "1.2.0"
   official: false
-  blurb: Calculs de pH, de chlore et de temps de filtration pour entretenir sa piscine.
+  blurb: Calculs de pH, de chlore et de temps de filtration pour entretenir sa piscine, avec alertes et données conservées après un redémarrage.
   image: /sujets/133-projet-piscine-besoin-de-testeur/images/banner-piscinexa.jpg
   page: /sujets/133-projet-piscine-besoin-de-testeur/messages.html
   related:
