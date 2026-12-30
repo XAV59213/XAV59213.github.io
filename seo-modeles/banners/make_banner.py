@@ -54,7 +54,7 @@ BANNERS = {
  <div class="row">{mdi('bridge','#fb8c00',22)} Pont : vendredi 7 mai 2027 <span class="pill" style="background:#fff1e0;color:#c25e00">Ascension</span></div>
  </div></div>"""),
  'freesmsxa': dict(vars='--g1:rgba(205,30,37,.55);--g2:rgba(90,40,160,.35);--accent:#ff4d57;--badge:#5ec8f8;--ver:#7cc7ff',
-   badge='✓ HACS OFFICIEL', t1='Free Mobile', t2='SMS XA', sub='Les alertes de la maison par SMS, gratuitement', ver='Version 6.12.14',
+   badge='✓ HACS OFFICIEL', t1='Free Mobile', t2='SMS XA', sub='Les alertes de la maison par SMS, gratuitement', ver='Version 6.13.1',
    chips=['Multi-utilisateurs','Suivi du quota','Historique des 50 SMS','Carte « Envoyer un SMS »'], foot='github.com/XAV59213/freesmsxa · projet indépendant, non affilié à Free',
    right=lambda: f"""
 <div class="glow" style="left:150px;top:160px;width:280px;height:280px;background:#cd1e25"></div>
