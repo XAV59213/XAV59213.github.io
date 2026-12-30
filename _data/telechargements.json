@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30T07:52:24+01:00",
-  "generated_fr": "30 décembre 2026 à 07:52",
+  "generated": "2026-12-30T09:14:24+01:00",
+  "generated_fr": "30 décembre 2026 à 09:14",
   "generated_date_fr": "30 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 7674,
-  "total_label": "7 674",
+  "total": 7682,
+  "total_label": "7 682",
   "official_hacs": 9,
   "depots": {
     "groupexa": {
@@ -15,10 +15,10 @@
       "page": "/mes-integrations/groupexa/",
       "official": false,
       "has_downloads": true,
-      "downloads": 4,
-      "label": "4",
-      "release_count": 9,
-      "asset_count": 1,
+      "downloads": 6,
+      "label": "6",
+      "release_count": 11,
+      "asset_count": 3,
       "releases_url": "https://github.com/XAV59213/groupexa/releases"
     },
     "nuki_accesxa": {
@@ -39,8 +39,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3976,
-      "label": "3 976",
+      "downloads": 3977,
+      "label": "3 977",
       "release_count": 169,
       "asset_count": 65,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -63,8 +63,8 @@
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 1130,
-      "label": "1 130",
+      "downloads": 1135,
+      "label": "1 135",
       "release_count": 28,
       "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
@@ -172,8 +172,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3976,
-      "label": "3 976",
+      "downloads": 3977,
+      "label": "3 977",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -181,8 +181,8 @@
       "name": "Free Mobile SMS XA",
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
-      "downloads": 1130,
-      "label": "1 130",
+      "downloads": 1135,
+      "label": "1 135",
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
     },
     {
@@ -271,8 +271,8 @@
       "name": "Groupexa",
       "page": "/mes-integrations/groupexa/",
       "official": false,
-      "downloads": 4,
-      "label": "4",
+      "downloads": 6,
+      "label": "6",
       "releases_url": "https://github.com/XAV59213/groupexa/releases"
     },
     {
