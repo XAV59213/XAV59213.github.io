@@ -204,7 +204,7 @@ La [version 1.2.0](https://github.com/XAV59213/piscinexa/releases/tag/1.2.0) du 
 - **Énergie** : si vous avez configuré un capteur de puissance, un nouveau capteur indique l’énergie consommée en kWh. Vous pouvez l’utiliser dans le tableau de bord Énergie de Home Assistant.
 - **Diagnostics et visuels** : vous pouvez télécharger un diagnostic pour faciliter la recherche d’un problème. Les entités et les actions ont aussi leurs propres icônes, et l’intégration fournit son logo et son icône (affichés à partir de Home Assistant 2026.3).
 
-Si vous utilisez vos propres tableaux de bord YAML, privilégiez les nouvelles entités `number` de Piscinexa : les anciennes entités `input_number` et `input_select` restent créées pour la compatibilité, mais et ne conservent pas seules leurs valeurs après un redémarrage.
+Si vous utilisez vos propres tableaux de bord YAML, privilégiez les nouvelles entités `number` de Piscinexa : les anciennes entités `input_number` et `input_select` restent créées pour la compatibilité, mais ne conservent pas seules leurs valeurs après un redémarrage.
 
 ### 🔗 Liens
 
