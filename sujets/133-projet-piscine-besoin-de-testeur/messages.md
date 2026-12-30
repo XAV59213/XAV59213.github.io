@@ -4,7 +4,7 @@ description: "Objectif : L'intégration Piscinexa est une solution personnalisé
 image: /sujets/133-projet-piscine-besoin-de-testeur/images/banner-piscinexa.jpg
 date: 2025-05-08
 canonical_url: "https://forumdomotique.com/forums/topic/133-projet-piscine-besoin-de-testeur/"
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-30
 github_repo: piscinexa
 depot: piscinexa
 pdf: /sujets/133-projet-piscine-besoin-de-testeur/integration-piscinexa.pdf
@@ -86,6 +86,10 @@ cas_usage:
 </section>
 
 # Projet Piscine BESOIN DE TESTEUR
+
+<div class="ha-callout info">
+<p><strong>Mise à jour du 30 décembre 2026 :</strong> Piscinexa est désormais en version <a href="https://github.com/XAV59213/piscinexa/releases/tag/1.2.0"><strong>1.2.0</strong></a> : vous pouvez régler vos cibles de pH et de chlore, saisir vos mesures à la main et retrouver vos données après un redémarrage de Home Assistant. <a href="#mise-a-jour-30-decembre-2026">Voir le détail ci-dessous</a>. Le texte d’origine est conservé tel qu’il a été publié.</p>
+</div>
 
 Bonjour à tous 👋
 
@@ -184,6 +188,23 @@ Désolé pour le délai ! Pour répondre franchement : non, je n’ai pas encore
 ### 🙋 On cherche toujours des testeurs !
 
 Comme le projet est toujours en développement jusqu’à sa version finale prévue en 2027, les retours de ceux qui ont une piscine m’aident énormément, en particulier avec des sondes pH et chlore connectées. @lakes, @Carlito, @Alcha, @dekloo : merci pour votre intérêt, vos retours sur cette version sont les bienvenus avant la saison 😉
+
+<a id="mise-a-jour-30-decembre-2026"></a>
+## Mise à jour (30 décembre 2026) : nouveautés de Piscinexa 1.1.0 et 1.2.0
+
+Depuis la [version 1.1.0](https://github.com/XAV59213/piscinexa/releases/tag/1.1.0), Piscinexa propose un **panneau latéral** dans le menu de gauche de Home Assistant et une **carte Lovelace** (`custom:piscinexa-card`), tous deux ajoutés automatiquement. Vous y suivez votre piscine et pouvez passer d’un bassin à l’autre si vous en avez plusieurs.
+
+La [version 1.2.0](https://github.com/XAV59213/piscinexa/releases/tag/1.2.0) du 28 décembre 2026 ajoute les fonctions suivantes :
+
+- **Cibles de pH et de chlore réglables** : modifiez-les depuis le panneau, la carte ou les nouvelles entités `number`. Les doses sont recalculées dès qu’une cible change, et vos réglages sont enregistrés.
+- **Mesures manuelles** : sans capteur externe, saisissez vous-même le pH, le chlore et la température.
+- **Données conservées après un redémarrage** : Home Assistant retrouve les mesures, les cibles, le temps de filtration du jour et l’énergie consommée.
+- **Alertes** : trois capteurs binaires signalent un problème de pH, de chlore ou de filtration. Pour recevoir une notification, importez le [blueprint d’alerte](https://github.com/XAV59213/piscinexa/blob/1.2.0/blueprints/automation/piscinexa/alerte_probleme_piscine.yaml) : il envoie un seul message si le problème persiste.
+- **Filtration quotidienne** : le compteur du temps de filtration réalisé repart de zéro chaque jour à minuit.
+- **Énergie** : si vous avez configuré un capteur de puissance, un nouveau capteur indique l’énergie consommée en kWh. Vous pouvez l’utiliser dans le tableau de bord Énergie de Home Assistant.
+- **Diagnostics et visuels** : vous pouvez télécharger un diagnostic pour faciliter la recherche d’un problème. Les entités et les actions ont aussi leurs propres icônes, et l’intégration fournit son logo et son icône (affichés à partir de Home Assistant 2026.3).
+
+Si vous utilisez vos propres tableaux de bord YAML, privilégiez les nouvelles entités `number` de Piscinexa : les anciennes entités `input_number` et `input_select` restent créées pour la compatibilité, mais et ne conservent pas seules leurs valeurs après un redémarrage.
 
 ### 🔗 Liens
 

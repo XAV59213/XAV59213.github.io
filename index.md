@@ -121,7 +121,7 @@ Ici, je rassemble mes publications pour les lire confortablement, et je renvoie 
   <div class="hero-caption">
     <div class="tag">Intégration</div>
     <h2><a href="sujets/133-projet-piscine-besoin-de-testeur/messages.html">Piscinexa</a></h2>
-    <p class="excerpt">Calculs de pH, de chlore et de temps de filtration pour entretenir sa piscine.</p>
+    <p class="excerpt">Calculs de pH, de chlore et de temps de filtration pour entretenir sa piscine, avec alertes et données conservées après un redémarrage.</p>
     <a class="hero-btn" href="sujets/133-projet-piscine-besoin-de-testeur/messages.html">Lire l’article</a>
   </div>
 </article>
