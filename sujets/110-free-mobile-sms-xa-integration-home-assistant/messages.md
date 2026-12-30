@@ -4,7 +4,7 @@ description: "Free Mobile SMS XA simplifie l'envoi de notifications SMS via l'AP
 image: /sujets/110-free-mobile-sms-xa-integration-home-assistant/images/banner-freesmsxa.png
 date: 2025-05-03
 canonical_url: "https://forumdomotique.com/forums/topic/110-%F0%9F%93%A8-free-mobile-sms-xa-int%C3%A9gration-home-assistant/"
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-30
 github_repo: freesmsxa
 depot: freesmsxa
 pdf: /sujets/110-free-mobile-sms-xa-integration-home-assistant/integration-freesmsxa.pdf
@@ -71,6 +71,10 @@ cas_usage:
 </section>
 
 # 📨 Free Mobile SMS XA – Intégration Home Assistant
+
+<div class="ha-callout info">
+<p><strong>Mise à jour du 30 décembre 2026 :</strong> Free Mobile SMS XA est désormais en version <a href="https://github.com/XAV59213/freesmsxa/releases/tag/6.13.1"><strong>6.13.1</strong></a>. Un panneau latéral <strong>Free Mobile SMS</strong> réunit vos destinataires et vos envois dans le menu de gauche de Home Assistant. <a href="#mise-a-jour-30-decembre-2026">Voir le détail ci-dessous</a>. Le texte d’origine est conservé tel qu’il a été publié.</p>
+</div>
 
 Bonjour à tous 👋
 
@@ -193,6 +197,22 @@ Si elle n’apparaît pas tout de suite, redémarrez Home Assistant, puis fermez
 
 - [Envoyer des SMS depuis le dashboard Home Assistant](https://forumdomotique.com/forums/topic/353-envoyer-des-sms-depuis-le-dashboard-home-assistant-avec-lint%C3%A9gration-free-mobile-sms-xa/)
 - [Configurer l’envoi de notifications SMS dans vos automatisations](https://forumdomotique.com/forums/topic/354-configurer-lenvoi-de-notifications-sms-dans-vos-automatisations-home-assistant-via-free-mobile-sms-xa/)
+
+<a id="mise-a-jour-30-decembre-2026"></a>
+## Mise à jour (30 décembre 2026) : panneau latéral Free Mobile SMS (versions 6.13.0 et 6.13.1)
+
+Depuis la [version 6.13.0](https://github.com/XAV59213/freesmsxa/releases/tag/6.13.0) du 29 décembre 2026, vous retrouvez toutes vos lignes dans le nouveau panneau **Free Mobile SMS** :
+
+- **Destinataires détectés automatiquement** : une carte par ligne configurée, sans nom ni entité à saisir. Vous pouvez associer une personne de Home Assistant à chaque ligne : la carte affiche alors son nom et sa photo dans un avatar rond. Vous pouvez aussi choisir un nom personnalisé. Sans photo, le panneau affiche des initiales colorées.
+- **Résumé en haut du panneau** : SMS envoyés aujourd’hui, échecs récents et lignes en erreur ou ayant atteint leur quota.
+- **SMS de test** : le bouton **Test SMS** est disponible sur chaque carte et demande une confirmation avant l’envoi.
+- **Messages rapides** : enregistrez vos messages habituels dans les options de chaque ligne, puis insérez-les en un clic et modifiez-les si besoin avant l’envoi.
+- **Historique filtrable** : consultez jusqu’aux 50 derniers SMS de chaque ligne et filtrez les envois réussis ou les échecs.
+- **Réglages du panneau** : vous pouvez masquer le panneau, changer son titre ou le réserver aux administrateurs depuis **Paramètres > Appareils et services > Free Mobile SMS XA > Configurer**.
+
+Dans le formulaire **Envoyer un message** du panneau, la [version 6.13.1](https://github.com/XAV59213/freesmsxa/releases/tag/6.13.1) ajoute un avatar rond à gauche de chaque nom dans le choix du destinataire, ainsi qu’une icône de groupe pour **Tous les destinataires**. Cette liste est accessible au clavier et aux lecteurs d’écran.
+
+Vos lignes, vos entités et la carte Lovelace existante continuent de fonctionner comme avant. Aucun SMS n’est envoyé depuis le panneau sans un clic de votre part.
 
 ### 🔗 Liens
 
