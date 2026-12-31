@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-31T07:53:33+01:00",
-  "generated_fr": "31 décembre 2026 à 07:53",
+  "generated": "2026-12-31T20:59:37+01:00",
+  "generated_fr": "31 décembre 2026 à 20:59",
   "generated_date_fr": "31 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 7764,
-  "total_label": "7 764",
+  "total": 7802,
+  "total_label": "7 802",
   "official_hacs": 9,
   "depots": {
     "groupexa": {
@@ -39,8 +39,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 4002,
-      "label": "4 002",
+      "downloads": 4017,
+      "label": "4 017",
       "release_count": 169,
       "asset_count": 65,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -51,8 +51,8 @@
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 738,
-      "label": "738",
+      "downloads": 739,
+      "label": "739",
       "release_count": 122,
       "asset_count": 89,
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
@@ -63,8 +63,8 @@
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 1180,
-      "label": "1 180",
+      "downloads": 1195,
+      "label": "1 195",
       "release_count": 28,
       "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
@@ -87,8 +87,8 @@
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 922,
-      "label": "922",
+      "downloads": 926,
+      "label": "926",
       "release_count": 24,
       "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
@@ -123,10 +123,10 @@
       "page": "/sujets/4093-integration-home-assistant-souvenirs-et-celebrations/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 92,
-      "label": "92",
-      "release_count": 45,
-      "asset_count": 15,
+      "downloads": 95,
+      "label": "95",
+      "release_count": 46,
+      "asset_count": 16,
       "releases_url": "https://github.com/XAV59213/date_countdown/releases"
     },
     "maison3d": {
@@ -172,8 +172,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 4002,
-      "label": "4 002",
+      "downloads": 4017,
+      "label": "4 017",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -181,8 +181,8 @@
       "name": "Free Mobile SMS XA",
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
-      "downloads": 1180,
-      "label": "1 180",
+      "downloads": 1195,
+      "label": "1 195",
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
     },
     {
@@ -190,8 +190,8 @@
       "name": "Saints du Jour",
       "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
       "official": true,
-      "downloads": 922,
-      "label": "922",
+      "downloads": 926,
+      "label": "926",
       "releases_url": "https://github.com/XAV59213/saintdujour/releases"
     },
     {
@@ -199,8 +199,8 @@
       "name": "Chauffage fil pilote FR",
       "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
       "official": true,
-      "downloads": 738,
-      "label": "738",
+      "downloads": 739,
+      "label": "739",
       "releases_url": "https://github.com/XAV59213/chauffage/releases"
     },
     {
@@ -244,8 +244,8 @@
       "name": "Souvenirs et Célébrations",
       "page": "/sujets/4093-integration-home-assistant-souvenirs-et-celebrations/messages.html",
       "official": true,
-      "downloads": 92,
-      "label": "92",
+      "downloads": 95,
+      "label": "95",
       "releases_url": "https://github.com/XAV59213/date_countdown/releases"
     },
     {
