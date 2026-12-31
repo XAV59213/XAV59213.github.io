@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-31T00:09:58+01:00",
-  "generated_fr": "31 décembre 2026 à 00:09",
+  "generated": "2026-12-31T07:53:33+01:00",
+  "generated_fr": "31 décembre 2026 à 07:53",
   "generated_date_fr": "31 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 7757,
-  "total_label": "7 757",
+  "total": 7764,
+  "total_label": "7 764",
   "official_hacs": 9,
   "depots": {
     "groupexa": {
@@ -39,8 +39,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 3999,
-      "label": "3 999",
+      "downloads": 4002,
+      "label": "4 002",
       "release_count": 169,
       "asset_count": 65,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -63,8 +63,8 @@
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 1176,
-      "label": "1 176",
+      "downloads": 1180,
+      "label": "1 180",
       "release_count": 28,
       "asset_count": 11,
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
@@ -172,8 +172,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 3999,
-      "label": "3 999",
+      "downloads": 4002,
+      "label": "4 002",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -181,8 +181,8 @@
       "name": "Free Mobile SMS XA",
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
-      "downloads": 1176,
-      "label": "1 176",
+      "downloads": 1180,
+      "label": "1 180",
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
     },
     {
